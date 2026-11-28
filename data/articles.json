@@ -1651,7 +1651,7 @@
   },
   {
     "id": "bright-home-visual-training-trial-georgetown-2026",
-    "title": "Recruiting at Georgetown: home-based visual training study for vision loss from brain damage, including a stable brain tumor",
+    "title": "Listed as recruiting at Georgetown: BRIGHT tests home visual-field training with in-person brain scans",
     "source": "ClinicalTrials.gov (Georgetown University)",
     "url": "https://clinicaltrials.gov/study/NCT07635329",
     "trial_url": "https://clinicaltrials.gov/study/NCT07635329",
@@ -1666,22 +1666,23 @@
     "related_body_areas": [
       "Brain"
     ],
-    "quick_read": "The BRIGHT study at Georgetown University in Washington, D.C. is testing whether training at home with visual exercises can help people who lost part of their field of vision because of damage inside the brain. Participants do vision tests, brain scans, and a home training program, and the team compares different kinds of visual training. People can join if the brain damage came from a stroke, a traumatic brain injury, or a brain tumor that has been stable within the past year. It is a behavioral training study, not a drug or surgery, and it does not promise that lost vision will return.",
-    "summary": "Prospective crossover study (NCT07635329, BRIGHT) evaluating image-guided, home-based perceptual training to improve visual performance in adults with visual field loss from focal brain damage. It combines visual behavioral testing, neuroimaging and a home intervention, aiming to identify neural pathways supporting training-induced visual plasticity and to compare different types of visual training. Estimated enrollment 100. Registry lists it as recruiting at Georgetown University Medical Center.",
-    "why_it_matters": "It is one of few open rehabilitation studies that explicitly accepts people whose vision loss comes from a stable brain tumor.",
+    "quick_read": "BRIGHT is testing computerized visual exercises for adults who have lost part of their field of vision because of focal brain damage. It compares two types of home training, with vision testing and MRI visits at Georgetown. The registry includes stroke, traumatic brain injury and certain stable brain tumors, subject to full screening. Home training does not mean the study is fully remote. No results are posted, so it does not establish that lost vision returns.",
+    "summary": "NCT07635329 is a randomized, open-label crossover study with estimated enrollment of 100. Participants complete two three-week home training periods separated by a washout. Primary measures assess high-level and low-level visual discrimination. The schedule includes in-person visual assessment and fMRI before and after training, plus follow-up around week 24.",
+    "why_it_matters": "This protocol explicitly includes some tumor-related visual-field loss, rather than assuming stroke findings apply to brain tumors. Eligibility still requires study-team review.",
     "relevance_score": 8,
-    "relevance_reason": "Recruiting trial that explicitly admits brain tumor related visual field loss.",
-    "evidence_level": "Recruiting trial (crossover design, behavioral intervention)",
+    "relevance_reason": "Registry includes adult brain-tumor-related visual-field loss under full screening criteria.",
+    "evidence_level": "Registered randomized crossover trial; no masking; no posted registry results",
     "trial_status": {
       "status": "Recruiting",
       "phase": "Not applicable",
       "location": "Georgetown University Medical Center, Washington, D.C., United States",
-      "key_eligibility": "Adults 18 or older with visual field loss from focal brain damage, at least three months after stroke or traumatic brain injury, or a stable brain tumor within the past year; must be able to have MRI; excludes eye diseases and unrelated severe neurological or psychiatric conditions. Tumor-related damage is allowed."
+      "key_eligibility": "Adults 18 or older, able to consent and follow procedures, with focal brain damage causing visual-field loss. The registry requires at least three months after stroke or traumatic brain injury, or a 'stable brain tumor within the past year'; ask the team to interpret tumor stability and timing. MRI safety eligibility is required. Exclusions include unrelated severe neurological/psychiatric conditions that interfere with participation or interpretation, current/recent drug or alcohol abuse or addiction (past six months), and ocular disease or disorder. This summary does not establish individual eligibility."
     },
-    "date_note": "First posted 2026-06-09; study start 2026-07-23. Registry status checked 2026-10-26.",
-    "care_question": "Is my visual field loss the kind this study treats, and is my tumor considered stable enough to qualify?",
+    "date_note": "First posted June 9, 2026; registry last updated September 14, 2026. Rechecked November 28, 2026: listed Recruiting, with estimated primary/study completion March 31, 2030.",
+    "care_question": "Is my difficulty a visual-field loss of the type studied, and could my care team review the tumor-stability wording, MRI screening and visit demands with the study team?",
     "date_added": "2026-10-26",
-    "verified_on": "2026-10-26"
+    "verified_on": "2026-11-28",
+    "limitation": "No posted results establish improved everyday vision or benefit in brain-tumor participants specifically. This is adult visual-field rehabilitation, not evidence for correcting eye misalignment or double vision. In-person MRI visits and safety screening are required. A registry listing does not confirm an available place."
   },
   {
     "id": "mescc-motor-recovery-phenotypes-vanderbilt-2026",
@@ -5032,13 +5033,13 @@
   },
   {
     "id": "georgetown-vibrant-trns-visual-training-nct07105358",
-    "title": "Recruiting at Georgetown: mild scalp stimulation plus vision training for sight loss after stroke, head injury or a stable brain tumor",
+    "title": "Listed as recruiting at Georgetown: VIBRANT tests scalp stimulation with visual-field training",
     "source": "ClinicalTrials.gov (Georgetown University)",
     "url": "https://clinicaltrials.gov/study/NCT07105358",
     "trial_url": "https://clinicaltrials.gov/study/NCT07105358",
     "date_published": "2025-08-05",
     "date_added": "2026-11-21",
-    "date_note": "Date the study was first posted on ClinicalTrials.gov; it started in July 2025 and is listed as recruiting.",
+    "date_note": "First posted August 5, 2025; study began July 17, 2025. Registry last updated September 14, 2026. Rechecked November 28, 2026: listed Recruiting, with estimated primary/study completion June 30, 2028.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Eye",
@@ -5049,18 +5050,21 @@
     "related_body_areas": [
       "Brain"
     ],
-    "quick_read": "The VIBRANT study at Georgetown University in Washington, D.C. is testing whether a weak, painless electrical current through the scalp, called random noise stimulation, can boost vision training in people who lost half or part of their field of vision from brain damage. Each person does visual training sessions with real stimulation and, at another time, with fake stimulation, so the two can be compared. Adults 18 and older can join if the vision loss came from a stroke or head injury at least three months ago, or from a brain tumor that has been stable within the past year. It uses no surgery or drugs, and it does not promise that lost vision will return.",
-    "summary": "NCT07105358 (VIBRANT) is a prospective, double-blind, within-subject crossover study in adults with homonymous visual field loss from post-chiasmatic brain damage. Sessions pair up to three 18-minute transcranial random noise stimulation (tRNS) or sham blocks with perceptual learning-based training. The primary outcome is change in motion discrimination performance. Estimated enrollment is 30. Healthy age-matched volunteers are also enrolled as controls.",
-    "why_it_matters": "It is one of few noninvasive stimulation trials that openly accepts people whose vision loss comes from a stable brain tumor.",
-    "relevance_reason": "Recruiting non-surgical stimulation trial that explicitly admits stable brain tumor patients.",
+    "quick_read": "VIBRANT pairs computerized vision training with electrical stimulation through the scalp, called transcranial random noise stimulation. Adults with visual-field loss receive real stimulation during one set of sessions and sham stimulation during another, with the order randomized. The registry includes stroke, traumatic brain injury and certain stable brain tumors, subject to full screening. Its main test measures how accurately participants judge moving dots. No results are posted, so it does not establish restored sight or benefit for a particular person.",
+    "summary": "NCT07105358 is a prospective, randomized, double-blind crossover study in adults with homonymous visual-field loss from post-chiasmatic brain damage. Sessions pair up to three 18-minute tRNS or sham blocks with perceptual training, with a washout between conditions. The primary outcome is change in motion-discrimination accuracy; estimated enrollment is 30. The record describes healthy-control criteria but has a conflicting healthy-volunteer flag, so that enrollment route needs confirmation.",
+    "why_it_matters": "The registry explicitly includes some brain-tumor-related vision loss. The study asks about visual-field rehabilitation; it is not proof of benefit for other eye or movement problems.",
+    "relevance_reason": "Registry includes adult brain-tumor-related visual-field loss under full screening criteria.",
     "relevance_score": 8,
-    "evidence_level": "Recruiting trial (double-blind crossover, sham controlled, estimated 30 participants)",
+    "evidence_level": "Registered randomized double-blind crossover trial; sham comparator; no posted registry results",
     "trial_status": {
       "status": "Recruiting",
       "phase": "Not applicable",
       "location": "Georgetown University Medical Center, Washington, D.C., United States",
-      "key_eligibility": "Adults 18 or older with vision loss from one-sided or two-sided focal brain damage, at least three months after stroke or traumatic brain injury, or a stable brain tumor within the past year; no upper age limit; excludes vision loss from eye disease, severe unrelated brain disorders, severe mental health problems, and recent drug or alcohol abuse. Tumor-related damage is allowed."
-    }
+      "key_eligibility": "Patient group: adults 18 or older, able to consent and follow procedures, with focal brain damage causing vision loss. The registry requires at least three months after stroke or traumatic brain injury, or a 'stable brain tumor within the past year'; ask the team to interpret tumor stability and timing. Exclusions include severe unrelated CNS disorders, severe mental-health challenges interfering with results, current/recent drug or alcohol abuse or addiction (past six months), and vision loss caused by ocular disease. A separate healthy-control criteria section is listed, although the registry's healthy-volunteer flag is false; confirm control enrollment with the team. These criteria are not an eligibility decision."
+    },
+    "limitation": "Estimated enrollment is 30 and no results are posted. The focus is homonymous visual-field loss from brain-pathway damage, not correction of eye misalignment or double vision. Performance on a laboratory task does not by itself establish useful everyday sight. Safety and individual suitability require study-team screening.",
+    "verified_on": "2026-11-28",
+    "care_question": "Does my vision assessment show the visual-field problem studied here, and what screening, risks and visit requirements should I review with the research team?"
   },
   {
     "id": "shinshu-goal-based-occupational-therapy-pilot-2024",
