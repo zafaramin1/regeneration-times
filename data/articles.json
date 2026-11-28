@@ -5932,5 +5932,29 @@
     "date_note": "Background research: published June 9, 2022.",
     "limitation": "Children only; no group without rehab; mixed tumor types and treatments over 15 years.",
     "verified_on": "2026-11-28"
+  },
+  {
+    "id": "melbourne-outpatient-glioma-rehabilitation-controlled-2014",
+    "title": "Controlled glioma study found daily-function gains after outpatient team rehabilitation",
+    "source": "Journal of Rehabilitation Medicine (Khan and colleagues, Royal Melbourne Hospital)",
+    "url": "https://doi.org/10.2340/16501977-1840",
+    "doi": "10.2340/16501977-1840",
+    "date_published": "2014-06-04",
+    "date_added": "2026-11-28",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "This Australian study compared outpatient team rehabilitation with a waitlist in 106 adult glioma survivors. Treatment included occupational therapy, physiotherapy, psychology and social support. Daily-function scores favored rehabilitation at three months. Improvements in self-care, walking and mobility were no longer significantly different between groups at six months.",
+    "summary": "The primary FIM motor score favored rehabilitation at both follow-ups in Table II, with small effects. Mood, participation and cancer-related quality-of-life measures did not differ significantly. Patients were assigned by clinical need, not randomly: 53 per group, ages 21-77. Twenty-one lacked six-month assessments. Therapy used half-hour sessions two to three times weekly for up to eight weeks.",
+    "why_it_matters": "Supports assessing ongoing rehabilitation needs after treatment, without establishing a specific hand therapy.",
+    "relevance_score": 7,
+    "evidence_level": "Nonrandomized controlled clinical study; adults; established rehabilitation services",
+    "limitation": "Selection bias and mixed treatment components limit causal conclusions. Reuses a cohort described in the authors' earlier reports. No isolated hand-dexterity outcome or pediatric evidence.",
+    "date_note": "Background research. Full text states online publication June 4, 2014; the publisher's current catalog lists May 26, 2014. September 2014 issue.",
+    "verified_on": "2026-11-28"
   }
 ]

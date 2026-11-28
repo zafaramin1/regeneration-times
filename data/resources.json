@@ -2109,5 +2109,47 @@
         "source_url": "https://www.emoryhealthcare.org/providers/jasmine-malhotra-3052623"
       }
     ]
+  },
+  {
+    "id": "unc-sasha-knowlton-cancer-rehabilitation",
+    "name": "Sasha E. Knowlton, MD: UNC Cancer Rehabilitation",
+    "kind": "Specialist profile",
+    "location": "Chapel Hill, North Carolina, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Chemotherapy"
+    ],
+    "focus": "Cancer rehabilitation assessment for weakness, impaired mobility and neuropathy; potential hand/arm assessment route.",
+    "why_relevant": "UNC's current institutional profiles list brain and spinal cord/column tumors, chemotherapy-induced peripheral neuropathy, weakness and impaired function among her interests. The department identifies cancer-rehabilitation fellowship training and lists Basnight Cancer Hospital as a practice location. Its program description covers assessment before, during and after cancer treatment.",
+    "url": "https://www.med.unc.edu/phyrehab/directory/sasha-e-knowlton-md/",
+    "search_terms": "brain tumor spinal tumor cancer rehabilitation neuropathy sensory numbness hand arm weakness leg gait mobility North Carolina Chapel Hill Sasha Knowlton",
+    "caution": "Verified tumor-related rehabilitation interests, not confirmed acceptance of an individual's hand problem. General weakness/neuropathy assessment route; these pages do not confirm a dedicated hand, dystonia or spasticity service. Age eligibility is not stated: confirm adult/pediatric acceptance, referral, insurance and availability. Published appointment number not tested; nobody contacted.",
+    "phone": "984-974-8877",
+    "verified_on": "2026-11-28",
+    "source_urls": [
+      "https://www.med.unc.edu/phyrehab/directory/sasha-e-knowlton-md/",
+      "https://unclineberger.org/directory/sasha-knowlton/",
+      "https://www.med.unc.edu/phyrehab/interest/unc-pmrs-cancer-rehabilitation-program/"
+    ],
+    "contacts": [
+      {
+        "name": "Sasha E. Knowlton, MD: UNC Cancer Rehabilitation",
+        "phone": "984-974-8877",
+        "role": "Published appointment line",
+        "source_url": "https://unclineberger.org/directory/sasha-knowlton/"
+      }
+    ]
   }
 ]
