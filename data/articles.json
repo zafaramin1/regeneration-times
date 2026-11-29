@@ -1,7 +1,7 @@
 [
   {
     "id": "columbia-rtms-motor-recovery-after-brain-tumor-surgery-nct07530536",
-    "title": "Columbia study recruiting: magnetic brain stimulation to help movement recover after brain tumor surgery",
+    "title": "Listed as recruiting at Columbia: six-person magnetic-stimulation pilot after brain tumor surgery",
     "source": "ClinicalTrials.gov (Columbia University)",
     "url": "https://clinicaltrials.gov/study/NCT07530536",
     "trial_url": "https://clinicaltrials.gov/study/NCT07530536",
@@ -14,27 +14,30 @@
       "approach": "Stimulation",
       "stage": "Recruiting trial"
     },
-    "summary": "Columbia University is running a single-center, open-label pilot study of image-guided repetitive transcranial magnetic stimulation (rTMS) for adults who have movement problems after surgery to remove a brain tumor. Six patients are planned: three with new motor deficits one to two weeks after surgery, who also get physical therapy, and three with persistent deficits up to three years after surgery, with or without physical therapy. Each person gets stimulation once a day for three days in a row, using inhibitory theta burst stimulation over motor areas on the healthy side of the brain and excitatory theta burst stimulation over motor areas on the operated side. The main outcomes are side effects and change in muscle strength on the British Medical Research Council (MRC) scale one week after treatment, with follow-up at 1 week, 1 month, 3 months and 6 months.",
-    "quick_read": "This small study at Columbia University in New York is testing whether a non-invasive magnetic stimulation treatment can help people regain movement after brain tumor surgery. Magnetic pulses are given through the scalp to the brain areas that control movement, once a day for three days. It is open both to people with new weakness one to two weeks after surgery and to people who still have weakness up to three years later. The main goals are to check safety and whether muscle strength improves, so it is an early step rather than a proven treatment.",
-    "why_it_matters": "It is one of the few recruiting trials built specifically for weakness caused by brain tumor surgery, and it accepts people with long-standing deficits, not just the first weeks after the operation. It is very small and early, and people with any history of seizures are excluded, which rules out many brain tumor patients.",
+    "summary": "NCT07530536 is a single-center, single-group, open-label pilot, not a randomized comparison. Image-guided theta-burst stimulation targets motor areas on both sides of the brain. Outcomes include safety and muscle strength, with follow-up through six months.",
+    "quick_read": "Columbia lists a pilot study of magnetic stimulation for movement problems after brain tumor removal. Six adults are planned: three with recent weakness and three with persistent weakness within three years of surgery. The protocol describes three daily treatment sessions, with physical therapy for the recent-weakness group. No results are posted. The registry still lists recruitment, but its estimated study start is January 2027; the team must confirm current availability and screening.",
+    "why_it_matters": "The protocol includes recent and persistent postoperative deficits, but it does not establish benefit. A matching diagnosis alone does not establish eligibility.",
     "relevance_score": 10,
     "relevance_reason": "Recruiting trial aimed directly at motor deficits after brain tumor surgery, including chronic deficits up to 3 years.",
-    "evidence_level": "Recruiting pilot trial (single-arm, open-label, 6 participants planned)",
+    "evidence_level": "Registered single-arm, open-label pilot; six planned participants; no posted registry results",
     "trial_status": {
-      "status": "Recruiting (first posted 2026-04-15; estimated start 2026-06; estimated primary completion 2028-04)",
+      "status": "Recruiting (registry listing; availability unconfirmed)",
       "phase": "Not applicable (device study)",
       "location": "Columbia University Irving Medical Center, New York, NY, USA",
-      "key_eligibility": "Ages 22-65; surgical removal of a brain tumor (biopsy alone does not qualify); motor weakness of MRC 3/5 or less, or a sustained drop of one MRC point, 1-2 weeks after surgery, or persistent motor deficits within 3 years of surgery. Excludes any history of seizures, implanted devices, MMSE below 26, prior TMS, other structural brain conditions such as stroke, and pregnancy (see registry for full criteria)."
+      "key_eligibility": "Ages 22 to 65 after brain-tumor resection, able to consent. Recent deficits are assessed at one to two weeks with specified MRC weakness/decrement criteria; persistent deficits must be within three years. Exclusions include any clinical seizure history, implanted devices, biopsy without resection, MMSE below 26, prior TMS, bipolar disorder, pregnancy or breastfeeding, active suicidal ideation/plan, moderate-to-severe heart disease and other structural neurological conditions such as stroke or multiple sclerosis. Ask the team how the full criteria apply; this summary is not an eligibility decision."
     },
-    "date_note": "date_published is the registry's first-posted date (2026-04-15), which is also its last update. Recruiting status was checked on 2026-10-22.",
+    "date_note": "First posted April 15, 2026; registry last updated October 29, 2026. Rechecked November 29: listed Recruiting, estimated start January 2027, estimated primary/study completion April 2028. Columbia's page says Active/Enrolling; confirm openings with the team.",
     "related_body_areas": [
       "Hand",
       "Arm"
-    ]
+    ],
+    "limitation": "Too small and uncontrolled to separate stimulation effects from natural recovery or accompanying therapy. Eligibility is restricted to ages 22 to 65 and excludes any clinical seizure history. It does not establish pediatric safety, individual suitability or improved hand dexterity.",
+    "verified_on": "2026-11-29",
+    "care_question": "Can the team confirm the study timeline, visit demands and all safety exclusions before I consider screening?"
   },
   {
     "id": "nrtms-postsurgical-paresis-brain-tumor-multicenter-j-neurooncol",
-    "title": "Four-center analysis of 135 patients: magnetic stimulation plus physiotherapy helped arm weakness after brain tumor surgery",
+    "title": "Pooled brain-tumor rehabilitation studies suggest an early strength benefit, with uncertain longer-term motor effects",
     "source": "Journal of Neuro-Oncology (Charité Berlin, TU Munich, King's College Hospital, MD Anderson)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937064/",
     "date_published": "2025-01-23",
@@ -46,17 +49,21 @@
       "approach": "Stimulation",
       "stage": "Human study"
     },
-    "summary": "Researchers pooled two randomized trials and three single-arm studies of brain tumor patients with new or worsened arm weakness after surgery. Patients received low-frequency navigated repetitive TMS over the motor cortex on the healthy side of the brain (to reduce its inhibition of the injured side), or sham stimulation, followed by physiotherapy. Of 135 patients, 51 were in the randomized trials (30 treated, 21 sham). The treated group did better on muscle strength (BMRC) at 7 days and on overall functional status (Karnofsky score) at 7 days and 3 months, with a smaller, uncertain difference on the Fugl-Meyer motor scale. The effect was stronger in patients whose MRI showed a small stroke (ischemia) from surgery, and the authors estimate that about 4 patients need treatment for one to gain at least one strength grade at 3 months.",
-    "quick_read": "Some people develop new weakness in an arm after brain tumor surgery. This study combined results from hospitals in Germany, the UK and the US, where 135 such patients received either a magnetic stimulation treatment through the scalp or a fake version, followed by physiotherapy. Those who got the real stimulation regained strength and everyday function faster, and the benefit was clearest when surgery had caused a small stroke near the movement areas. It adds to growing evidence that this non-invasive treatment can support rehabilitation, although larger randomized trials are still needed.",
-    "why_it_matters": "It is the largest pooled dataset so far on TMS for weakness caused specifically by brain tumor surgery, and it focuses on the arm and hand. Only 51 patients were randomized, and the strength advantage at 3 months was not statistically certain, so it supports but does not prove the approach.",
+    "summary": "Two randomized trials and three single-arm studies contributed 114 stimulation and 21 sham participants with new or worsened postoperative arm weakness. Eligibility was older than 16 years. Overall functional-status scores favored stimulation, while protocols and inclusion criteria differed across centers.",
+    "quick_read": "Researchers combined existing studies of magnetic stimulation plus physiotherapy after brain tumor surgery. Only 51 of 135 participants were randomized. Strength favored stimulation at seven days, but its three-month advantage was uncertain. The arm-function scale also showed no clear advantage. This is a reanalysis, not 135 newly randomized patients.",
+    "why_it_matters": "Tumor-surgery evidence is relevant, but pooled reuse must not inflate confidence.",
     "relevance_score": 9,
     "relevance_reason": "Multicenter human data on a rehab-boosting treatment for arm weakness caused by brain tumor surgery.",
-    "evidence_level": "Human study (secondary analysis of 2 RCTs and 3 single-arm studies, 135 patients)",
-    "date_note": "Published online 2025-01-23; print issue April 2025.",
+    "evidence_level": "Exploratory secondary analysis; 135 participants, only 51 randomized",
+    "date_note": "Published January 23, 2025; original paper rechecked November 29, 2026.",
     "related_body_areas": [
       "Hand",
       "Brain"
-    ]
+    ],
+    "limitation": "Reuses the Ille 2021 and Engelhardt 2024 trials already covered here. Missing follow-up and nonrandomized data limit causal conclusions. Three-month strength and Fugl-Meyer differences were uncertain. Does not establish pediatric effectiveness or benefit for weakness years after surgery.",
+    "doi": "10.1007/s11060-024-04931-9",
+    "care_question": "Which findings apply to my recovery stage, and what uncertainty remains?",
+    "verified_on": "2026-11-29"
   },
   {
     "id": "hf-nrtms-hand-knob-glioma-motor-deficits-rct-neuroimage-clin",
