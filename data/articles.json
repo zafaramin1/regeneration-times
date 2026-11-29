@@ -6013,5 +6013,39 @@
     "limitation": "One patient, no control. The tumor was cerebellar and fully removed, so results may not apply to deep midline tumors or vertical gaze palsy.",
     "date_note": "Back-catalog item. Crossref lists June 26, 2024 publication.",
     "verified_on": "2026-11-29"
+  },
+  {
+    "id": "donepezil-irradiated-brain-tumor-hand-dexterity-rct-2015",
+    "title": "Donepezil trial missed its main cognitive goal but found a secondary hand-dexterity signal",
+    "source": "Journal of Clinical Oncology (Rapp and colleagues, Wake Forest)",
+    "url": "https://doi.org/10.1200/JCO.2014.58.4508",
+    "doi": "10.1200/JCO.2014.58.4508",
+    "date_published": "2015-04-20",
+    "date_added": "2026-11-29",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "This trial assigned 198 adult survivors of brain irradiation to donepezil or placebo for 24 weeks. The main overall cognitive score did not improve significantly. A secondary dominant-hand pegboard test favored donepezil. This does not establish a hand-recovery treatment.",
+    "summary": "The primary outcome was negative (p=.48). Dominant-hand motor speed/dexterity favored treatment (p=.016), but a missing-data sensitivity analysis weakened that result (p=.055). Retention was 74%. Diarrhea occurred in 25% versus 9%. The sample included primary tumors, metastases and preventive brain irradiation.",
+    "why_it_matters": "Highlights hand testing alongside the negative main result.",
+    "evidence_level": "Phase III randomized, double-blind, placebo-controlled adult trial; experimental use for this indication",
+    "relevance_score": 8,
+    "limitation": "Multiple outcomes raise false-positive risk. No proof of restored everyday grasp/release or pediatric benefit. The later protocol-91105 quality-of-life report uses the same cohort, not independent replication.",
+    "date_note": "Background research: online April 20, 2015; May 20 issue.",
+    "verified_on": "2026-11-29",
+    "trial_url": "https://clinicaltrials.gov/study/NCT00369785",
+    "trial_status": {
+      "status": "Completed; registry last update posted October 20, 2021; checked November 29, 2026",
+      "phase": "Phase 3",
+      "location": "United States",
+      "key_eligibility": "Historical criteria, not an enrollment opportunity: adult; prior fractionated brain irradiation at least 30 Gy, completed more than six months earlier; no progression in the preceding three months. No current chemotherapy or planned anticancer therapy during the next 30 weeks. Exclusions included current dementia/cognitive-enhancing/neuroleptic/anti-parkinsonian drugs, specified interacting medicines, donepezil allergy, bradycardia/heart block and certain prior investigational brain treatments. The age field says 18+, while narrative says over 18."
+    }
   }
 ]

@@ -2151,5 +2151,43 @@
         "source_url": "https://unclineberger.org/directory/sasha-knowlton/"
       }
     ]
+  },
+  {
+    "id": "musc-storm-eye-neuro-ophthalmology",
+    "name": "MUSC Health Storm Eye Institute: Neuro-Ophthalmology",
+    "kind": "Care program",
+    "location": "Charleston, South Carolina, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Eye"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke"
+    ],
+    "focus": "Assessment of double vision, eye-movement problems and vision loss related to the brain, nerves or eye muscles.",
+    "why_relevant": "The official specialty page explicitly lists experience treating complications of brain tumors, strokes and serious head injuries. It describes care for children and adults, detailed eye-brain evaluation, specialized testing and access to low-vision therapy. It publishes a service-information and appointment request number.",
+    "url": "https://muschealth.org/medical-services/eye-care/neuro-ophthalmology",
+    "search_terms": "brain tumor neuro ophthalmology double vision diplopia blurry vision eye movement alignment vision loss head injury trauma stroke South Carolina Charleston adult pediatric",
+    "caution": "Verified condition-specific assessment route, not confirmation of individual acceptance or a promised recovery. Confirm exact age pathway, referral requirements, insurance and appointment availability. This service does not establish treatment for tumor-related hand weakness. The published phone was not tested; nobody contacted.",
+    "phone": "843-792-2020",
+    "verified_on": "2026-11-29",
+    "source_urls": [
+      "https://muschealth.org/medical-services/eye-care/neuro-ophthalmology",
+      "https://muschealth.org/medical-services/eye-care"
+    ],
+    "contacts": [
+      {
+        "name": "MUSC Health Storm Eye Institute",
+        "phone": "843-792-2020",
+        "role": "Published neuro-ophthalmology information and appointment request line",
+        "source_url": "https://muschealth.org/medical-services/eye-care/neuro-ophthalmology"
+      }
+    ]
   }
 ]
