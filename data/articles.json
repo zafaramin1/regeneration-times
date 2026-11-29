@@ -5960,5 +5960,58 @@
     "limitation": "Selection bias and mixed treatment components limit causal conclusions. Reuses a cohort described in the authors' earlier reports. No isolated hand-dexterity outcome or pediatric evidence.",
     "date_note": "Background research. Full text states online publication June 4, 2014; the publisher's current catalog lists May 26, 2014. September 2014 issue.",
     "verified_on": "2026-11-28"
+  },
+  {
+    "id": "heidelberg-low-frequency-rtms-postoperative-ischemic-motor-deficits-2026",
+    "title": "Heidelberg study of 27 brain tumor patients: magnetic stimulation on the healthy side of the brain tracked with motor recovery after surgery-related strokes",
+    "source": "Neuro-Oncology, EANO 2026 abstract P07.03.A (Jansen and colleagues, Heidelberg University Hospital)",
+    "url": "https://academic.oup.com/neuro-oncology/article-abstract/28/Supplement_5/noag245.214/9105191",
+    "doi": "10.1093/neuonc/noag245.214",
+    "date_published": "2026-11-23",
+    "date_added": "2026-11-29",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Some people lose strength after brain tumor surgery because a small stroke happens in the movement area. This German team gave low-frequency magnetic stimulation through the scalp to the healthy side of the brain, which is thought to calm that side so the injured side can work harder. Over the sessions, both sides of the brain became more responsive and the imbalance between them shrank. Every patient checked at three months had improved, and in those who started out very weak, bigger brain changes went with better recovery. It is a small study without a comparison group, so it shows a promising noninvasive tool rather than proof that it works.",
+    "summary": "Of 2,027 tumor resections at the department between November 2023 and November 2025, 27 patients (mean age 58) with clinically relevant new ischemia-related motor deficits received 1 Hz rTMS over the contralesional motor cortex (900 pulses per session). Tumors included 16 gliomas, 2 metastases, 4 meningiomas and 5 others. Resting motor threshold fell in the stimulated hemisphere (42.9 to 37.7) and, in 11 patients measured, in the lesional hemisphere (50.7 to 40.8); interhemispheric asymmetry decreased. At 3 months, 16 patients were assessed and all showed clinical improvement; in those starting at strength grade 2 or lower (n = 13), motor and NIHSS improvement correlated with the drop in threshold.",
+    "why_it_matters": "Adds recent data on a noninvasive stimulation approach for weakness after brain tumor treatment, and suggests a simple measure that might show who is responding.",
+    "relevance_reason": "Recent, non-surgical brain stimulation for motor deficits caused by brain tumor treatment.",
+    "relevance_score": 8,
+    "evidence_level": "Conference abstract; single-center uncontrolled cohort; adults",
+    "limitation": "No sham or control group, so natural recovery cannot be separated from the stimulation effect. Only 16 of 27 had 3-month data. Weakness came from surgery-related strokes, not long-standing tumor damage. Not peer-reviewed as a full paper.",
+    "verified_on": "2026-11-29"
+  },
+  {
+    "id": "linkoping-neuro-visual-rehabilitation-pilocytic-astrocytoma-case-2024",
+    "title": "Prism glasses and eye-teaming exercises eased double vision and reading strain in a boy after a brain tumor, one case report",
+    "source": "Journal of Pediatric Rehabilitation Medicine (Ertzgaard and colleagues, Linkoping University Hospital)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11307090/",
+    "doi": "10.3233/PRM-220127",
+    "date_published": "2024-06-26",
+    "date_added": "2026-11-29",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "After treatment for a slow-growing cerebellar tumor (pilocytic astrocytoma), a Swedish boy had double vision now and then, blurry vision, eye strain headaches and trouble keeping up with reading, even though routine eye exams looked normal. A detailed eye-movement checkup found problems with how his eyes worked together and focused up close. He followed a four-month program of reading glasses with prisms, tinted lenses, and home exercises for eye teaming and eye movements, guided by an optometrist, nurse and occupational therapist. He improved within four weeks, and gains held at eight months. It is one person, but it shows that hidden eye-coordination problems after a brain tumor can be found and trained without surgery.",
+    "summary": "A 9-year-old boy had a 5.5 cm right cerebellar pilocytic astrocytoma (WHO grade 1) removed in 2014 with no further oncological treatment. Years later he reported intermittent double and blurred vision, near-work headaches, poor reading endurance and visual-motion sensitivity. Neuro-visual testing found vergence and accommodation problems. A structured program (prism reading glasses, tinted glasses, individualized eye-teaming, near-vision and eye-movement training) produced improvement after four weeks; follow-ups at two, four and eight months showed normalized performance in all targeted visual functions, though visual-motion sensitivity persisted.",
+    "why_it_matters": "Points to a low-cost, non-surgical screening and training approach for eye coordination problems after brain tumors, which routine exams can miss.",
+    "relevance_reason": "Non-surgical eye-movement rehab after a pilocytic astrocytoma; back-catalog.",
+    "relevance_score": 7,
+    "evidence_level": "Single case report; child; clinic program",
+    "limitation": "One patient, no control. The tumor was cerebellar and fully removed, so results may not apply to deep midline tumors or vertical gaze palsy.",
+    "date_note": "Back-catalog item. Crossref lists June 26, 2024 publication.",
+    "verified_on": "2026-11-29"
   }
 ]
