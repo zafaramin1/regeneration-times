@@ -6140,5 +6140,32 @@
     "evidence_level": "Published protocol for a Delphi expert-consensus study; no patient outcome data",
     "limitation": "Expert agreement is not proof that music therapy improves speech, coordination or movement. Focuses on children after posterior fossa surgery, not on other tumor locations or adults.",
     "verified_on": "2026-11-30"
+  },
+  {
+    "id": "west-china-ecog-hand-motor-mapping-glioma-2025",
+    "title": "Hand-motor mapping study finds more dispersed finger-control sites near gliomas",
+    "source": "International Journal of Surgery (Chang and colleagues, West China Hospital)",
+    "url": "https://doi.org/10.1097/JS9.0000000000002277",
+    "doi": "10.1097/JS9.0000000000002277",
+    "date_published": "2025-02-04",
+    "date_added": "2026-11-30",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "Researchers recorded electrical signals from the brain surface during awake glioma surgery while patients moved fingers and wrists. They compared 15 people with tumors involving motor regions against 12 whose tumors spared those regions. Finger-control sites were more spread out and overlapping in the motor-region group. This studied mapping for surgical planning, not a treatment for impaired hand use.",
+    "summary": "ECoG recordings were analyzed offline and compared with direct electrical stimulation. Mapping performance varied by movement task and signal frequency. All 27 participants had gliomas; there was no healthy comparison group. Eligibility was ages 18-65, without severe motor dysfunction and able to perform awake tasks. The authors explicitly caution that evidence is insufficient for routine ECoG mapping.",
+    "why_it_matters": "Tests how hand-control maps may differ near tumors, where anatomy alone can be misleading.",
+    "evidence_level": "Small observational human mapping comparison; selected adults; experimental assessment method",
+    "relevance_score": 8,
+    "limitation": "No demonstrated postoperative hand-recovery benefit or pediatric evidence. Limited electrode coverage, anesthetic effects and unvalidated recording sites constrain interpretation. Overlap with other institutional reports is unquantified.",
+    "date_note": "Background research: published online February 4, 2025; April issue.",
+    "verified_on": "2026-11-30"
   }
 ]

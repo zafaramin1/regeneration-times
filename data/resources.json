@@ -2189,5 +2189,45 @@
         "source_url": "https://muschealth.org/medical-services/eye-care/neuro-ophthalmology"
       }
     ]
+  },
+  {
+    "id": "rehab-pacific-neurotrauma-spasticity-assessment",
+    "name": "Rehabilitation Hospital of the Pacific: NeuroTrauma Recovery and Spasticity Assessment",
+    "kind": "Care program",
+    "location": "Honolulu, Hawaii, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma",
+      "Stroke"
+    ],
+    "focus": "Neurological rehabilitation, daily hand-use assessment and a Physicians Clinic spasticity route.",
+    "why_relevant": "The NeuroTrauma Recovery Program explicitly lists central nervous system tumors, traumatic brain injury, spinal cord injury, stroke and motor-vehicle injuries. It provides physical, cognitive and psychosocial assessment and help with eating, dressing and handwriting. The official FAQ separately lists spasticity among Physicians Clinic programs. The program publishes the clinic's location and contact number.",
+    "url": "https://www.rehabhospital.org/programs/neurotrauma-recovery-program",
+    "search_terms": "brain tumor spinal tumor brain injury spinal cord injury accident hand arm weakness handwriting clenching spasticity neuro rehabilitation Hawaii Honolulu",
+    "caution": "Verified program diagnoses and general hand-use/spasticity assessment routes, not confirmed acceptance of every tumor-related hand problem or a dystonia service. An accident alone does not identify brain, spinal cord or peripheral-nerve injury; peripheral-nerve/brachial-plexus care is not confirmed here. Age eligibility is unstated: confirm adult/pediatric pathway, referral, insurance/facility charges and availability. Published phone not tested; nobody contacted.",
+    "phone": "808-544-3325",
+    "verified_on": "2026-11-30",
+    "source_urls": [
+      "https://www.rehabhospital.org/programs/neurotrauma-recovery-program",
+      "https://www.rehabhospital.org/frequently-asked-questions"
+    ],
+    "contacts": [
+      {
+        "name": "REHAB Hospital of the Pacific Physicians Clinic",
+        "phone": "808-544-3325",
+        "role": "Published clinic contact for the NeuroTrauma Recovery Program",
+        "source_url": "https://www.rehabhospital.org/programs/neurotrauma-recovery-program"
+      }
+    ]
   }
 ]
