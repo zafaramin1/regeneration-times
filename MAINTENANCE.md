@@ -21,6 +21,15 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### November 30, 2026
+
+- Continued the recorded pair: `hf-nrtms-hand-knob-glioma-motor-deficits-rct-neuroimage-clin` and `low-frequency-rtms-hand-recovery-rct-2024`. Checked original full-text methods, results and limitations at https://pmc.ncbi.nlm.nih.gov/articles/PMC12996816/ and https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2024.1368924/full. Retained publication dates, stable IDs, original links and all other entries; added verified DOIs, dedicated limitations and source-check dates.
+- Softened the hand-area headline, distinguished strength results from the nonsignificant overall Fugl-Meyer treatment effect, and retained uncertainty about mechanism and overlap with the separately covered same-center pilot. Its cited pilot's PMC page returned a browser challenge in this run; that is not a dead-link finding and cross-report participant overlap remains unquantified.
+- Retrieved the linked NCT05803057 registry API directly on November 30: Unknown status, last updated May 3, 2023, no posted registry results. Added its public link and stale-status note, distinguishing the published paper from registry results. Registry primary outcome is full strength recovery; mean strength improvement should not be read as proof of that endpoint. The registry describes 64 planned participants and narrower age criteria than the 30-person paper, so the report's measured sample is used rather than treating registry plans as completed results.
+- Kept the 2024 trial's negative primary outcome visible, with uncertainty interval, exploratory early hand finding and missing follow-up limitations. Its cohort is reused in the separately covered 2025 multicenter analysis; neither duplicate participants nor an independent confirmation were added. Both reports concern adults early after tumor surgery, not demonstrated pediatric or longstanding-deficit benefit.
+- Checks: valid JSON, 227 unique article IDs and 62 unique resource IDs; exactly two article objects changed, with no duplicate canonical source URLs or dedicated DOI fields. app.js syntax passes. Full-app DOM integration passed searches, opening quick/full details, limitations/source dates/original and registry links, saved reading, and Escape focus return. No script or layout changed; no new rendered-browser/mobile or screen-reader audio check.
+- Publication verification pending below. Remaining gaps: 30 dedicated limitations, 18 source-check dates. Next rotating pair: `sma-glioma-resection-recovery-15-year-cohort` and `facial-nerve-rehab-tens-cpa-tumor-surgery`. Continue phone/screen-reader checks recorded November 27. Collector, resources, private helpers, access, forms and billing unchanged. No owner decision required.
+
 ### November 29, 2026
 
 - Continued the recorded pair: `nrtms-postsurgical-paresis-brain-tumor-multicenter-j-neurooncol` and `columbia-rtms-motor-recovery-after-brain-tumor-surgery-nct07530536`; refreshed linked resource `columbia-postoperative-motor-trial`.
