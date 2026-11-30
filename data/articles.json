@@ -6054,5 +6054,91 @@
       "location": "United States",
       "key_eligibility": "Historical criteria, not an enrollment opportunity: adult; prior fractionated brain irradiation at least 30 Gy, completed more than six months earlier; no progression in the preceding three months. No current chemotherapy or planned anticancer therapy during the next 30 weeks. Exclusions included current dementia/cognitive-enhancing/neuroleptic/anti-parkinsonian drugs, specified interacting medicines, donepezil allergy, bradycardia/heart block and certain prior investigational brain treatments. The age field says 18+, while narrative says over 18."
     }
+  },
+  {
+    "id": "vcu-tavns-ear-stimulation-radiation-necrosis-nct07680127",
+    "title": "Virginia trial will test a gentle ear-clip nerve stimulator for brain swelling after tumor radiation",
+    "source": "ClinicalTrials.gov (Virginia Commonwealth University)",
+    "url": "https://clinicaltrials.gov/study/NCT07680127",
+    "date_published": "2026-11-12",
+    "date_added": "2026-11-30",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human trial"
+    },
+    "quick_read": "This planned trial tests a small device that sends mild electrical pulses through the skin of the outer ear to reach the vagus nerve, with no implant. It is for adults who had radiation for a glioma or a brain metastasis and now have possible radiation damage with swelling in the brain. Half the people get real stimulation and half get a sham, and the team will compare brain scans, tissue and blood markers of swelling and inflammation. It is an early test of whether a noninvasive nerve stimulator could calm swelling that can worsen nerve symptoms after tumor treatment.",
+    "summary": "Multi-center, randomized, blinded trial of transcutaneous auricular vagus nerve stimulation (taVNS) versus sham for radiation necrosis-related cerebral edema, planned enrollment 40. Outcomes include changes in contrast-enhancing area and edema on imaging, inflammatory markers and blood-brain barrier permeability markers from tissue and blood. Participants must also be candidates for biopsy and laser interstitial thermal therapy (LITT) of the lesion, which is part of their care pathway.",
+    "why_it_matters": "One of few trials testing a noninvasive nerve stimulator against a tumor-treatment brain complication.",
+    "relevance_reason": "Brain tumor, noninvasive stimulation, but aimed at radiation necrosis swelling rather than movement recovery, and only for people already headed to LITT.",
+    "relevance_score": 6,
+    "evidence_level": "Randomized, blinded, sham-controlled trial registration (not yet recruiting); no results",
+    "limitation": "Outcomes are imaging and lab markers, not hand, arm or walking function. Only people with radiation history who are LITT candidates can join, so it does not apply to people who never had radiation.",
+    "date_note": "Registry record last updated November 12, 2026; estimated start November 30, 2026.",
+    "verified_on": "2026-11-30",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07680127",
+    "trial_status": {
+      "status": "Not yet recruiting; estimated start November 30, 2026; registry last updated November 12, 2026; checked November 30, 2026",
+      "phase": "Not applicable (device study)",
+      "location": "Virginia Commonwealth University, Richmond, Virginia, USA (listed as multi-center)",
+      "key_eligibility": "Age 18+. Tumor-related damage allowed: must have a glioma or brain metastasis previously treated with radiation, MRI findings of possible radiation necrosis within 6 weeks, and be a candidate for biopsy and LITT. Must be able to stop corticosteroids at least 5 days before stimulation (stable replacement doses may be discussed). Exclusions include new deficits needing dexamethasone, recent bevacizumab, other investigational necrosis treatment, heart conduction disorders or implanted electronic devices, active inflammatory bowel disease, and pregnancy or breastfeeding."
+    }
+  },
+  {
+    "id": "kennedy-krieger-online-processing-speed-training-pediatric-brain-tumor-nct07558473",
+    "title": "Johns Hopkins and Kennedy Krieger study will test 15-minute daily online brain training for young brain tumor patients",
+    "source": "ClinicalTrials.gov (Hugo W. Moser Research Institute at Kennedy Krieger)",
+    "url": "https://clinicaltrials.gov/study/NCT07558473",
+    "date_published": "2026-11-03",
+    "date_added": "2026-11-30",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "This planned study offers children and young adults with a primary brain tumor an online computer training program aimed at thinking speed, attention and working memory. Participants train for about 15 minutes a day, 5 days a week, for 8 weeks, with a weekly check-in from a coach, and take thinking tests before and after. It can be done during or after cancer treatment. It is an early look at whether a simple home program is practical and helpful for the slowed thinking many brain tumor survivors live with.",
+    "summary": "Single-arm feasibility and acceptability study (no comparison group) of an online computerized cognitive training program focused on processing speed, planned enrollment 300. Main questions: is it feasible during and after treatment, is it acceptable to children and caregivers, and does neuropsychological functioning improve on pre and post testing.",
+    "why_it_matters": "Targets processing speed, a common long-term problem after childhood brain tumors, with a low-burden home program.",
+    "relevance_reason": "Brain tumor survivorship and non-surgical rehab, but cognitive rather than movement, limited to recent diagnoses at one program.",
+    "relevance_score": 5,
+    "evidence_level": "Single-arm feasibility study registration (not yet recruiting); no results",
+    "limitation": "No control group, so any gains cannot be firmly credited to the training. Open only to people within five years of diagnosis receiving care at Johns Hopkins, and people whose motor or vision problems prevent computer use are excluded.",
+    "date_note": "Registry record last updated November 3, 2026; estimated start December 30, 2026.",
+    "verified_on": "2026-11-30",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07558473",
+    "trial_status": {
+      "status": "Not yet recruiting; estimated start December 30, 2026; registry last updated November 3, 2026; checked November 30, 2026",
+      "phase": "Not applicable (behavioral study)",
+      "location": "Kennedy Krieger Institute, Baltimore, Maryland, USA",
+      "key_eligibility": "Ages 5 to 25. Tumor-related damage allowed: must have a primary brain tumor diagnosed within the last five years and receive care through the Johns Hopkins neuro-oncology program. Excluded: significant visual, hearing, motor or cognitive impairment that prevents using the computer training, or acute medical status such as high short-term mortality risk."
+    }
+  },
+  {
+    "id": "music-therapy-pediatric-posterior-fossa-syndrome-delphi-protocol-2026",
+    "title": "International experts set out to write the first music therapy guidelines for children with posterior fossa syndrome after tumor surgery",
+    "source": "PLoS One (Burns and colleagues, University of Limerick)",
+    "url": "https://doi.org/10.1371/journal.pone.0358571",
+    "doi": "10.1371/journal.pone.0358571",
+    "date_published": "2026-09-25",
+    "date_added": "2026-11-30",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Posterior fossa syndrome can follow surgery for tumors at the back of the brain in children, causing loss of speech, poor coordination (ataxia), emotional changes and thinking problems. This paper describes how an international group will build consensus guidelines for using music therapy in these children. Family members, music therapists and other clinicians in North America, Europe and Australia will first set priorities, then at least 30 experienced therapists will rate recommendations over several rounds. It does not test whether music therapy works, but it aims to give families and hospitals a more consistent, non-surgical rehab approach.",
+    "summary": "Study protocol for a two-phase consensus process. Phase 1: pre-Delphi consultation with three regional advisory panels (North America, Europe, Australia) including family representatives, music therapists, allied health professionals and doctors. Phase 2: international Delphi with at least 30 experienced pediatric music therapists over three to five rounds; consensus defined in advance as at least 80% agreement, reported per DELPHISTAR. The authors note that rarity and variability of the syndrome make standard trials hard, and evidence on effective therapies is limited.",
+    "why_it_matters": "Addresses rehab for speech, coordination and mood problems after posterior fossa tumor surgery, an area with little guidance.",
+    "relevance_reason": "Brain tumor related, non-surgical rehab, pediatric posterior fossa syndrome; protocol only, no outcome data.",
+    "relevance_score": 5,
+    "evidence_level": "Published protocol for a Delphi expert-consensus study; no patient outcome data",
+    "limitation": "Expert agreement is not proof that music therapy improves speech, coordination or movement. Focuses on children after posterior fossa surgery, not on other tumor locations or adults.",
+    "verified_on": "2026-11-30"
   }
 ]
