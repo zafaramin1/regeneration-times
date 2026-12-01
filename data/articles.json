@@ -6174,5 +6174,30 @@
     "limitation": "No demonstrated postoperative hand-recovery benefit or pediatric evidence. Limited electrode coverage, anesthetic effects and unvalidated recording sites constrain interpretation. Overlap with other institutional reports is unquantified.",
     "date_note": "Background research: published online February 4, 2025; April issue.",
     "verified_on": "2026-11-30"
+  },
+  {
+    "id": "nara-ives-emg-triggered-stimulation-leg-after-glioma-surgery-2022",
+    "title": "Muscle-triggered electrical stimulation during walking practice helped one man's weak leg after brain tumor surgery",
+    "source": "Journal of Physical Therapy Science (Nara Medical University)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9170483/",
+    "doi": "10.1589/jpts.34.473",
+    "date_published": "2022-06-06",
+    "date_added": "2026-12-01",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Leg",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "quick_read": "This Japanese case report followed a man in his 40s whose left leg stayed weak, with foot drop, after a second operation for an oligodendroglioma, a slow-growing brain tumor. Regular physical and occupational therapy alone had not fixed his walking. The team added a small portable stimulator with skin pads on the thigh and shin muscles that boosts the muscle's own effort: the harder he tried to move, the more help the device gave. After walking practice with it, his walking got a little faster and his standing balance was steadier. It is only one patient, but it shows a noninvasive, effort-driven stimulation option that rehab teams can try for leg weakness after a brain tumor.",
+    "summary": "Single case of chronic lower-limb hemiplegia after craniotomy for a frontal-lobe oligodendroglioma (IDH-mutant, 1p/19q-codeleted). Starting about 40 days after surgery, gait training used an integrated volitional control electrical stimulator (IVES), an EMG-triggered functional electrical stimulation device, in power-assist mode on the rectus femoris and sensor-trigger mode on the tibialis anterior. After training, 10-meter walk time improved, sway area on static posturography decreased with eyes open and closed, and muscle synergy analysis showed more differentiated muscle activation patterns. The authors conclude that EMG-triggered stimulation may enhance sensory-motor integration in chronic post-tumor leg weakness.",
+    "why_it_matters": "A noninvasive, skin-surface device that rewards the person's own effort, tested specifically in leg weakness after brain tumor surgery.",
+    "relevance_reason": "Brain tumor and non-surgical stimulation with rehab, but a single case about leg weakness rather than tremor or hand control.",
+    "relevance_score": 6,
+    "evidence_level": "Single case report; no control; short-term measurements only",
+    "limitation": "One patient, no comparison group and no long-term follow-up, so the benefit cannot be separated from ongoing rehab or natural recovery. The device studied is a Japanese product and may not be available everywhere.",
+    "date_note": "Published June 2022; added as an older non-surgical item not previously on the site.",
+    "verified_on": "2026-12-01"
   }
 ]
