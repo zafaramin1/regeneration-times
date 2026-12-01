@@ -21,6 +21,15 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 1, 2026
+
+- Continued the recorded pair: `sma-glioma-resection-recovery-15-year-cohort` and `facial-nerve-rehab-tens-cpa-tumor-surgery`. Rewrote both in plain English, added dedicated limitations, verified DOI fields and source-check dates. Preserved stable IDs, publication/addition dates, original links and all other entries.
+- SMA source check: https://pubmed.ncbi.nlm.nih.gov/42556065/ and the publisher's pre-proof PDF https://www.sciencedirect.com/science/article/pii/S0303846726002908/pdf. DOI redirect failed and publisher HTML/direct PDF download returned 403; web retrieval of the pre-proof PDF succeeded. Final typeset full text was not checked. The published citation and pre-proof are one study, not independent evidence. The revised summary distinguishes neurological improvement from daily function and limits prediction from this adult cohort.
+- Facial-nerve source check: full text https://pmc.ncbi.nlm.nih.gov/articles/PMC13389615/, including methods, tables and limitations. Flagged inconsistent group labels and out-of-range scale reporting; removed the broad treatment-forward headline. The original dates were retained; the unconfirmed issue-date claim was removed. Neither report establishes a pediatric or general recovery treatment. No provider contact or recruitment claim was added.
+- No AGENTS.md in the repository tree. Checked current README, site files and recent collector commits. Identity checks found no duplicate canonical article URLs or dedicated DOI values; the two cohorts have distinct centers and study periods. No entries were deleted or added by this change.
+- Checks: valid JSON, 229 unique article IDs and 63 unique resource IDs; exactly two article objects changed. app.js syntax passed. Full-app DOM integration passed both searches, quick/full reading, limitation/source-date/source-link display, saved reading, and Escape/focus return. No behavior/layout edits or new rendered-browser/mobile/screen-reader-audio checks.
+- Publication verification pending. Remaining gaps: 28 dedicated limitations and 16 source-check dates. Next rotating pair: `actino-intensive-exercise-high-grade-glioma-chemotherapy` and `nvg-291-restore-phase3-first-dosed`, checking outcome strength and sponsor/registry status rather than treating dosing announcements as efficacy. Phone/screen-reader checks remain pending. Collector, care resources, forms, private helpers, access and billing unchanged. No owner decision required.
+
 ### November 30, 2026
 
 - Continued the recorded pair: `hf-nrtms-hand-knob-glioma-motor-deficits-rct-neuroimage-clin` and `low-frequency-rtms-hand-recovery-rct-2024`. Checked original full-text methods, results and limitations at https://pmc.ncbi.nlm.nih.gov/articles/PMC12996816/ and https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2024.1368924/full. Retained publication dates, stable IDs, original links and all other entries; added verified DOIs, dedicated limitations and source-check dates.

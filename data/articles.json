@@ -93,7 +93,7 @@
   },
   {
     "id": "sma-glioma-resection-recovery-15-year-cohort",
-    "title": "Most severe weakness after surgery near the brain's supplementary motor area improved within 3 months, 15-year study finds",
+    "title": "Adult SMA glioma surgery cohort: early weakness often eased, but daily function could lag",
     "source": "Clinical Neurology and Neurosurgery (Haukeland University Hospital, Bergen)",
     "url": "https://doi.org/10.1016/j.clineuro.2026.109598",
     "date_published": "2026-07-31",
@@ -105,17 +105,20 @@
       "approach": "Surgery",
       "stage": "Human study"
     },
-    "summary": "This retrospective single-center cohort followed 46 adults who had grade 2 to 4 gliomas removed in or next to the supplementary motor area (SMA) between 2009 and 2024. On the first day after surgery, 54.3% had severe motor deficits and 56.5% had severe language problems, typical of SMA syndrome; by first follow-up both had fallen to 8.9%. Most patients recovered markedly within 3 months, though some kept mild motor or language difficulties and lower ECOG performance status, and older age was linked to lasting arm weakness. Gross total resection was achieved in 71.7%, 30-day mortality was 0%, 39% went to specialized rehabilitation at discharge, and 85% of those sent home received community rehabilitation.",
-    "quick_read": "Surgery for tumors near a brain area called the supplementary motor area can cause sudden, dramatic weakness and speech problems right after the operation. This Norwegian study looked back at 46 adults treated over 15 years and found that more than half had severe weakness the day after surgery. By their first follow-up visit, fewer than 1 in 10 still had severe weakness, and most had improved a great deal within three months. Some people kept mild problems, especially older patients with arm weakness, so rehabilitation and planning ahead still matter.",
-    "why_it_matters": "It gives patients and families a realistic, mostly hopeful picture of recovery after this kind of surgery, and shows how often rehabilitation was needed. It is a small retrospective study from one center, so individual outcomes vary.",
+    "summary": "Records covered 2009-2024. Severe motor deficits fell from 54.3% on day one to 8.9% at first follow-up (median three months, range 2.5-4.5). Rehabilitation needs were substantial. Older age was associated with persistent arm weakness in exploratory analysis.",
+    "quick_read": "Researchers reviewed 46 adults after glioma surgery near the supplementary motor area (SMA). Severe early weakness often improved by follow-up, typically around three months. Better strength did not always mean a full return to everyday function.",
+    "why_it_matters": "Recovery assessment should include daily function alongside strength.",
     "relevance_score": 9,
     "relevance_reason": "Direct data on recovery of movement after brain tumor surgery, with rehab needs.",
-    "evidence_level": "Human study (retrospective single-center cohort, 46 patients)",
-    "date_note": "Published online 2026-07-31; print issue November 2026."
+    "evidence_level": "Single-center retrospective cohort; 46 adults",
+    "date_note": "Online July 31, 2026; November issue. Checked PubMed and publisher pre-proof PDF; final full-text page was blocked.",
+    "limitation": "Small retrospective cohort, without a treatment comparison. Clinical categories were reconstructed from records; care changed over 15 years. Fine-hand function and patient-reported outcomes were not systematically assessed. This does not predict an individual's recovery or establish benefit for children, brainstem injuries or longstanding deficits.",
+    "doi": "10.1016/j.clineuro.2026.109598",
+    "verified_on": "2026-12-01"
   },
   {
     "id": "facial-nerve-rehab-tens-cpa-tumor-surgery",
-    "title": "Electrical stimulation added to rehab was linked to better facial nerve recovery after surgery for tumors at the base of the brain",
+    "title": "Facial-nerve rehabilitation study reports group differences, with important reporting caveats",
     "source": "European Journal of Translational Myology",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389615/",
     "date_published": "2026-03-02",
@@ -127,13 +130,16 @@
       "approach": "Rehab",
       "stage": "Human study"
     },
-    "summary": "This single-center retrospective cohort included adults who had cerebellopontine angle (CPA) tumors removed between 2018 and 2023 with a confirmed facial nerve injury that needed surgical reconstruction. Patients were grouped by the rehabilitation they received in routine care: standard therapy, standard therapy plus transcutaneous electrical nerve stimulation (TENS), or a multimodal plan combining TENS with targeted drug support. Over 12 months, facial function was measured with the House-Brackmann, Yanagihara and Sunnybrook scales, the Facial Disability Index, and surface and needle EMG. All groups improved, the groups with TENS improved more, and the multimodal group showed the largest gains in facial symmetry, voluntary movement and patient-reported function, even after adjusting for other factors.",
-    "quick_read": "Tumors at the base of the brain, in an area called the cerebellopontine angle, can injure the nerve that moves the face during surgery. This study looked back at patients whose facial nerve had to be repaired during that surgery and compared the rehab they received afterward. Everyone improved over a year, but people whose rehab included mild electrical stimulation through the skin recovered more, and those who also got targeted medication did best. Because patients were not randomly assigned, it shows a link rather than proof, and the authors call for prospective trials.",
-    "why_it_matters": "Facial weakness is one of the most visible cranial nerve problems after brain tumor surgery, and this points to practical rehab options that may help. The study is retrospective, the number of patients per group is limited, and treatment was not randomized.",
+    "summary": "Patients aged 18-65 were treated at one center during 2018-2023 and followed for 12 months. The paper reports associations with better facial function; it cannot isolate the effects of stimulation or individual medicines.",
+    "quick_read": "This study reviewed 127 adults after facial-nerve reconstruction following cerebellopontine angle tumor surgery. Researchers compared routine care, added electrical stimulation (TENS), and stimulation plus a medication package. The combined group reportedly improved most, but treatment was not randomly assigned.",
+    "why_it_matters": "A research lead for discussion, not a validated treatment recipe.",
     "relevance_score": 8,
     "relevance_reason": "Cranial nerve (facial) deficit after brain tumor surgery with a rehab and stimulation comparison.",
-    "evidence_level": "Human study (retrospective single-center cohort)",
-    "date_note": "Published online 2026-03-02; issue dated 2026-07-03. CPA tumors such as vestibular schwannomas sit beside the brainstem at the base of the brain."
+    "evidence_level": "Single-center retrospective cohort; 127 adults; reporting inconsistencies",
+    "date_note": "Published March 2, 2026, according to the PMC citation.",
+    "limitation": "Nonrandom treatment, unmeasured adherence and bundled therapies limit causal conclusions. Group labels conflict between methods and discussion; Table 6 reports a House-Brackmann mean below the scale's stated minimum. These reporting problems need clarification. This is not pediatric evidence or evidence for restoring hearing, eye alignment or limb movement.",
+    "doi": "10.4081/ejtm.2026.14835",
+    "verified_on": "2026-12-01"
   },
   {
     "id": "actino-intensive-exercise-high-grade-glioma-chemotherapy",
