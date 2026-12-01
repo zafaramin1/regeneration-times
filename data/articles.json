@@ -6199,5 +6199,32 @@
     "limitation": "One patient, no comparison group and no long-term follow-up, so the benefit cannot be separated from ongoing rehab or natural recovery. The device studied is a Japanese product and may not be available everywhere.",
     "date_note": "Published June 2022; added as an older non-surgical item not previously on the site.",
     "verified_on": "2026-12-01"
+  },
+  {
+    "id": "mdanderson-drum-pad-hand-monitoring-glioma-case-2025",
+    "title": "Drum-pad monitoring during glioma surgery: one adult's early hand weakness resolved by six months",
+    "source": "Case Reports in Oncological Medicine (Asman and colleagues, MD Anderson)",
+    "url": "https://doi.org/10.1155/crom/4625899",
+    "doi": "10.1155/crom/4625899",
+    "date_published": "2025-02-25",
+    "date_added": "2026-12-01",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Surgery",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "In this published adult case, surgeons monitored drum-pad playing during awake surgery for a glioma near the brain's hand-control area. A change in rhythm accompanied new hand weakness near the end of resection. Early postoperative hand and wrist weakness was reported, followed by full hand function at six months. This was surgical monitoring, not a trial of drumming as rehabilitation.",
+    "summary": "The team combined preoperative navigated magnetic-stimulation mapping and movement-pathway imaging with brain-surface electrical recordings during surgery. MRI showed gross total resection. Early right-hand intrinsic and wrist-extensor strength was graded 4/5. Baseline drumming ability was maintained at one year. The tumor was an IDH-mutant grade 2 astrocytoma.",
+    "why_it_matters": "Shows how a skilled hand task can reveal movement changes during surgery.",
+    "evidence_level": "Single adult case report; no comparison group",
+    "relevance_score": 7,
+    "limitation": "Cannot establish that this monitoring strategy caused recovery or outperformed standard mapping. Not evidence for treating longstanding hand impairment or children. Overlap with larger institutional surgical series is not reported.",
+    "date_note": "Background research: first published February 25, 2025.",
+    "verified_on": "2026-12-01"
   }
 ]

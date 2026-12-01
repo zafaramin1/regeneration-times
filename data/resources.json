@@ -2229,5 +2229,48 @@
         "source_url": "https://www.rehabhospital.org/programs/neurotrauma-recovery-program"
       }
     ]
+  },
+  {
+    "id": "uva-hand-peripheral-nerve-brachial-plexus-assessment",
+    "name": "UVA Health Hand Surgery: Peripheral Nerve and Brachial Plexus Assessment",
+    "kind": "Care program",
+    "location": "Charlottesville, Virginia, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Peripheral nerve",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Trauma"
+    ],
+    "focus": "Assessment of traumatic arm/hand paralysis, brachial-plexus and peripheral-nerve injuries; hand therapy and arm/hand spasticity expertise.",
+    "why_relevant": "The official hand-surgery page explicitly lists complete shoulder, elbow, wrist or hand paralysis after trauma as a reason for evaluation. It describes peripheral-nerve/brachial-plexus surgery, nerve and tendon transfers, surgical spasticity care and coordination with hand therapists. Brent DeGeorge's institutional profile confirms brachial-plexus/peripheral-nerve expertise and reconstruction after trauma.",
+    "url": "https://www.uvahealth.com/specialties/hand-surgery",
+    "search_terms": "accident trauma arm hand paralysis brachial plexus peripheral nerve weakness numbness sensation grasp release dexterity spasticity hand therapy Virginia Charlottesville Brent DeGeorge",
+    "caution": "Confirmed condition-specific assessment route, not individual acceptance or a promised outcome. An accident alone does not locate an injury: brain, spinal cord and peripheral nerves require separate assessment. Brain-tumor hand-recovery care is not confirmed by these pages. Age eligibility is unstated: confirm adult/pediatric pathway, injury timing, referral, insurance and availability. Published contacts not tested; nobody contacted.",
+    "phone": "434-924-2663",
+    "verified_on": "2026-12-01",
+    "source_urls": [
+      "https://www.uvahealth.com/specialties/hand-surgery",
+      "https://www.uvahealth.com/providers/BRENT-DEGEORGE-1912221755",
+      "https://www.uvahealth.com/treatments/peripheral-nerve-surgery"
+    ],
+    "contacts": [
+      {
+        "name": "UVA Health Hand Surgery, Charlottesville",
+        "phone": "434-924-2663",
+        "role": "Published Charlottesville appointment line",
+        "source_url": "https://www.uvahealth.com/specialties/hand-surgery"
+      },
+      {
+        "name": "Brent R. DeGeorge, MD",
+        "phone": "434-982-4263",
+        "role": "Published primary clinical phone at UVA Hand Center",
+        "source_url": "https://www.uvahealth.com/providers/BRENT-DEGEORGE-1912221755"
+      }
+    ]
   }
 ]
