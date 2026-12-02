@@ -6232,5 +6232,80 @@
     "limitation": "Cannot establish that this monitoring strategy caused recovery or outperformed standard mapping. Not evidence for treating longstanding hand impairment or children. Overlap with larger institutional surgical series is not reported.",
     "date_note": "Background research: first published February 25, 2025.",
     "verified_on": "2026-12-01"
+  },
+  {
+    "id": "sma-syndrome-glioma-recovery-norway-sno-2026",
+    "title": "Norwegian study of 46 adults: weakness after glioma surgery near the supplementary motor area mostly eased within three months",
+    "source": "Neuro-Oncology, SNO 2026 abstract (Mahesparan and colleagues, Haukeland University Hospital)",
+    "url": "https://doi.org/10.1093/neuonc/noag245.575",
+    "doi": "10.1093/neuonc/noag245.575",
+    "date_published": "2026-11-23",
+    "date_added": "2026-12-02",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm"
+    ],
+    "quick_read": "Doctors in Norway looked back at 46 adults who had a glioma removed from the supplementary motor area, a brain region that helps start and plan movement. The day after surgery, about half had severe weakness and more than half had trouble speaking. Movement improved quickly, and most people had normal strength again within about three months, while speech problems usually faded to mild word-finding trouble. Older age was linked to arm weakness that lasted longer, and most patients needed rehabilitation, which the authors say should start early and be structured.",
+    "summary": "Retrospective single-center cohort of 46 adults after resection of supplementary motor area gliomas. On postoperative day 1, 54% had severe motor deficits and 59% had speech impairment. Most regained normal strength within 3 months (median first follow-up). Older age independently predicted persistent arm weakness at first follow-up. Performance status and walking dropped sharply on day 1 and improved substantially by follow-up, though many still had moderate limitations. Most patients needed rehabilitation, especially those with motor deficits.",
+    "why_it_matters": "Gives a realistic recovery timeline for movement and speech after this kind of brain tumor surgery and supports early, structured rehab.",
+    "relevance_reason": "Brain tumor movement recovery and rehab need; conference abstract, adult, post-surgical cohort.",
+    "relevance_score": 6,
+    "evidence_level": "Conference abstract; retrospective single-center cohort of 46 adults; no comparison group",
+    "limitation": "Abstract only, not a full peer-reviewed paper. Adults only, one center, looked back at records. Describes recovery after surgery, not a test of any rehab method, and does not apply to long-standing deficits.",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "id": "velindre-glioma-prehabilitation-clinic-5-year-sno-2026",
+    "title": "Welsh cancer centre's therapy clinic for adults with glioma: five years, 691 reviews, mostly by video call",
+    "source": "Neuro-Oncology, SNO 2026 abstract (Velindre Cancer Centre, Cardiff)",
+    "url": "https://doi.org/10.1093/neuonc/noag245.070",
+    "doi": "10.1093/neuonc/noag245.070",
+    "date_published": "2026-11-23",
+    "date_added": "2026-12-02",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "Since 2020, a cancer centre in Cardiff has run a clinic where a nurse, occupational therapist, speech therapist, physiotherapist and dietitian see adults with glioma before cancer treatment starts. Over about five years the team carried out 691 reviews, most of them by video call and some by phone. Physiotherapists most often helped with mobility, and occupational therapists most often with fatigue. Most patients kept or improved their quality-of-life scores, showing that this kind of team rehab support can be delivered from home.",
+    "summary": "Retrospective review of all neuro-oncology patients seen at the Velindre prehabilitation clinic from August 2020 to December 2025. Of 691 reviews, 72% were virtual, 21% by telephone and 7% face to face. The most common interventions were treatment-toxicity advice from nurses (85%), mobility interventions from physiotherapy (85%), fatigue management from occupational therapy (66%), communication screening from speech therapy (63%) and nutrition support (66%). 59% needed at least one follow-up visit. Most patients maintained or improved EQ-5D-5L quality-of-life scores.",
+    "why_it_matters": "A working model of joined-up physio, OT and speech support for brain tumor patients, much of it delivered remotely.",
+    "relevance_reason": "Non-surgical team rehab for brain tumor patients; service evaluation, adults.",
+    "relevance_score": 6,
+    "evidence_level": "Conference abstract; retrospective service evaluation; no comparison group",
+    "limitation": "Abstract only. Adults with glioma before cancer treatment, not long-term survivors. No control group, so improvements cannot be credited to the clinic. Does not report detailed movement or hand outcomes.",
+    "verified_on": "2026-12-02"
+  },
+  {
+    "id": "ntms-tractography-motor-map-tracking-rolandic-tumours-2026",
+    "title": "Pilot study tracked how the brain's movement map shifts over a year after tumor surgery near the motor strip",
+    "source": "Brain Communications (accepted manuscript)",
+    "url": "https://doi.org/10.1093/braincomms/fcag451",
+    "doi": "10.1093/braincomms/fcag451",
+    "date_published": "2026-11-19",
+    "date_added": "2026-12-02",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Researchers repeatedly mapped the movement area of the brain in 17 adults with tumors near the motor strip, using noninvasive magnetic stimulation and brain-wiring scans before surgery and up to a year after. The map of hand and arm control moved about 15 millimeters and partly reorganized after surgery. People who had early weakness tended to need stronger magnetic pulses to trigger a muscle response before surgery, and those values returned to normal by six months. Better-preserved movement wiring was loosely linked to better recovery, but the study was small and the authors call the results hypothesis-generating.",
+    "summary": "Seventeen adults with Rolandic tumours (12 WHO grade 2 diffuse gliomas, five non-infiltrative lesions) had navigated TMS and diffusion MRI before surgery and at about 1, 6 and 12 months after. Retention was 71% at 1 month and 65% at 12 months. Early weakness was associated with higher preoperative resting motor threshold, which normalized by 6 months. Motor-map centers shifted posteriorly by about 15 mm. Corticospinal tract boundary measures showed the most consistent exploratory links with functional recovery, but analyses were underpowered.",
+    "why_it_matters": "Shows a noninvasive way to follow how the movement system adapts after brain tumor treatment, which could one day help aim stimulation or rehab.",
+    "relevance_reason": "Brain tumor motor recovery and noninvasive mapping; small adult pilot, assessment only.",
+    "relevance_score": 5,
+    "evidence_level": "Small prospective pilot of 17 adults; exploratory; accepted manuscript before final typesetting",
+    "limitation": "Measurement study, not a treatment. Small sample with dropouts, adults only, and results are exploratory and underpowered.",
+    "verified_on": "2026-12-02"
   }
 ]
