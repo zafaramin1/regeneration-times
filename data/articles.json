@@ -6307,5 +6307,34 @@
     "evidence_level": "Small prospective pilot of 17 adults; exploratory; accepted manuscript before final typesetting",
     "limitation": "Measurement study, not a treatment. Small sample with dropouts, adults only, and results are exploratory and underpowered.",
     "verified_on": "2026-12-02"
+  },
+  {
+    "id": "sydney-connectome-guided-tms-post-glioma-feasibility-2022",
+    "title": "Early network-guided stimulation after glioma surgery: small study tested safety, not proven recovery",
+    "source": "Scientific Reports (Poologaindran and colleagues)",
+    "url": "https://doi.org/10.1038/s41598-022-06766-8",
+    "doi": "10.1038/s41598-022-06766-8",
+    "date_published": "2022-02-23",
+    "date_added": "2026-12-02",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Researchers used brain-network scans to choose magnetic-stimulation targets after glioma surgery. Of 34 patients, 31 began treatment within two weeks. The study reported no seizures during treatment or the following week. Strength and language scores improved within the treated group, but there was no sham or untreated comparison.",
+    "summary": "The aim was safety and feasibility. Theta-burst stimulation ran for five days alongside rehabilitation. Hand/arm or leg weakness and language deficits qualified; motor improvement included functional hand control or assisted walking. Median age was 58. Four patients reported transient headaches; light-headedness, nausea and transient tingling also occurred.",
+    "why_it_matters": "Provides early safety observations for experimental treatment of postoperative motor deficits.",
+    "evidence_level": "Uncontrolled, open-label human feasibility series; experimental postoperative stimulation",
+    "relevance_score": 8,
+    "limitation": "Cannot distinguish stimulation effects from spontaneous recovery or rehabilitation. Short safety follow-up cannot establish long-term safety or durable hand benefit. No pediatric-specific results. The 2021 preprint describes this same study, not independent replication; overlap with other cohorts is unquantified.",
+    "date_note": "Background research: published February 23, 2022.",
+    "verified_on": "2026-12-02"
   }
 ]
