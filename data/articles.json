@@ -143,10 +143,10 @@
   },
   {
     "id": "actino-intensive-exercise-high-grade-glioma-chemotherapy",
-    "title": "Supervised strength and endurance training during chemo was safe and improved fitness and quality of life in high-grade glioma",
+    "title": "Exercise study in high-grade glioma reports fitness gains among completers, with substantial dropout",
     "source": "Neuro-Oncology (ActiNO / MMH trial investigators, Germany)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12908479/",
-    "date_published": "2025-11-01",
+    "date_published": "2025-07-25",
     "date_added": "2026-10-22",
     "category": "Brain Tumor Recovery",
     "tags": {
@@ -155,17 +155,21 @@
       "approach": "Rehab",
       "stage": "Human study"
     },
-    "summary": "In this prospective, single-arm proof-of-concept trial at several German centers, 54 patients with high-grade glioma took part in Active in Neuro-Oncology (ActiNO), a 16-week program of supervised strength and endurance exercise twice a week during chemotherapy. Physical working capacity rose 23%, peak oxygen uptake 13% and peak power 19%, and quality of life, including global health and physical functioning, improved to normative levels. Exercise-related side effects were few and mild (CTCAE grade 1-2) and adherence was 85%, but 48% dropped out, mainly because of disease progression or physical limits.",
-    "quick_read": "People with aggressive brain tumors often lose strength and stamina during treatment. In this German study, 54 patients with high-grade glioma did supervised strength and endurance workouts twice a week for 16 weeks while on chemotherapy. Their fitness improved clearly and their quality of life, including physical functioning, rose to levels seen in the general population. Side effects from the exercise were few and mild, though about half of participants did not finish, mostly because of their illness.",
-    "why_it_matters": "It shows that structured, fairly intense exercise is possible and safe for many people with high-grade glioma during treatment, which supports building it into survivorship and rehab care. There was no control group and many people dropped out, so the size of the benefit is uncertain.",
+    "summary": "Four German centers offered individualized sessions twice weekly for 16 weeks. Exercise-related adverse events were mild or moderate. Week-16 fitness results describe completers, rather than all 54 participants; there was no comparison group.",
+    "quick_read": "Fifty-four adults entered a supervised strength and endurance program during chemotherapy. Among the 28 completing week 16, fitness and selected quality-of-life measures improved. Nearly half dropped out, so this does not show what every patient can expect.",
+    "why_it_matters": "Supports discussing individually assessed, supervised rehabilitation.",
     "relevance_score": 8,
     "relevance_reason": "Neuro-oncology survivorship rehab with physical function and quality of life outcomes.",
-    "evidence_level": "Human study (prospective single-arm proof-of-concept trial, 54 patients)",
-    "date_note": "Issue date 2025-11-01 (Neuro-Oncology volume 27, issue 11)."
+    "evidence_level": "Prospective single-arm proof-of-concept trial; 54 adults, 28 week-16 completers",
+    "date_note": "Online July 25, 2025; November issue. Registry NCT05015543: Completed, updated December 12, 2024, without posted results; this paper reports outcomes.",
+    "limitation": "Participants had relatively high functional status and medical clearance. Dropout and natural recovery could influence results. This does not establish universal safety, survival benefit, restored hand movement or pediatric benefit. It is not an unsupervised exercise prescription.",
+    "doi": "10.1093/neuonc/noaf176",
+    "trial_url": "https://clinicaltrials.gov/study/NCT05015543",
+    "verified_on": "2026-12-02"
   },
   {
     "id": "nvg-291-restore-phase3-first-dosed",
-    "title": "NervGen doses first participant in RESTORE, a Phase 3 trial of NVG-291 for hand function in chronic cervical spinal cord injury",
+    "title": "RESTORE trial of NVG-291 for traumatic cervical spinal cord injury is listed as recruiting; results pending",
     "source": "NervGen press release; ClinicalTrials.gov NCT07799532",
     "url": "https://nervgen.com/nervgen-announces-first-participant-dosed-in-restore-a-phase-3-registrational-study-evaluating-nvg-291-in-chronic-spinal-cord-injury/",
     "trial_url": "https://clinicaltrials.gov/study/NCT07799532",
@@ -178,18 +182,21 @@
       "approach": "Drug",
       "stage": "Recruiting trial"
     },
-    "summary": "NervGen announced that the first participant has been dosed in RESTORE, a randomized, double-blind, placebo-controlled Phase 3 study of NVG-291, an investigational peptide designed to target the inhibitory CSPG-PTP-sigma pathway that can block nerve repair. Participants receive a once-daily injection under the skin (NVG-291 or placebo) for 12 weeks, followed by a 4-week observation period, with an optional open-label extension planned. The primary endpoint is change in hand function measured by the GRASSP Quantitative Prehension score. About 150 adults are expected to enroll across the United States and Canada; the company expects enrollment to finish in the second half of 2027 and topline data in the first half of 2028.",
-    "quick_read": "This is a large, late-stage study of an experimental drug called NVG-291 in adults who injured the spinal cord in their neck one to ten years ago. The drug is designed to block a natural signal that stops damaged nerves from repairing themselves after an injury. Participants get a daily shot under the skin, either the drug or a dummy shot, for 12 weeks, and researchers measure whether their hand function improves. If it works, it could become one of the first medicines aimed at helping people regain hand use years after a spinal cord injury, but results are not expected until 2028 and injuries not caused by trauma are excluded.",
-    "why_it_matters": "This is a late-stage drug trial with hand function as its main goal, which is directly relevant to hand recovery after cervical cord damage. Eligibility is limited to traumatic injuries, though: the registry listing excludes nontraumatic spinal cord injury, ongoing cord compression and malignancy within the past 5 years, so tumor-related compression would likely not qualify.",
+    "summary": "About 150 participants are planned, receiving daily injections for 12 weeks and observation through week 16. The primary outcome is change in combined GRASSP Quantitative Prehension at week 12. The registry has no posted results. The sponsor announcement and registry describe the same trial, not independent confirmations.",
+    "quick_read": "NervGen announced the first participant dosed in RESTORE on October 12, 2026. This trial compares an experimental drug with placebo in adults with traumatic neck-level spinal cord injury. It tests hand function, but the dosing announcement is not evidence that the treatment works.",
+    "why_it_matters": "Keeps a hand-function research opportunity distinct from demonstrated benefit.",
     "relevance_score": 9,
-    "relevance_reason": "Phase 3, recruiting, hand-function primary endpoint; high topical relevance even though tumor-related injury appears ineligible.",
-    "evidence_level": "Human trial (Phase 3 RCT, recruiting; builds on Phase 1b/2a CONNECT SCI)",
+    "relevance_reason": "Hand-function trial in traumatic cervical spinal cord injury; no inference of fit for tumor-related injury.",
+    "evidence_level": "Phase 3 randomized, blinded, placebo-controlled trial; recruiting listing, no posted results",
     "trial_status": {
-      "status": "Recruiting (registry start 2026-09-28; first participant dosed per 2026-10-12 release)",
+      "status": "Recruiting; registry last updated November 6, 2026; checked December 2, 2026",
       "phase": "Phase 3",
-      "location": "Up to 60 sites in the US and Canada; as of the registry check on 2026-10-21, sites in Stamford, CT and Lutherville, MD were listed as recruiting, with 21 more US/Canada sites not yet recruiting",
-      "key_eligibility": "Ages 18-75; traumatic cervical SCI 1-10 years earlier; AIS C or D; motor level C7 or higher on both sides. Excludes nontraumatic SCI, persistent cord compression and malignancy within 5 years (see registry for full criteria)."
-    }
+      "location": "Registry lists 23 US/Canada sites: 4 Recruiting (Englewood, Colorado; Stamford, Connecticut; Atlanta, Georgia; Lutherville, Maryland) and 19 Not yet recruiting, including Miami. Site availability requires confirmation.",
+      "key_eligibility": "Selected criteria only: ages 18-75; traumatic cervical injury 1-10 years earlier; AIS C or D; motor level C7 or higher bilaterally; additional leg-muscle, walking and grasp-score requirements. Exclusions include nontraumatic or penetrating injury, persistent cord compression, certain other neurological conditions, recent seizures, botulinum toxin within 6 months, specified stimulation/cell therapies and malignancy within 5 years (with listed exceptions). The study team must review the full criteria; no eligibility decision is made here."
+    },
+    "limitation": "This is adult traumatic spinal cord injury research, not brain-tumor recovery or pediatric evidence. Mechanism claims and earlier CONNECT SCI findings do not establish RESTORE efficacy. A recruiting label does not confirm a place or individual eligibility.",
+    "date_note": "Announcement October 12, 2026. Registry estimates primary completion July 2027 and study completion December 14, 2027; estimates may change.",
+    "verified_on": "2026-12-02"
   },
   {
     "id": "ipsc-neural-progenitor-sci-phase1-nature-medicine",
