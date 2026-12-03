@@ -2312,5 +2312,47 @@
         "source_url": "https://www.vcuhealth.org/services/rehabilitation-therapy/outpatient-services/neuro-rehab/"
       }
     ]
+  },
+  {
+    "id": "integris-jim-thorpe-brain-injury-hand-rehabilitation",
+    "name": "INTEGRIS Health Jim Thorpe: Brain Injury and Hand Rehabilitation Routes",
+    "kind": "Care program",
+    "location": "Oklahoma City and other Oklahoma locations, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Hand",
+      "Peripheral nerve",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke"
+    ],
+    "focus": "Neurological rehabilitation for brain injury, coordination, balance and mobility; separate hand assessment for traumatic and nerve injuries.",
+    "why_relevant": "The brain-injury page explicitly includes brain tumors and describes physical and occupational therapy, motor coordination, balance and daily activities. Outpatient brain-injury services explicitly serve all ages. A separate hand service lists traumatic injuries, amputations and tendon/nerve injuries, with assessment, splints, sensory treatment, neuromuscular re-education and strengthening. Neurological outpatient services also list spinal cord injury.",
+    "url": "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/outpatient-rehabilitation/services/neurological",
+    "search_terms": "brain tumor hand weakness dexterity coordination gait balance sensory numbness occupational physical therapy brain injury spinal cord peripheral nerve trauma amputation Oklahoma Jim Thorpe",
+    "caution": "A documented brain-injury rehabilitation route, not confirmed acceptance of every tumor-related hand problem. The hand-service page does not confirm brain-tumor-specific treatment or age eligibility; confirm the appropriate hand/pediatric pathway. Dedicated spasticity or dystonia assessment is not established by these pages. An accident alone does not locate an injury in brain, spinal cord or peripheral nerve. Confirm diagnosis, referral, clinic, insurance and availability. Published phone not tested; nobody contacted.",
+    "phone": "405-945-4500",
+    "verified_on": "2026-12-03",
+    "source_urls": [
+      "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/outpatient-rehabilitation/services/neurological",
+      "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/inpatient-rehabilitation/explore-services/brain-injury-rehabilitation",
+      "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/outpatient-rehabilitation/services/orthopedics"
+    ],
+    "contacts": [
+      {
+        "name": "INTEGRIS Health Jim Thorpe Outpatient Rehabilitation",
+        "phone": "405-945-4500",
+        "role": "Published information number for neurological and hand rehabilitation",
+        "source_url": "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/outpatient-rehabilitation/services/neurological"
+      }
+    ]
   }
 ]

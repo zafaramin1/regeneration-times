@@ -6436,5 +6436,29 @@
       "location": "Multicenter, led by Santobono Pausilipon IRCCS, Italy",
       "key_eligibility": "Ages 6 to 16, up to 60 kg, needing motor and gait rehab for cerebral palsy (GMFCS I to IV), traumatic brain injury, motor problems after a brain tumor, hereditary neuropathy or lower limb trauma; able to stand with body-weight support and follow simple instructions. Tumor-related damage is allowed."
     }
+  },
+  {
+    "id": "glioma-early-mobilization-randomized-report-2025",
+    "title": "Early movement after glioma surgery: faster hospital recovery, no clear long-term advantage",
+    "source": "Scientific Reports (Zhongnan Hospital of Wuhan University)",
+    "url": "https://www.nature.com/articles/s41598-025-01871-w",
+    "doi": "10.1038/s41598-025-01871-w",
+    "date_published": "2025-05-23",
+    "date_added": "2026-12-03",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "A single-center study reported randomizing 115 adults having glioma surgery to usual care or usual care plus structured early movement. The movement group had better day-three daily-activity and pain scores and a shorter hospital stay. The three-year prognosis outcome did not differ significantly. People with substantial preoperative weakness or other neurological deficits were excluded, and hand dexterity was not measured.",
+    "summary": "The 2018-2019 cohort comprised 59 early-mobilization and 56 control participants. Hospital stays averaged 12.41 versus 14.43 days. The methods list three-year prognosis among primary outcomes, although the abstract calls it secondary; this outcome was negative (p=0.08). The reported complication difference (p=0.049) does not meet the paper's stated multiple-comparison threshold of 0.05/22.",
+    "why_it_matters": "Supports further study of supervised postoperative mobility, without establishing hand recovery or a survival benefit.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed single-center randomized trial report in adults; important reporting limitations",
+    "limitation": "One selected cohort, mostly grade I-II tumors. Excluded preoperative muscle strength below MRC grade 4, ataxia, apraxia and other neurological deficits. The daily-activity scale description and reported scores are difficult to reconcile. Additional attention may influence results. No pediatric or hand-specific recovery evidence.",
+    "date_note": "Background research, published May 23, 2025; added December 3, 2026.",
+    "verified_on": "2026-12-03"
   }
 ]
