@@ -200,8 +200,8 @@
   },
   {
     "id": "ipsc-neural-progenitor-sci-phase1-nature-medicine",
-    "title": "First-in-human iPSC-derived neural progenitor cell transplant for subacute spinal cord injury: no tumors over 2-4 years",
-    "source": "Nature Medicine (Keio University; also covered by The Japan Times)",
+    "title": "Four-person spinal cord cell trial reports no tumors during follow-up, but treatment risks remain",
+    "source": "Nature Medicine (Keio University)",
     "url": "https://www.nature.com/articles/s41591-026-04549-6",
     "date_published": "2026-07-21",
     "date_added": "2026-10-21",
@@ -212,16 +212,21 @@
       "approach": "Stem cells",
       "stage": "Human trial"
     },
-    "summary": "Keio University researchers report long-term results of a first-in-human, open-label study in which neural stem/progenitor cells made from induced pluripotent stem cells were transplanted into four patients with subacute complete cervical spinal cord injury. The main safety goal was met: no tumor formation or graft-related adverse events were seen over 2 to 4 years of follow-up, and graft sites were stable on imaging. As an exploratory measure, the median motor score improved by 13 points by week 52, and two patients improved in ASIA grade (A to C and A to D). The authors note these gains were numerically greater than spontaneous recovery in a registry cohort, but with only four patients and no control group, effectiveness still has to be tested in further trials.",
-    "quick_read": "Researchers in Japan turned specially reprogrammed stem cells into young nerve cells and transplanted them into four people with recent, complete spinal cord injuries in the neck. The main goal was safety, and over 2 to 4 years no tumors or other problems caused by the transplanted cells were found. Some patients regained movement, and two moved up on the standard scale doctors use to grade spinal cord injuries. With only four people and no comparison group, no one can yet say the cells caused that improvement. It is an early sign that replacing lost spinal cord cells may be possible to do safely in people.",
-    "why_it_matters": "It is one of the first long-term human safety readouts for replacing lost spinal cord cells with iPSC-derived cells in the cervical (hand-controlling) region of the cord. It shows the approach can be done in people, though whether it works is still unproven.",
+    "summary": "Safety was the main outcome. Researchers recorded two moderate surgical adverse events and 22 mild or moderate events related to tacrolimus. Median motor-score improvement at week 52 was 13 points. Historical registry comparisons provide context, not a randomized control.",
+    "quick_read": "Four adult men with recent traumatic neck-level spinal cord injuries received iPSC-derived neural progenitor cells. No tumors or graft-related adverse events were observed over two to four years. Surgery- and immunosuppression-related problems did occur, and movement gains cannot be attributed to the cells.",
+    "why_it_matters": "Separates early safety observations from proof of recovery.",
     "relevance_score": 8,
-    "relevance_reason": "High-profile human data on cell replacement in the cervical cord; small, uncontrolled and limited to acute traumatic injury.",
-    "evidence_level": "Human trial (Phase 1, open-label, n=4)"
+    "relevance_reason": "Small uncontrolled safety study in subacute traumatic cervical spinal cord injury; efficacy unproven.",
+    "evidence_level": "Phase 1 open-label safety study; four adults, historical comparisons",
+    "limitation": "Four uncontrolled cases cannot establish efficacy or rule out rare or delayed harms. Graft survival and integration were not directly demonstrated. Transplants were scheduled 14-28 days after injury; these results do not establish benefit for longstanding deficits, brain-tumor recovery or children.",
+    "doi": "10.1038/s41591-026-04549-6",
+    "trial_url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000039960",
+    "date_note": "Published July 21, 2026. UMIN000035074 lists Completed, last modified October 3, 2025; the paper reports outcomes.",
+    "verified_on": "2026-12-03"
   },
   {
     "id": "thiorphan-reprograms-neurons-sci-nature",
-    "title": "Thiorphan, an existing drug found by computer screening, boosts corticospinal regrowth and forelimb function after cervical spinal cord injury",
+    "title": "Rat study: thiorphan plus a neural cell graft improved grasping after spinal cord injury",
     "source": "Nature (UC San Diego, Tuszynski lab)",
     "url": "https://www.nature.com/articles/s41586-025-09647-y",
     "date_published": "2025-10-29",
@@ -233,12 +238,16 @@
       "approach": "Drug",
       "stage": "Animal study"
     },
-    "summary": "UC San Diego researchers used computer screens to find existing compounds that push injured motor neurons toward the embryonic, growth-ready gene-activity state linked to successful regeneration. Their lead hit, thiorphan (a neutral endopeptidase inhibitor that has been tested in humans for another use), increased neurite outgrowth 1.8-fold in cultured adult motor cortex neurons. In rats with severe C5 spinal cord contusions, thiorphan infused into the motor cortex starting 2 weeks after injury, combined with a neural stem cell graft, significantly improved forelimb grasping and increased corticospinal axon regeneration into the graft by about 60%. Thiorphan also increased neurite growth in cultured adult monkey and human cortical neurons.",
-    "quick_read": "Scientists used computers to search existing drugs for ones that could push injured nerve cells back into a young, growth-ready state, and they found one called thiorphan. In rats with neck-level spinal cord injuries, giving thiorphan into the brain together with a stem cell graft helped more nerve fibers regrow and improved the rats' ability to grip with their front paws. The drug also boosted nerve growth in human and monkey nerve cells grown in the lab. This is still animal and lab research, and the drug currently has to be delivered straight into the brain, so it is a long way from being a treatment people can use.",
-    "why_it_matters": "The study targets the corticospinal tract, the main pathway for skilled hand movement, and measured forelimb grasping after a cervical-level injury, which makes it relevant to hand function. It is still preclinical, and the drug had to be infused directly into the brain because it does not cross the blood-brain barrier.",
+    "summary": "Treatment began two weeks after severe C5 injury. The combined group improved grasping versus injured controls; thiorphan alone and grafts alone did not show statistically significant grasping benefits. The drug also increased corticospinal axon growth into grafts.",
+    "quick_read": "Researchers screened compounds for signals that encourage nerve-cell growth. In rats with neck-level spinal cord injuries, thiorphan infused into the brain together with a neural progenitor graft improved front-paw grasping. Human and monkey nerve cells were also tested in dishes, not in treated patients.",
+    "why_it_matters": "Tests a combined regeneration approach in an animal model.",
     "relevance_score": 7,
     "relevance_reason": "Top-journal regeneration result focused on hand-related motor pathways; animal and cell-culture evidence only.",
-    "evidence_level": "Animal study plus human/primate cell culture"
+    "evidence_level": "Preclinical: adult rats (9-10 per group) and adult human/primate cell cultures",
+    "limitation": "Small adult-rat groups and cell cultures do not establish human safety or recovery. Direct brain infusion was used because thiorphan does not cross the blood-brain barrier; simpler delivery remains unproven. This is not evidence for treating longstanding brain-tumor deficits or children.",
+    "doi": "10.1038/s41586-025-09647-y",
+    "date_note": "Published October 29, 2025; December 11 issue. Original publisher link retained; full text checked via publisher PDF.",
+    "verified_on": "2026-12-03"
   },
   {
     "id": "multichannel-biomimetic-nerve-scaffold-nat-commun",
