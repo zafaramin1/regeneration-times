@@ -6343,5 +6343,98 @@
     "limitation": "Cannot distinguish stimulation effects from spontaneous recovery or rehabilitation. Short safety follow-up cannot establish long-term safety or durable hand benefit. No pediatric-specific results. The 2021 preprint describes this same study, not independent replication; overlap with other cohorts is unquantified.",
     "date_note": "Background research: published February 23, 2022.",
     "verified_on": "2026-12-02"
+  },
+  {
+    "id": "childrens-national-impact-cerebellar-tdcs-nct07969533",
+    "title": "Children's National trial pairs mild scalp stimulation (tDCS) with therapy for adults with cerebellar damage, including from tumors",
+    "source": "ClinicalTrials.gov (Children's National Research Institute)",
+    "url": "https://clinicaltrials.gov/study/NCT07969533",
+    "date_published": "2026-12-02",
+    "date_added": "2026-12-03",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "This new trial in Washington, D.C. tests whether a weak electrical current applied through scalp pads (tDCS) can boost the benefit of therapy for people whose cerebellum, the brain's coordination center, has been damaged. Damage from a tumor, stroke, malformation or degeneration all qualify. Each person gets 15 sessions of speech therapy or cognitive-behavioral therapy combined with stimulation tuned to them, with brain scans before and after. It is non-invasive, and if it works it could point to a simple add-on that helps therapy for cerebellar problems go further.",
+    "summary": "Randomized, double-blind, placebo-controlled n-of-1 trial, planned enrollment 180, comparing personalized tDCS effects in people with cerebellar damage and in healthy controls. Main questions: how effective is personalized tDCS paired with individualized therapy, and what explains differences in response. Listed conditions include cerebellar tumor, cerebellar stroke, degeneration, atrophy and brain injury.",
+    "why_it_matters": "One of few open trials of noninvasive stimulation that explicitly accepts people with tumor-related cerebellar damage.",
+    "relevance_reason": "Recruiting, non-invasive stimulation, tumor-related cerebellar damage allowed, adults; therapy targets speech and mood rather than hand tremor.",
+    "relevance_score": 9,
+    "evidence_level": "Trial registration (recruiting); no results yet",
+    "limitation": "The paired therapies are speech therapy and cognitive-behavioral therapy, not hand or arm training. People with seizures, implanted metal devices, other neurological conditions or certain medications are excluded. Single site.",
+    "date_note": "Registry record first posted December 2, 2026.",
+    "verified_on": "2026-12-03",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07969533",
+    "trial_status": {
+      "status": "Recruiting; first posted December 2, 2026; checked December 3, 2026",
+      "phase": "Not applicable (device/behavioral study)",
+      "location": "Children's National Research Institute, Washington, D.C., United States",
+      "key_eligibility": "Ages 18 to 75, native English speaker, a disorder that mainly affects the cerebellum from stroke, tumor, developmental malformation or degeneration. Tumor-related damage is allowed. Excluded: seizures or seizure history, heart pacemaker or other implanted metal device, metal in the eye or head, other neurological conditions, tricyclic antidepressants or neuroleptics, severe claustrophobia, pregnancy."
+    }
+  },
+  {
+    "id": "childrens-national-qualirehab-brain-nct07970625",
+    "title": "Children's National study offers a 12-week home and clinic rehab program to young brain tumor survivors",
+    "source": "ClinicalTrials.gov (Children's National Research Institute)",
+    "url": "https://clinicaltrials.gov/study/NCT07970625",
+    "date_published": "2026-12-02",
+    "date_added": "2026-12-03",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "This new study tests a rehab program for children, teens and young adults who finished treatment for a brain tumor and now have low physical fitness. The 12-week program mixes clinic visits with home sessions and combines structured exercise, education about health, and emotional support. Researchers want to know if families can stick with it and whether it improves quality of life, activity and health. It is a non-invasive approach aimed at the long-term physical toll many survivors carry.",
+    "summary": "Prospective, single-arm pilot (planned enrollment 37) of the QUALIREHAB model: a center-based start, home-based hybrid rehabilitation, center reinforcement visits and a support phase, with follow-up to 12 months. Outcomes are feasibility, acceptability and preliminary effects on health-related quality of life, physical activity and health measures.",
+    "why_it_matters": "Addresses fitness and long-term function in survivors of childhood brain tumors with a practical home-plus-clinic model.",
+    "relevance_reason": "Recruiting, non-invasive rehab for brain tumor survivors; focused on fitness rather than tremor or hand control, upper age 25.",
+    "relevance_score": 7,
+    "evidence_level": "Trial registration (recruiting); single-arm pilot, no results yet",
+    "limitation": "No comparison group. Requires measurably low fitness on an exercise test and excludes people with severe functional impairment, shunt malfunction, recent neurologic decline or cognitive problems that prevent safe participation.",
+    "date_note": "Registry record first posted December 2, 2026.",
+    "verified_on": "2026-12-03",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07970625",
+    "trial_status": {
+      "status": "Recruiting; first posted December 2, 2026; checked December 3, 2026",
+      "phase": "Not applicable (supportive care)",
+      "location": "Children's National Research Institute (lead sponsor), United States",
+      "key_eligibility": "Ages 8 to 25, primary brain tumor diagnosed in childhood or adolescence, primary treatment finished at least 6 months earlier, reduced cardiopulmonary fitness on exercise testing, no recurrent or progressive tumor, cleared for exercise. Tumor-related damage is the focus. Excluded: ongoing oncology treatment, uncontrolled seizures or neurologic decline in the last 3 months, suspected shunt malfunction, severe functional impairment."
+    }
+  },
+  {
+    "id": "santobono-moon4children-vr-walking-nct07967427",
+    "title": "Italian study tests a virtual reality walking platform for children with motor problems after brain tumors and brain injury",
+    "source": "ClinicalTrials.gov (Santobono Pausilipon IRCCS)",
+    "url": "https://clinicaltrials.gov/study/NCT07967427",
+    "date_published": "2026-12-01",
+    "date_added": "2026-12-03",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Leg",
+      "cause": "Brain tumor",
+      "approach": "Device",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "This study tries out a child-sized version of the MoonWalker, a round treadmill that lets a child walk in any direction while a harness takes some of their weight. Game-like scenes on a screen give sound and visual feedback to make walking practice more engaging. Children aged 6 to 16 with motor problems after a brain tumor, brain injury, cerebral palsy or certain nerve and bone conditions use it for 4 to 12 weeks on top of their usual rehab. The main goal is to see if it is usable and safe, with early looks at walking, strength and quality of life.",
+    "summary": "Multicenter, prospective, single-arm study (about 50 participants) of the pediatric Moon4Children configuration of the MoonWalker device (Khymeia), a Class I non-invasive device with body-weight support, inertial sensors and non-immersive virtual reality. Primary outcomes: usability and compliance. Secondary: safety, satisfaction, gross motor function, strength, joint mobility, walking and quality of life.",
+    "why_it_matters": "Engaging gait training could help children keep up with rehab after brain tumor treatment.",
+    "relevance_reason": "Recruiting, non-invasive gait rehab explicitly including motor sequelae of brain tumors; pediatric only.",
+    "relevance_score": 6,
+    "evidence_level": "Trial registration (recruiting); usability study, no results yet",
+    "limitation": "Ages 6 to 16 and under 60 kg only. Single-arm, focused on usability rather than proving benefit. Leg and walking training, not hand or arm.",
+    "date_note": "Registry record first posted December 1, 2026.",
+    "verified_on": "2026-12-03",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07967427",
+    "trial_status": {
+      "status": "Recruiting; first posted December 1, 2026; checked December 3, 2026",
+      "phase": "Not applicable (device)",
+      "location": "Multicenter, led by Santobono Pausilipon IRCCS, Italy",
+      "key_eligibility": "Ages 6 to 16, up to 60 kg, needing motor and gait rehab for cerebral palsy (GMFCS I to IV), traumatic brain injury, motor problems after a brain tumor, hereditary neuropathy or lower limb trauma; able to stand with body-weight support and follow simple instructions. Tumor-related damage is allowed."
+    }
   }
 ]
