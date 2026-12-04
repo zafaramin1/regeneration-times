@@ -2354,5 +2354,46 @@
         "source_url": "https://integrishealth.org/locations/rehabilitation/integris-health-jim-thorpe-rehabilitation/outpatient-rehabilitation/services/neurological"
       }
     ]
+  },
+  {
+    "id": "touro-neurological-rehabilitation-tumor-spasticity-assessment",
+    "name": "Touro: Neurological Rehabilitation and Spasticity Assessment",
+    "kind": "Care program",
+    "location": "New Orleans, Louisiana, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg",
+      "Peripheral nerve"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke"
+    ],
+    "focus": "Brain-tumor neurological rehabilitation, spasticity, ataxia and gait/balance concerns; potential occupational-therapy assessment route for hand/arm difficulties.",
+    "why_relevant": "Touro's Neurological Rehabilitation Center explicitly lists brain tumors, spasticity, ataxia, gait disturbance, brain injury and spinal cord injury. Its scope includes brain, spinal cord and peripheral-nerve conditions. The outpatient service provides occupational, physical and speech therapy and requires a prescription or referral from a Louisiana-licensed clinician.",
+    "url": "https://www.lcmchealth.org/touro/our-services/rehabilitation/outpatient-rehabilitation/neurological-rehabilitation-center/",
+    "search_terms": "brain tumor hand arm weakness clenching spasticity coordination ataxia gait balance occupational physical therapy brain injury spinal cord peripheral nerve Louisiana New Orleans Touro",
+    "caution": "Verified neurological rehabilitation route, not confirmed acceptance of a particular tumor-related hand problem or a dedicated hand, dystonia or brachial-plexus clinic. Hand/arm matching indicates a potential general occupational-therapy assessment route. An accident does not identify the injury location; brain, spinal cord and peripheral-nerve causes need separate evaluation. Age eligibility is unstated: confirm adult/pediatric pathway, appropriate referral, insurance and availability. Published phone not tested; nobody contacted.",
+    "phone": "504-897-8157",
+    "verified_on": "2026-12-04",
+    "source_urls": [
+      "https://www.lcmchealth.org/touro/our-services/rehabilitation/outpatient-rehabilitation/neurological-rehabilitation-center/",
+      "https://www.lcmchealth.org/touro/our-services/rehabilitation/outpatient-rehabilitation/"
+    ],
+    "contacts": [
+      {
+        "name": "Touro Neurologic Rehabilitation Services",
+        "phone": "504-897-8157",
+        "role": "Published neurological and outpatient rehabilitation contact at 3715 Prytania Street",
+        "source_url": "https://www.lcmchealth.org/touro/our-services/rehabilitation/outpatient-rehabilitation/neurological-rehabilitation-center/"
+      }
+    ]
   }
 ]

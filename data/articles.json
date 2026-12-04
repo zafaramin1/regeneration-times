@@ -6571,5 +6571,32 @@
     },
     "date_note": "Date is the registry's last update (August 11, 2026); the study began in 2018.",
     "verified_on": "2026-12-04"
+  },
+  {
+    "id": "msk-glioma-hand-motor-network-resting-fmri-2016",
+    "title": "Hand-motor brain scans in glioma: an older study shows why weak signals need cautious interpretation",
+    "source": "Brain Connectivity (Memorial Sloan Kettering Cancer Center)",
+    "url": "https://doi.org/10.1089/brain.2016.0432",
+    "doi": "10.1089/brain.2016.0432",
+    "date_published": "2016-07-25",
+    "date_added": "2026-12-04",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "Researchers compared resting brain scans from 24 adults with glioma and 12 matched controls. Connections within the hand-movement network appeared weaker in the tumor group. However, scan changes did not track clinical motor deficits in high-grade tumors. This was an assessment study, without a rehabilitation treatment or evidence of recovered hand function.",
+    "summary": "The retrospective study used scans obtained in 2012-2013. Reduced connectivity was associated with motor deficits in low-grade tumors, but not high-grade tumors. Tumor volume and proximity to motor cortex did not show significant associations with connectivity loss. The authors caution that altered blood-vessel responses can weaken MRI signals without directly indicating lost motor function.",
+    "why_it_matters": "Hand-control assessment requires clinical context; a weak imaging signal alone does not establish lost function.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed retrospective comparative imaging study in adults",
+    "limitation": "Small subgroups and few motor deficits; controls came from a separate database with different scan settings. No treatment, recovery outcome or pediatric evidence.",
+    "date_note": "Background research. Publisher lists first online July 25, 2016; PubMed lists electronic publication August 22, 2016 and the October 2016 issue. Added December 4, 2026.",
+    "verified_on": "2026-12-04"
   }
 ]
