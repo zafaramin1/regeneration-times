@@ -251,7 +251,7 @@
   },
   {
     "id": "multichannel-biomimetic-nerve-scaffold-nat-commun",
-    "title": "Multichannel 'biomimetic' scaffold matched or beat nerve autografts for bridging long nerve gaps in animals",
+    "title": "Animal study: multichannel scaffold supports peripheral nerve repair; human results pending",
     "source": "Nature Communications (UC San Diego / VA San Diego)",
     "url": "https://www.nature.com/articles/s41467-026-77537-6",
     "date_published": "2026-09-21",
@@ -263,16 +263,27 @@
       "approach": "Scaffold",
       "stage": "Animal study"
     },
-    "summary": "Researchers built a biodegradable polycaprolactone scaffold packed with many tiny parallel channels that mimic the bundles inside a natural nerve, using a new embossing method that leaves over 70% of the cross-section open for regrowing axons. In 1 cm sciatic nerve gaps in rats and 3 cm gaps in rabbits, the scaffold was equivalent to the gold-standard nerve autograft on axon regeneration, motor neuron-to-muscle reconnection and muscle mass, and it beat simple open-tube conduits on all measures. In the 3 cm rabbit gap, muscle electrical responses were about twofold greater than with autografts. The authors say the device is now in a multicenter randomized clinical trial (NCT06529835), and several authors disclose that they are founders and shareholders in Auxilium Therapeutics, which licensed the technology.",
-    "quick_read": "When a cut nerve in the arm or leg leaves a gap, surgeons often bridge it with a healthy nerve taken from elsewhere in the patient's body, called an autograft. This team built a dissolvable tube packed with many tiny channels, designed to guide regrowing nerve fibers the way the inside of a real nerve does. In rats and rabbits it worked as well as an autograft for nerve regrowth and reconnecting to muscle, and better than a simple hollow tube. The device is now being tested in people, and if it holds up, patients might one day avoid giving up a healthy nerve to repair a gap. Several of the authors have a financial stake in the company that licensed it.",
-    "why_it_matters": "An off-the-shelf conduit as good as an autograft could mean no need to harvest a healthy nerve when repairing gaps in the arm and hand. It applies to peripheral nerve gaps rather than to the spinal cord itself.",
+    "summary": "Sciatic nerve gaps measured 1 cm in rats and 3 cm in rabbits. Rabbit muscle electrical responses favored scaffolds over autografts, while the axon-count difference did not reach significance. Several authors disclose founder/shareholder interests in the technology's licensee.",
+    "quick_read": "Researchers tested a biodegradable guide with tiny parallel channels across nerve gaps in rats and rabbits. Several nerve-regrowth measures were similar to autografts, and one rabbit electrical-response measure was higher. These are animal results, not demonstrated human hand recovery.",
+    "why_it_matters": "A potential alternative to harvesting a donor nerve needs human validation.",
     "relevance_score": 7,
     "relevance_reason": "Strong preclinical nerve-graft-alternative result now in human testing; peripheral rather than cord or root repair.",
-    "evidence_level": "Animal study (rat and rabbit); device now in clinical trial"
+    "evidence_level": "Preclinical rat/rabbit study; linked human device trial has no posted results",
+    "limitation": "Small animal groups and electrical/anatomical outcomes do not establish human clinical equivalence. Rabbit functional testing used muscle electrical responses rather than a movement task. This addresses peripheral nerve gaps, not brain-tumor or spinal-cord recovery, and does not establish pediatric benefit.",
+    "doi": "10.1038/s41467-026-77537-6",
+    "trial_url": "https://clinicaltrials.gov/study/NCT06529835",
+    "date_note": "Published September 21, 2026. Linked NeuroSpan-1 registry last updated June 26, 2026.",
+    "trial_status": {
+      "status": "Recruiting listing, checked December 4, 2026; no posted registry results",
+      "phase": "Device study; phase not applicable",
+      "location": "Registry lists eight recruiting sites; current availability is unconfirmed.",
+      "key_eligibility": "Selected criteria: ages 18-80; limb peripheral nerve gap 0.5-3 cm, nerve diameter at most 3 mm; repair within 3 months; additional target-distance limits. Exclusions include prior repair of that nerve, diabetes or other specified neuropathies, chemotherapy, bovine-product allergy and pregnancy. Full team screening is required; this page does not determine eligibility."
+    },
+    "verified_on": "2026-12-04"
   },
   {
     "id": "nerve-tendon-transfers-tetraplegia-systematic-review",
-    "title": "Systematic review of 959 patients: how much strength nerve and tendon transfers restore to the arm and hand after cervical spinal cord injury",
+    "title": "Review of nerve and tendon transfers after spinal cord injury finds variable strength outcomes",
     "source": "Journal of Hand Surgery Global Online (Northwestern / CU Anschutz / Cleveland Clinic)",
     "url": "https://doi.org/10.1016/j.jhsg.2026.101116",
     "date_published": "2026-09-03",
@@ -284,12 +295,16 @@
       "approach": "Nerve transfer",
       "stage": "Review"
     },
-    "summary": "This PROSPERO-registered systematic review pooled 51 studies covering 959 patients who had tendon and/or nerve transfer surgery to restore elbow extension, grip, pinch or release after a spinal cord injury. For elbow extension, strength of M3 or better (able to move against gravity) was reported in 68% after nerve transfers, 79% after biceps-to-triceps tendon transfer and 70% after deltoid-to-triceps transfer. For finger flexion, the pooled rate of M3 or better after brachialis-to-anterior interosseous nerve transfer was 50% (95% CI 31-70%), with better results in younger patients, while 78% reached M3 or better after supinator-to-posterior interosseous nerve transfer for finger extension. The authors conclude there is no gold standard, that procedure choice is patient-specific, and that more consistent follow-up measures are needed.",
-    "quick_read": "This study pooled results from 51 earlier studies covering 959 people who had surgery after a neck-level spinal cord injury to reroute working nerves or tendons to muscles that had stopped working. These operations aim to bring back abilities like straightening the elbow, gripping, pinching and letting go. Depending on the procedure, roughly half to about four in five patients regained enough strength to move the joint against gravity. The authors found no single best surgery, so the right choice depends on the person, but the review gives a realistic picture of what these operations can achieve for arm and hand function.",
-    "why_it_matters": "It gives an evidence-based overview of how much hand and arm strength surgical rerouting of working nerves and tendons has restored, which is useful background for anyone learning about hand-function reconstruction options.",
+    "summary": "For brachialis-to-anterior interosseous nerve transfer, the pooled proportion reaching M3 strength was 50% (95% confidence interval 31-70%). M3 means movement against gravity, not normal hand use. The authors highlight weaker grip-reconstruction results and inconsistent follow-up measures.",
+    "quick_read": "This review summarizes 51 earlier studies reporting 959 patients after neck-level spinal cord injury. Nerve and tendon transfers reroute functioning structures to help restore selected movements. Reported strength gains varied; these percentages are not an individual's odds of recovery.",
+    "why_it_matters": "Provides background for a specialist discussion, without ranking procedures for a reader.",
     "relevance_score": 8,
     "relevance_reason": "Large evidence synthesis focused squarely on hand and arm function after cervical cord injury.",
-    "evidence_level": "Systematic review (Level III therapeutic evidence)"
+    "evidence_level": "Systematic review; Therapeutic level III, mixed-age studies",
+    "limitation": "This is a synthesis of existing studies, not 959 newly treated patients or independent confirmation of each source. Ages ranged 5-76; results do not establish a pediatric-specific effect or brain-tumor benefit. Cross-report participant overlap was not independently resolved in this source check.",
+    "doi": "10.1016/j.jhsg.2026.101116",
+    "date_note": "Online September 3, 2026; January 2027 issue. Check used PubMed abstract and indexed primary-text excerpts; complete full-text tables were inaccessible.",
+    "verified_on": "2026-12-04"
   },
   {
     "id": "stanford-nerve-transfer-electrical-stimulation-nct06541041",
