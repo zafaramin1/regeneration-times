@@ -6469,5 +6469,107 @@
     "limitation": "One selected cohort, mostly grade I-II tumors. Excluded preoperative muscle strength below MRC grade 4, ataxia, apraxia and other neurological deficits. The daily-activity scale description and reported scores are difficult to reconcile. Additional attention may influence results. No pediatric or hand-specific recovery evidence.",
     "date_note": "Background research, published May 23, 2025; added December 3, 2026.",
     "verified_on": "2026-12-03"
+  },
+  {
+    "id": "botulinum-toxin-tremor-review-bellows-jankovic-2025",
+    "title": "Baylor review: what Botox injections can and cannot do for hard-to-treat tremors, including MS and Holmes-type arm tremor",
+    "source": "Toxins (Baylor College of Medicine, Bellows and Jankovic)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389811/",
+    "doi": "10.3390/toxins17080401",
+    "date_published": "2025-08-11",
+    "date_added": "2026-12-04",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Any cause",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "quick_read": "Two movement-disorder specialists gathered the published trials and case series on using Botox-type injections to calm tremor. Botox weakens the specific shaking muscles for a few months, so it sits between pills and surgery as a non-surgical option. Most evidence comes from essential tremor and Parkinson's, but the review also covers tremor from multiple sclerosis and large proximal arm tremors, including a Holmes tremor patient in one small trial. Benefits were real in several trials, but temporary weakness was common and many studies were small, so careful muscle selection matters.",
+    "summary": "Narrative review of randomized and open-label evidence for botulinum toxin across tremor types: essential tremor, Parkinson's disease, head and voice tremor, dystonic tremor, tremor due to multiple sclerosis and proximal tremor. In a crossover placebo-controlled trial in MS, 33 arms in 23 patients were injected (mean 83 units per limb). A double-blind trial of 20 patients with proximal tremor (including 1 with Holmes tremor) missed its main goal-attainment outcome but improved tremor rating scores, without a change in patient-reported outcomes; weakness occurred in 7 of 20. The authors note a lack of well-designed trials, small cohorts and varied doses, muscle choices and injection methods.",
+    "why_it_matters": "Gives a balanced picture of a non-surgical injection option for lesional and other hard-to-treat arm tremors, including the weakness trade-off.",
+    "relevance_reason": "Non-surgical tremor treatment review touching MS and Holmes-type proximal tremor; not tumor specific.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed narrative review of trials and case series",
+    "date_note": "Published August 11, 2025; added December 4, 2026 as background.",
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "kusaba-brain-tumour-physical-function-rehab-review-2025",
+    "title": "Japanese review: people with brain tumors lose physical function over years, so rehab needs to be long term",
+    "source": "BMJ Supportive & Palliative Care (Kusaba, Sakurai, Fukushima)",
+    "url": "https://doi.org/10.1136/spcare-2025-005761",
+    "doi": "10.1136/spcare-2025-005761",
+    "date_published": "2025-11-20",
+    "date_added": "2026-12-04",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Rehabilitation doctors in Japan reviewed what is known about physical function and rehab in people with brain tumors. They found that strength, mobility and daily activity tend to decline over a long period, and that this decline is linked to how people do overall. Randomized trials and before-and-after studies have reported benefits from rehab, but most of the research is in gliomas. Their main message is that rehab should not stop after the hospital stay; long-term programs matter for people living with a brain tumor.",
+    "summary": "Narrative review of physical function, its link to prognosis, and the effects of rehabilitation interventions in patients with brain tumours. The authors report that patients experience long-term declines in physical function and physical activity that relate to prognosis, that rehabilitation effects have been reported in randomised clinical trials and before-and-after studies, and that most research is limited to gliomas, with further investigation needed.",
+    "why_it_matters": "Supports asking for ongoing, not just short-term, physical and occupational therapy after a brain tumor.",
+    "relevance_reason": "Brain tumor rehab review; non-surgical; general rather than tremor specific.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed narrative review",
+    "date_note": "Published online November 20, 2025; added December 4, 2026.",
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "sno-eano-braf-altered-glioma-consensus-2026",
+    "title": "International expert consensus on BRAF-targeted pills for gliomas in children and adults, including side effects and protecting nerve and vision function",
+    "source": "Neuro-Oncology (Society for Neuro-Oncology and European Association of Neuro-Oncology)",
+    "url": "https://academic.oup.com/neuro-oncology/article/28/10/2313/8704182",
+    "doi": "10.1093/neuonc/noag135",
+    "date_published": "2026-06-08",
+    "date_added": "2026-12-04",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "quick_read": "The two main brain tumor societies in the US and Europe brought together experts to write joint guidance on gliomas that carry a change in the BRAF gene. Some of these tumors can be treated with targeted pills that block BRAF and MEK, such as dabrafenib plus trametinib. The review covers how to test for the gene change, when the pills help, how to watch response, and how to handle side effects and resistance. For low-grade gliomas in children, the stated goals include keeping tumors under control while preserving nerve, vision, thinking and hormone function and avoiding long-term harm.",
+    "summary": "Joint SNO and EANO consensus review on BRAF-altered gliomas across ages and WHO grades: testing, selection and monitoring of targeted therapy, toxicity management, resistance and research priorities. It notes BRAF alterations occur in about 60% of pediatric low-grade gliomas (about 40% fusions, 20% V600E) and cites a randomized phase 2 trial in children aged 1 to 17 with newly diagnosed BRAF V600E low-grade glioma where dabrafenib plus trametinib had a higher response rate than chemotherapy (47% vs 11%) with fewer severe side effects, leading to approval as first-line therapy.",
+    "why_it_matters": "A current, authoritative reference families and doctors can use when discussing BRAF-targeted pills, monitoring and side effects.",
+    "relevance_reason": "Non-surgical drug guidance for BRAF-altered low-grade glioma; tumor focused rather than recovery focused.",
+    "relevance_score": 7,
+    "evidence_level": "Expert consensus review (SNO and EANO)",
+    "date_note": "Published online June 8, 2026 (Neuro-Oncology, October 2026 issue); added December 4, 2026.",
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "md-anderson-nrtms-motor-rehab-brain-tumor-nct03606161",
+    "title": "MD Anderson trial of magnetic brain stimulation (rTMS) to help movement recovery after brain tumor surgery: enrolled, results pending",
+    "source": "ClinicalTrials.gov (M.D. Anderson Cancer Center)",
+    "url": "https://clinicaltrials.gov/study/NCT03606161",
+    "date_published": "2026-08-11",
+    "date_added": "2026-12-04",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human trial"
+    },
+    "quick_read": "This Houston study tests whether navigated repetitive transcranial magnetic stimulation, a non-invasive magnetic pulse delivered through the scalp, can help people regain movement lost after surgery for a brain tumor near the motor area. It enrolled 32 people and is no longer recruiting, with completion listed for the end of 2027. Patients started within 7 days of surgery, so it is not open to long-term survivors. If results are positive, it would add support for magnetic stimulation as a non-surgical add-on to rehab after brain tumors.",
+    "summary": "Interventional study (phase not applicable) of navigated rTMS to improve motor rehabilitation in participants with brain tumors associated with the motor cortex. Inclusion: motor impairment related to the surgery or the tumor, within 7 days of resection, ECOG 0 to 2, English reading. Exclusions include antipsychotic use, bipolar disorder or schizophrenia, and history of stroke. Started August 23, 2018; actual enrollment 32; status Active, not recruiting; estimated completion December 31, 2027; no results posted.",
+    "why_it_matters": "One of the longer-running US trials of non-invasive brain stimulation specifically in brain tumor patients; worth watching for results.",
+    "relevance_reason": "Tumor-specific noninvasive stimulation trial, but early postoperative window and not recruiting.",
+    "relevance_score": 6,
+    "evidence_level": "Clinical trial registry entry, no results yet",
+    "trial_url": "https://clinicaltrials.gov/study/NCT03606161",
+    "trial_status": {
+      "status": "Active, not recruiting",
+      "phase": "Not applicable",
+      "location": "MD Anderson Cancer Center, Houston, Texas",
+      "key_eligibility": "Brain tumor near the motor cortex with movement loss from the tumor or surgery, starting within 7 days of surgery; tumor-related damage allowed; no age range listed; no history of stroke"
+    },
+    "date_note": "Date is the registry's last update (August 11, 2026); the study began in 2018.",
+    "verified_on": "2026-12-04"
   }
 ]
