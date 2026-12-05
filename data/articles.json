@@ -6665,5 +6665,29 @@
     "limitation": "Claims data cannot show whether function improved; adults 18 to 65 with malignant tumors only.",
     "date_note": "Published online June 19, 2026 in the December 2026 issue. Added December 5, 2026.",
     "verified_on": "2026-12-05"
+  },
+  {
+    "id": "montpellier-sma-movement-network-recovery-six-patients-2016",
+    "title": "Six-patient study tracked movement-network changes after glioma surgery",
+    "source": "Journal of Neurosurgery (Montpellier research team)",
+    "url": "https://doi.org/10.3171/2016.4.JNS152484",
+    "doi": "10.3171/2016.4.JNS152484",
+    "date_published": "2016-06-17",
+    "date_added": "2026-12-05",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Researchers scanned six people with low-grade gliomas before surgery, soon afterward and three months later. The tumors involved the supplementary motor area, a region involved in movement. Connections between movement-related brain regions weakened after surgery and increased again during recovery. This small observational study does not show that a treatment restores movement or predict an individual's recovery.",
+    "summary": "Resting-state MRI followed the same six patients across all three time points. Connectivity between the two hemispheres decreased early after surgery and then increased. Within-hemisphere connectivity returned to preoperative values by three months. The authors describe these changes as a possible correlate of recovery from supplementary motor area syndrome, rather than proof of its cause.",
+    "why_it_matters": "Background evidence that movement recovery after tumor surgery can involve changes across a wider brain network.",
+    "relevance_score": 6,
+    "evidence_level": "Peer-reviewed six-patient longitudinal imaging study; adult-indexed evidence",
+    "limitation": "Verified from the original study's abstract and PubMed record; publisher full text was inaccessible. No hand-dexterity outcome or treatment benefit is established by the accessible abstract. This evidence should not be extended to pediatric cases or persistent deficits after other tumor types.",
+    "date_note": "Background research. Electronic publication June 17, 2016; print issue April 2017. Added December 5, 2026.",
+    "verified_on": "2026-12-05"
   }
 ]

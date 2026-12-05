@@ -2395,5 +2395,48 @@
         "source_url": "https://www.lcmchealth.org/touro/our-services/rehabilitation/outpatient-rehabilitation/neurological-rehabilitation-center/"
       }
     ]
+  },
+  {
+    "id": "uams-morgan-howells-resendez-neurological-spasticity-assessment",
+    "name": "Morgan A. Howells-Reséndez, MD: UAMS Neurological Rehabilitation and Spasticity Assessment",
+    "kind": "Specialist profile",
+    "location": "Little Rock, Arkansas, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Any cause"
+    ],
+    "focus": "General neurological rehabilitation and spasticity evaluation; potential assessment route for stiff or clenched limbs, movement and balance concerns.",
+    "why_relevant": "The official profile lists adult, child and adolescent patients, neurologic and pediatric rehabilitation interests, and spasticity evaluation and management. It also lists balance/vestibular rehabilitation and electromyography. Her PM&R clinic evaluates neurological conditions and traumatic injuries, including spinal cord injury and amputation.",
+    "url": "https://uamshealth.com/provider/morgan-a-howells-resendez/",
+    "search_terms": "brain tumor hand arm clenching spasticity weakness coordination gait balance sensory peripheral nerve brain injury spinal cord trauma Arkansas Little Rock pediatric adult physiatry Morgan Howells Resendez",
+    "caution": "General assessment route, not confirmed acceptance of tumor-related hand dysfunction, dystonia, brachial-plexus reconstruction or every injury type. Hand/arm matching indicates a possible symptom-assessment route. The profile lists both adult and pediatric care; confirm the age-specific clinic and diagnosis before referral. An accident alone does not identify brain, spinal cord or peripheral-nerve injury. Referral requirements depend on insurance; confirm access and availability. Published phone not tested; nobody contacted.",
+    "phone": "501-686-6067",
+    "verified_on": "2026-12-05",
+    "source_urls": [
+      "https://uamshealth.com/provider/morgan-a-howells-resendez/",
+      "https://uamshealth.com/location/phys-med-and-rehab/"
+    ],
+    "contacts": [
+      {
+        "name": "UAMS Physical Medicine and Rehabilitation Clinic",
+        "phone": "501-686-6067",
+        "role": "Published appointment number for Dr. Howells-Reséndez's primary clinic",
+        "source_url": "https://uamshealth.com/provider/morgan-a-howells-resendez/"
+      }
+    ]
   }
 ]
