@@ -6613,5 +6613,57 @@
     "limitation": "Small subgroups and few motor deficits; controls came from a separate database with different scan settings. No treatment, recovery outcome or pediatric evidence.",
     "date_note": "Background research. Publisher lists first online July 25, 2016; PubMed lists electronic publication August 22, 2016 and the October 2016 issue. Added December 4, 2026.",
     "verified_on": "2026-12-04"
+  },
+  {
+    "id": "mscc-rehabilitation-narrative-review-neurochirurgie-2026",
+    "title": "French review: rehabilitation after cancer presses on the spinal cord should start early, and about half of people unable to walk regain walking",
+    "source": "Neurochirurgie (Nantes University Hospital, France)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126311/",
+    "doi": "10.1016/j.neuchi.2026.101909",
+    "date_published": "2026-12-02",
+    "date_added": "2026-12-05",
+    "category": "Spinal Cord & Nerve Roots",
+    "tags": {
+      "body_area": "Spine",
+      "cause": "Spine tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "When cancer spreads to the spine and presses on the spinal cord, people can be left with weak legs, numbness, pain and bladder or bowel problems. This review from rehabilitation doctors in France gathered the evidence on rehab for these patients and explains how standard spinal cord injury rehab should be adjusted for cancer. Across 47 studies, about half of people who could not walk at first walked again after treatment, and rehab patients made daily-living gains similar to people with injury-related spinal cord damage. The authors say rehab should be part of care early, with goals that change as the cancer situation changes.",
+    "summary": "The narrative review pooled data from 47 studies covering 5,402 patients with metastatic spinal cord compression, which affects 3 to 10% of people with cancer. About half of initially non-ambulatory patients regained gait. In rehabilitation cohorts, patients gained at least 15 points on the Functional Independence Measure, with efficiency and home-discharge rates comparable to traumatic spinal cord injury despite shorter stays, and rehab also reduced pain and depression. The review goes domain by domain (motor function, spasticity, pain, bladder, bowel, breathing, heart and circulation, skin, sexuality, emotional adjustment) and notes adaptations for prognosis, spinal stability, fragile bone, steroid and cancer treatment side effects, fatigue and high blood-clot risk.",
+    "why_it_matters": "It makes the case that people with tumor compression of the spinal cord benefit from structured rehab and should not be denied it because of their cancer.",
+    "relevance_reason": "Spine tumor compression and non-surgical rehab; review rather than new trial, and metastatic rather than primary tumors.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed narrative review with a structured literature search",
+    "limitation": "Narrative review, not a formal meta-analysis; it concerns cancer that has spread to the spine rather than primary brain or spinal cord tumors.",
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "insurance-rehab-utilization-malignant-brain-tumor-louisville-2026",
+    "title": "US study of over 14,000 adults after brain cancer surgery: Medicaid and commercial patients used rehab equally often, but in different settings",
+    "source": "Neuro-Oncology Practice (University of Louisville)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773839/",
+    "doi": "10.1093/nop/npag059",
+    "date_published": "2026-06-19",
+    "date_added": "2026-12-05",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "Rehab such as physical and occupational therapy helps people regain function after surgery for a malignant brain tumor. Researchers at the University of Louisville looked at insurance records for adults aged 18 to 65 to see whether the type of insurance changed how they used rehab in the year after surgery. Overall rehab use was similar, but people on Medicaid used more home health, nursing facilities and inpatient rehab, while people with commercial insurance used more outpatient therapy. The study shows that access and setting of rehab can depend on insurance, which matters for families planning recovery care.",
+    "summary": "Using the Merative MarketScan database (2000 to 2022), the study compared 12,504 commercially insured and 1,875 Medicaid-insured adults within 12 months of surgical resection of a malignant primary brain tumor. Total rehabilitation use was similar. Medicaid patients had significantly higher use of home health, skilled nursing and inpatient rehabilitation facilities and longer surgical hospital stays; commercial patients used more outpatient rehabilitation. At 12 months, Medicaid patients had more emergency visits (65.6% vs 49.6%), hospital admissions (40.6% vs 36.3%) and medication refills.",
+    "why_it_matters": "It points to gaps in how rehab is delivered after brain tumor surgery that families and care teams may need to plan around.",
+    "relevance_reason": "Brain tumor rehab access; descriptive claims data, adults only, no treatment effect measured.",
+    "relevance_score": 5,
+    "evidence_level": "Peer-reviewed retrospective insurance claims database study",
+    "limitation": "Claims data cannot show whether function improved; adults 18 to 65 with malignant tumors only.",
+    "date_note": "Published online June 19, 2026 in the December 2026 issue. Added December 5, 2026.",
+    "verified_on": "2026-12-05"
   }
 ]
