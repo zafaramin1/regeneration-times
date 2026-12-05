@@ -308,10 +308,10 @@
   },
   {
     "id": "stanford-nerve-transfer-electrical-stimulation-nct06541041",
-    "title": "Stanford study recruiting: nerve transfer surgery plus electrical stimulation to improve hand function after cervical spinal cord injury",
+    "title": "Stanford nerve-transfer stimulation study is listed as recruiting; results remain pending",
     "source": "ClinicalTrials.gov (Stanford University; DoD collaborator)",
     "url": "https://clinicaltrials.gov/study/NCT06541041",
-    "date_published": "2025-02-19",
+    "date_published": "2024-08-07",
     "date_added": "2026-10-21",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
@@ -320,23 +320,25 @@
       "approach": "Stimulation",
       "stage": "Recruiting trial"
     },
-    "summary": "This Stanford observational study is testing whether brief electrical stimulation of donor nerves during nerve transfer surgery, plus a temporary implanted peripheral nerve stimulator used for 60 days afterward, improves hand motor function and pain compared with past patients who had the same surgery without stimulation. About 10 patients with C6 or C7 injuries rated ASIA A or B will have transfers aimed at restoring finger extension (posterior interosseous nerve) and finger flexion (anterior interosseous nerve). The main outcomes are finger and thumb muscle strength at 36 months and pain at 6 months, and patients are followed for up to 3 years. The registry notes that all care in the study is standard of care rather than experimental.",
-    "quick_read": "This Stanford study is enrolling about 10 adults with certain neck-level spinal cord injuries who are already having nerve transfer surgery to help their fingers open and close. During the operation, doctors briefly stimulate the donor nerves with electricity, and a small temporary stimulator is then used for 60 days afterward. Researchers will compare finger and thumb strength and pain with past patients who had the same surgery without stimulation. If it helps, adding electrical stimulation could be a simple way to get more out of nerve transfer surgery, though only a narrow group of patients can join.",
-    "why_it_matters": "It combines two approaches aimed at hand recovery (nerve transfers and electrical stimulation) and is recruiting now. The criteria are narrow, however (ASIA A/B, C6-C7 level, and active malignancy excluded), so individual eligibility would have to be checked with the study team.",
+    "summary": "Estimated enrollment is 10. Donor nerves receive brief stimulation during surgery, with a temporary postoperative stimulator for up to 60 days. Primary outcomes are finger/thumb motor strength at 36 months and pain at six months. The registry describes care as standard of care; comparative benefit is still being studied.",
+    "quick_read": "Stanford is studying electrical stimulation alongside nerve transfer surgery for selected adults with neck-level spinal cord injury. New participants are compared with past surgical patients, rather than randomly assigned controls. Researchers measure hand movement and pain; the recruiting listing is not evidence of benefit or a confirmed place.",
+    "why_it_matters": "Keeps a small observational study distinct from proven additional benefit.",
     "relevance_score": 7,
     "relevance_reason": "Recruiting study directly targeting finger flexion and extension; single site with narrow criteria.",
-    "evidence_level": "Human study (prospective observational cohort vs. retrospective controls)",
+    "evidence_level": "Observational cohort with historical surgical controls; estimated enrollment 10; no posted results",
     "trial_status": {
-      "status": "Recruiting (start 2025-02-10; estimated completion 2028-09)",
-      "phase": "Not applicable (observational)",
-      "location": "Stanford University / Stanford Health Care, Palo Alto, CA, USA",
-      "key_eligibility": "Ages 18-65; cervical SCI ASIA A or B at level C6 or C7; planned AIN and PIN nerve transfers; stable function for at least 3 months; excludes active malignancy and implanted electronic devices (see registry)."
+      "status": "Recruiting listing; registry last updated February 19, 2025; checked December 5, 2026",
+      "phase": "Not applicable; observational",
+      "location": "Stanford University/Stanford Health Care, Palo Alto, California. Confirm current availability with the study team.",
+      "key_eligibility": "Selected criteria: ages 18-65; ASIA A/B cervical injury at C6 or C7; planned finger-flexion and finger-extension nerve transfers; donor strength at least MRC 4+/5; stable function and nonoperative rehabilitation for at least 3 months. Surgery-timing limits depend on injury pattern. Exclusions include active malignancy/infection, implanted electronic devices, limiting contractures, and prior or planned reconstruction surgery as specified in the registry. Full criteria and team review are required."
     },
-    "date_note": "date_published is the registry's last-update date; the study was first posted 2024-08-07."
+    "date_note": "Registry first posted August 7, 2024; last updated February 19, 2025. Stanford also lists Recruiting, but current enrollment availability is unconfirmed.",
+    "limitation": "No posted results, random assignment or concurrent control group. Historical differences and the combined interventions may confound comparisons. This is cervical spinal cord injury research, not evidence of brain-tumor recovery or pediatric benefit. Only team screening can establish eligibility.",
+    "verified_on": "2026-12-05"
   },
   {
     "id": "fastr-ten-brief-electrical-stimulation-digital-nerve",
-    "title": "FASTR-TEN randomized trial tests 10 minutes of electrical stimulation during finger nerve repair; Harborview joins as fifth site",
+    "title": "FASTR-TEN tests brief stimulation during finger nerve repair; sensory results pending",
     "source": "Checkpoint Surgical press release; ClinicalTrials.gov NCT06867185",
     "url": "https://checkpointsurgical.com/news/harborview-medical-center-fastr-ten-study-site",
     "trial_url": "https://clinicaltrials.gov/study/NCT06867185",
@@ -349,18 +351,21 @@
       "approach": "Stimulation",
       "stage": "Recruiting trial"
     },
-    "summary": "FASTR-TEN is a multicenter, double-blind, randomized controlled trial testing whether a brief dose of electrical stimulation delivered to a repaired nerve during surgery speeds healing after finger (digital) nerve injuries. It uses Checkpoint Surgical's investigational Regen10 Nerve Regeneration System under an FDA Investigational Device Exemption; the company's related BEST platform received FDA Breakthrough Device designation. Patients get standard surgical repair with or without 10 minutes of stimulation, and outcomes include two-point discrimination, other sensory tests, pain and hand-function questionnaires through 9 months. In February 2026, UW Medicine's Harborview Medical Center enrolled its first patient, bringing the study to five US institutions.",
-    "quick_read": "This trial is testing whether 10 minutes of electrical stimulation, given to a finger nerve during surgery to repair it, helps the nerve heal faster. People with a recently cut finger nerve get the standard repair, and some are randomly chosen to also get the stimulation, with neither the patients nor the researchers measuring results told who received it. The team then tracks feeling, pain and hand function for 9 months. If it works, brief stimulation could become an easy add-on to nerve repair surgery, though this study only covers fresh finger nerve cuts, not spinal cord damage.",
-    "why_it_matters": "Brief electrical stimulation is one of the closest-to-clinic ways to speed up nerve regrowth, and this trial tests it rigorously in the hand. It covers fresh finger-nerve cuts repaired within a month of injury, not spinal cord or root compression.",
+    "summary": "The randomized device trial plans 60 adults, with participants and outcome assessors blinded. Sensory tests, pain and hand-function questionnaires are followed through nine months. Checkpoint's February 26, 2026 announcement reports Harborview's first participant and five study sites; it reports no efficacy results.",
+    "quick_read": "FASTR-TEN compares finger nerve repair with or without ten minutes of electrical stimulation during surgery. The main test measures whether someone can distinguish two nearby touch points. This is a study of feeling after recent peripheral nerve cuts, not evidence of restored movement after spinal cord or brain injury.",
+    "why_it_matters": "Separates a trial-opening announcement from demonstrated recovery.",
     "relevance_score": 6,
     "relevance_reason": "Rigorous recruiting RCT of a regeneration-boosting technique in the hand; narrow injury type.",
-    "evidence_level": "Human trial (randomized, double-blind device trial, recruiting)",
+    "evidence_level": "Randomized, participant/assessor-blinded device trial; estimated enrollment 60; no posted results",
     "trial_status": {
-      "status": "Recruiting (start 2025-04-24; estimated primary completion 2027-01)",
-      "phase": "Not applicable (device; FDA IDE)",
-      "location": "Indianapolis IN; Columbia MO; St Louis MO; Columbus OH; Seattle WA (USA)",
-      "key_eligibility": "Ages 18-80; complete digital nerve transection needing repair within 1 month of injury; gap of 10 mm or less; no history of neuropathy (see registry)."
-    }
+      "status": "Recruiting listing; registry last updated January 9, 2026; checked December 5, 2026",
+      "phase": "Not applicable; device trial",
+      "location": "Five registry sites list Recruiting: Indianapolis IN, Columbia MO, St Louis MO, Columbus OH and Seattle WA. Site labels do not confirm open places.",
+      "key_eligibility": "Selected criteria: ages 18-80; complete digital nerve transection repaired within 1 month; gap after resection at most 10 mm and qualifying repair at most 15 mm. Exclusions include neuropathy, target-digit replantation, specified injury locations, injury to both digital arteries, chronic upper-limb ischemia and conditions preventing surgery or assessments. Full criteria and team review are required."
+    },
+    "limitation": "No posted registry results. The sponsor's announcement and registry describe the same trial, not independent confirmation. An investigational device and a recruiting label do not establish benefit, approval for routine use or an available place. This is not pediatric evidence.",
+    "date_note": "Announcement February 26, 2026. Registry last updated January 9, 2026; current enrollment availability requires confirmation.",
+    "verified_on": "2026-12-05"
   },
   {
     "id": "peg-fusion-autograft-early-sensory-recovery",
