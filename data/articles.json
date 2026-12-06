@@ -369,7 +369,7 @@
   },
   {
     "id": "peg-fusion-autograft-early-sensory-recovery",
-    "title": "PEG 'axonal fusion' used with nerve autografts linked to better early sensory recovery in first human comparison",
+    "title": "Small PEG-assisted nerve-repair analysis reports early sensory differences; graft choice was not randomized",
     "source": "Scientific Reports",
     "url": "https://www.nature.com/articles/s41598-026-52000-0",
     "date_published": "2026-05-20",
@@ -377,16 +377,21 @@
     "category": "Peripheral Nerve Repair",
     "tags": {
       "body_area": "Arm",
-      "cause": "Any cause",
+      "cause": "Trauma",
       "approach": "Surgery",
       "stage": "Human study"
     },
-    "summary": "Polyethylene glycol (PEG) is a chemical that, during nerve repair surgery, can help re-seal cut nerve fibers and limit the breakdown of the disconnected segment. This analysis of prospectively collected data compared 48 PEG-assisted upper-extremity nerve repairs, 42 direct (primary) repairs and 6 repairs using a nerve autograft, followed for up to 100 days. Patients in the PEG-plus-autograft group were more likely to reach a meaningful sensory recovery grade (MRCC 3 or higher) over follow-up than those with PEG primary repair (p=0.029). The authors call this the first human comparison of PEG-assisted techniques and say the small autograft group means larger validation studies are needed.",
-    "quick_read": "When a nerve is cut, the part that is cut off usually breaks down, and the nerve then has to slowly regrow over months. Polyethylene glycol, or PEG, is a chemical used during repair surgery to help seal cut nerve fibers back together right away. This study compared different PEG-assisted repairs of arm and hand nerves and found that patients who had PEG combined with a nerve graft were more likely to regain useful feeling within the first 100 days than those who had PEG with a direct repair. Only 6 patients were in the graft group, so the results are early and need to be confirmed in larger studies.",
-    "why_it_matters": "PEG fusion aims to reconnect cut nerve fibers right away rather than waiting months for regrowth, and this adds early human data on arm and hand nerves. Only 6 patients received autografts, so the findings are preliminary.",
+    "summary": "This adult upper-limb analysis reuses data from NCT02359825. The MRCC sensory-grade comparison favored graft repairs (p=0.029). It counts 48 nerve repairs, not a new independent trial. It is distinct from the NTX-001 registry study NCT04572906.",
+    "quick_read": "Researchers compared 42 direct nerve repairs with six autografts using the person's own nerve tissue, all with polyethylene glycol (PEG). Early sensory grades favored the graft group over follow-up to 100 days. Surgeons chose which repair to use, so this does not show that PEG or grafting caused the difference.",
+    "why_it_matters": "Distinguishes an exploratory sensory association from treatment efficacy.",
     "relevance_score": 5,
     "relevance_reason": "Human data on a novel nerve-repair technique in the upper limb; small, early, and not about spinal compression.",
-    "evidence_level": "Human study (prospective cohort subset from a randomized trial; n=48)"
+    "evidence_level": "Nonrandomized cohort comparison within parent trial data; 48 nerve repairs",
+    "limitation": "Only six graft repairs, surgeon selection and limited follow-up restrict conclusions. Both groups received PEG; motor outcomes were not evaluated. This does not establish durable hand function, brain-tumor recovery or pediatric benefit. Do not add its repair count to patient totals in related publications.",
+    "doi": "10.1038/s41598-026-52000-0",
+    "trial_url": "https://clinicaltrials.gov/study/NCT02359825",
+    "date_note": "Published May 20, 2026. Parent registry lists Completed, last updated June 15, 2026.",
+    "verified_on": "2026-12-06"
   },
   {
     "id": "tongue-controlled-fes-exoskeleton-hand-cervical-sci",
@@ -411,12 +416,12 @@
   },
   {
     "id": "ntx-001-peg-fusion-phase2-results-posted",
-    "title": "Phase 2 results posted for NTX-001, a PEG 'nerve fusion' kit used during repair of freshly cut arm and leg nerves",
+    "title": "NTX-001 registry results for fresh peripheral nerve cuts: comparative benefit remains uncertain",
     "source": "ClinicalTrials.gov (sponsor: Neuraptive Therapeutics)",
     "url": "https://clinicaltrials.gov/study/NCT04572906",
     "date_published": "2026-10-15",
     "date_added": "2026-10-22",
-    "date_note": "Date the trial results were first posted on ClinicalTrials.gov; the study itself was completed in June 2024.",
+    "date_note": "Results first posted October 15, 2026; last registry update November 17, 2026. Completed June 27, 2024.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Peripheral nerve",
@@ -424,19 +429,21 @@
       "approach": "Drug",
       "stage": "Human trial"
     },
-    "quick_read": "When a nerve in the arm or leg is cut, surgeons sew the ends together, but the nerve then has to regrow slowly over months and recovery is often incomplete. NTX-001 is a single-use surgical kit that uses a chemical called polyethylene glycol (PEG) to try to fuse the cut nerve fibers back together right at the time of surgery. In this Phase 2 trial of 51 people with a freshly cut nerve below the shoulder nerve network, patients got either the standard stitched repair or the repair plus NTX-001. At 12 weeks, hand function questionnaire scores improved by about 18 points with NTX-001 versus about 13 points with standard repair, but the registry does not report a statistical test for that difference, so the result should be read as encouraging but unproven. The trial is finished and is not recruiting.",
-    "summary": "Neuraptive Therapeutics posted results on October 15, 2026 for its randomized, patient- and evaluator-blinded Phase 2a trial (NCT04572906) comparing NTX-001 plus standard suture repair with standard repair alone in acute single transected peripheral nerve injuries below the brachial plexus, repaired within 48 hours. The trial enrolled 51 participants at 10 US sites. For the primary outcome, change in Michigan Hand Questionnaire total score (0 to 100) from baseline to week 12, the mean change was 18.42 (standard error 3.64, n=17) with NTX-001 and 12.80 (standard error 3.04, n=24) with standard care; no p-value is listed for this comparison. Serious adverse events were reported in 2 of 23 NTX-001 participants and 4 of 28 standard-care participants.",
-    "why_it_matters": "PEG fusion aims to reconnect cut nerve fibers immediately instead of waiting months for regrowth, and this is randomized human data on a packaged product. The difference is modest, the groups are small, and the trial only covered fresh cuts repaired within 48 hours, not older injuries or compression.",
+    "quick_read": "This completed trial compared standard nerve repair with or without NTX-001, a PEG-based surgical product. Fifty-one participants enrolled, but the primary hand-function result includes only 41. Average improvement was numerically higher with NTX-001; no statistical comparison is reported for that outcome.",
+    "summary": "At week 12, mean Michigan Hand Questionnaire change was 18.42 (standard error 3.64; n=17) versus 12.80 (3.037; n=24). Serious adverse events affected 2/23 versus 4/28 participants; these counts alone do not establish relatedness or comparative safety. Study completion was recorded for 15/23 and 19/28 participants.",
+    "why_it_matters": "Makes missing outcomes and uncertainty visible alongside numerical results.",
     "relevance_reason": "Randomized human trial of a nerve-repair technology for arm and hand nerves; acute cuts only and results are preliminary.",
     "relevance_score": 6,
-    "evidence_level": "Randomized controlled Phase 2a trial (n=51; results posted on registry, not yet peer reviewed)",
+    "evidence_level": "Randomized Phase 2a trial; 51 enrolled, 41 in primary outcome; registry results",
     "trial_url": "https://clinicaltrials.gov/study/NCT04572906",
     "trial_status": {
-      "status": "Completed (not recruiting)",
+      "status": "Completed; not recruiting. Registry checked December 6, 2026.",
       "phase": "Phase 2a",
-      "location": "10 sites in the United States",
-      "key_eligibility": "Ages 12 to 80 with a single fully transected peripheral nerve below the brachial plexus that can be repaired end to end within 48 hours of injury. Nerve gaps needing a graft were excluded. Tumor-related compression was not part of this trial, which only covered acute cuts."
-    }
+      "location": "United States. Participant flow reports 15 activated sites and 9 enrolling sites; the location list contains 10 entries. These are administrative counts, not separate studies.",
+      "key_eligibility": "Historical criteria: single fully transected peripheral nerve below the brachial plexus, suitable for direct end-to-end repair within 48 hours. Gaps not amenable to direct repair, unrepairable vascular damage and specified medical conditions/treatments were excluded. Eligibility lists ages 12-80, while the primary-result population says 16-80; no age-specific benefit should be inferred."
+    },
+    "limitation": "Small groups and missing data limit interpretation. The registry does not establish a significant primary-outcome benefit or pediatric-specific efficacy. This concerns acute cut peripheral nerves, not old deficits, compression or brain-tumor recovery. Different PEG trial registrations are not proof of independent replication; participant overlap was not independently resolved.",
+    "verified_on": "2026-12-06"
   },
   {
     "id": "hand-rehab-glioma-edema-cureus-2025",
