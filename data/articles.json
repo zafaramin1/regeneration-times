@@ -6820,5 +6820,33 @@
     "limitation": "Review of existing evidence; it focuses on tumor control and does not test nerve or movement recovery directly. Authors report industry-related funding or honoraria.",
     "date_note": "Published October 17, 2026; added in the Sunday back-catalog review.",
     "verified_on": "2026-12-06"
+  },
+  {
+    "id": "bologna-brief-home-exercise-glioma-hand-strength-case-2026",
+    "title": "Brief home exercise with glioma rehab: one adult's grip strength improved, but the planned dose was not sustained",
+    "source": "Current Oncology (University of Bologna and ANT Foundation)",
+    "url": "https://www.mdpi.com/1718-7729/33/12/753",
+    "doi": "10.3390/curroncol33120753",
+    "date_published": "2026-12-02",
+    "date_added": "2026-12-06",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "A case report followed one adult with high-grade glioma who added short home exercises to ongoing supervised rehabilitation. The prescribed four daily sessions were not sustained: about one five-minute session daily was completed initially. Grip and pinch strength, walking and other measures improved over time. Without a comparison group, these changes cannot be attributed to the extra exercise.",
+    "summary": "Adherence was the principal implementation outcome, with no predefined success threshold. Twice-weekly supervised rehabilitation continued throughout. At approximately six months, right grip strength increased from 11.3 to 13.75 kg and left grip from 16 to 19 kg; pinch gains appeared mainly after six weeks. All measures describe the same single case, not separate participants or independent evidence.",
+    "why_it_matters": "Highlights exercise-dose barriers while documenting hand strength, rather than proving a hand-recovery treatment.",
+    "relevance_score": 8,
+    "evidence_level": "Peer-reviewed uncontrolled adult case report; exploratory rehabilitation evidence",
+    "limitation": "No causal inference or statistical testing. Later exercise diaries were incomplete; medication changes and ongoing therapy confound interpretation. Strength measurements had no formal reliability analysis and do not establish dexterity recovery. No pediatric evidence.",
+    "verified_on": "2026-12-06"
   }
 ]
