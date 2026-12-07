@@ -6934,5 +6934,34 @@
     "evidence_level": "Peer-reviewed prospective observational imaging study",
     "limitation": "Association only; cannot separate steroid effects from disease severity. Measured before radiotherapy in adults; no treatment tested and no pediatric data.",
     "verified_on": "2026-12-07"
+  },
+  {
+    "id": "cns-tumor-robotic-glove-multimodal-rehab-case-2024",
+    "title": "Robotic-glove practice after brain-tumor treatment: one case cannot establish benefit",
+    "source": "Cureus (Datta Meghe Institute of Higher Education and Research)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016241/",
+    "doi": "10.7759/cureus.56221",
+    "date_published": "2024-03-15",
+    "date_added": "2026-12-07",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "An adult case report described robotic-glove practice within a broader rehabilitation program after brain-tumor treatment. Therapy targeted weakness, involuntary flexed arm and finger patterns, balance and daily activities. Muscle-tone and balance scores improved after 12 weeks. The report cannot show that the glove caused these changes or restored hand dexterity.",
+    "summary": "Reported as CNS lymphoma-related rehabilitation, the program combined glove sessions with stretching, strengthening, task practice, mirror therapy and gait training. The Berg Balance Scale rose from 36/56 to 46/56, and the reported right-limb Modified Ashworth grade fell from 2 to 1. These are outcomes from one person, not independent evidence for each therapy.",
+    "why_it_matters": "Documents tumor-related hand rehabilitation while showing why device-specific benefits require controlled testing.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed uncontrolled adult case report; very low certainty",
+    "limitation": "No comparator or isolated glove effect. No dedicated dexterity outcome is reported. Functional Independence Measure denominators differ before and after treatment, limiting interpretation. No pediatric evidence or proof of durable recovery.",
+    "date_note": "Background research, published March 15, 2024; added December 7, 2026. Publisher full PDF checked.",
+    "verified_on": "2026-12-07"
   }
 ]

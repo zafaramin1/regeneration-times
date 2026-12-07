@@ -2479,5 +2479,47 @@
         "source_url": "https://www.dartmouth-hitchcock.org/rehabilitation/adult-neurological-occupational-therapy"
       }
     ]
+  },
+  {
+    "id": "brown-hasbro-pediatric-spasticity-upper-limb-rehabilitation",
+    "name": "Brown University Health / Hasbro Children's: Pediatric Spasticity and Upper-Limb Rehabilitation",
+    "kind": "Care program",
+    "location": "Providence and other Rhode Island locations, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease"
+    ],
+    "focus": "Pediatric spasticity assessment, neurological rehabilitation, upper-extremity casting, daily hand activities and sensory-motor concerns.",
+    "why_relevant": "The neuro-rehabilitation program explicitly serves children with movement disorders related to traumatic and non-traumatic brain injuries, spinal cord injuries and neuromuscular disorders. Pediatric OT provides individualized assessment, writing and self-care activities, sensory-motor services, upper-extremity serial casting and a modified constraint program for neurological hemiplegia.",
+    "url": "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/medical-based-clinics",
+    "search_terms": "child pediatric brain tumor hand arm clenching spasticity hemiplegia writing sensory motor casting constraint occupational therapy brain injury spinal cord Rhode Island Providence Hasbro Brown",
+    "caution": "Confirmed pediatric spasticity and OT services, not confirmed acceptance of a specific brain tumor or tumor-related hand problem. The modified constraint program lists stroke, cerebral palsy and traumatic brain injury; tumor-specific eligibility or benefit is not established. Confirm exact age limits, diagnosis, clinic, referral, insurance and availability. An accident alone does not locate an injury in brain, spinal cord or peripheral nerve. Dedicated dystonia care is not established by these pages. Published phone not tested; nobody contacted.",
+    "phone": "401-432-6800",
+    "verified_on": "2026-12-07",
+    "source_urls": [
+      "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/medical-based-clinics",
+      "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/occupational-therapy-services",
+      "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/appointments-and-referrals-all-child"
+    ],
+    "contacts": [
+      {
+        "name": "Children's Rehabilitation Services, Providence",
+        "phone": "401-432-6800",
+        "role": "Published appointments and information line",
+        "source_url": "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/appointments-and-referrals-all-child"
+      }
+    ]
   }
 ]
