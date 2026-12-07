@@ -21,6 +21,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 7, 2026
+
+- Continued the recorded brain-recovery pair: `hand-rehab-glioma-edema-cureus-2025` and `scct-vr-cerebellar-ataxia-pediatric-brain-tumor-2026`. Added dedicated limitations, verified DOIs and source-check dates. Preserved all entries, stable IDs, original links and publication/addition dates.
+- Glioma case: verified the PubMed citation https://pubmed.ncbi.nlm.nih.gov/40406759/ and complete publisher PDF mirrored at https://pdfs.semanticscholar.org/aa0b/179d99ab47257e267b42696472a141c8aef4.pdf, including methods, limitations and disclosures. PMC requests returned challenges (including HTTP 203) and a publisher HTML attempt returned 403; neither establishes a dead source. Made the single-adult, uncontrolled and non-causal scope explicit.
+- SCCT: checked the complete Oxford abstract https://academic.oup.com/neuro-onc-peds/article/2/Supplement_1/wuag026.327/8714662 and Wiley full report https://onlinelibrary.wiley.com/doi/10.1002/1545-5017.70449, including tables and disclosures. Removed treatment-forward headline and low-risk language. Explained that 21 paired subscale observations are from 12 people. Included temporary fatigue and the non-significant speech finding from the fuller report; retained pediatric-service versus general adult, hand, stroke and spinal-cord limits.
+- Identity checking found existing `scct-vr-cerebellar-ataxia-childhood-brain-tumor-2026`. Matching authors, study dates, sample and pooled results indicate the same series; this is an inference from the two reports. Added reciprocal DOI references and visible overlap cautions to both, refreshed the full report's check date and added its DOI. No independent replication or combined patient total claimed. Canonical URL/DOI checks found no further identity matches or linked care resources for these sources. Public correspondence details were read where present; none added or contacted.
+- Read current README, maintenance backlog, schemas, app files, tree and recent collector commits. README SHA remains 3648a787611d0c9c13b8f88e6278375856a7c76b; no AGENTS.md in the tree.
+- Checks: valid JSON, 255 unique article IDs and 69 unique resource IDs; exactly three article objects changed. app.js syntax passed. Full-app DOM integration passed Brain tumor route/search, quick/full reading, visible limitations/source dates/original links, saved reading and Escape/focus return. No script/layout changes or new rendered-mobile/screen-reader-audio checks.
+- Publication: checked payload ready; live deployment verification pending. Remaining gaps: 20 dedicated limitations and 4 source-check dates. Next rotating pair: `tongue-controlled-fes-exoskeleton-hand-cervical-sci` and `mdanderson-rise-ya-tele-exercise-aya-brain-tumor-nct07186556`. Continue pending phone/screen-reader checks and December 4 review overlap follow-up. Collector, care resources, private helpers, forms, access and billing unchanged. No owner decision required.
+
 ### December 6, 2026
 
 - Continued the recorded pair: `peg-fusion-autograft-early-sensory-recovery` and `ntx-001-peg-fusion-phase2-results-posted`. Added dedicated limitations/source-check dates, preserved stable IDs, original links and publication/addition dates; corrected the graft paper's cause tag to Trauma.

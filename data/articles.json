@@ -468,7 +468,10 @@
     "why_it_matters": "Useful background for discussions about hand control, task-focused occupational therapy and potentially reversible postoperative swelling. It does not promise recovery or provide a home exercise prescription.",
     "relevance_score": 10,
     "evidence_level": "Single adult case report; no control group",
-    "date_note": "Older research added for its direct relevance to hand function, not a new breakthrough."
+    "date_note": "Older research added for its direct relevance to hand function, not a new breakthrough.",
+    "doi": "10.7759/cureus.82747",
+    "limitation": "One adult, no control group. Surgery, medical care, changing swelling and rehabilitation occurred together, so their contributions cannot be separated. Imaging changes do not prove nerve regrowth. This is not evidence for children, stroke or spinal cord injury, and it cannot predict another person's hand recovery.",
+    "verified_on": "2026-12-07"
   },
   {
     "id": "cimt-hand-ataxia-cerebellar-tumor-2019",
@@ -1976,9 +1979,10 @@
     "why_it_matters": "Explores rehabilitation for persistent coordination problems after tumor treatment.",
     "evidence_level": "Single-center retrospective uncontrolled pilot, 12 participants",
     "relevance_score": 8,
-    "limitation": "No full ataxia scale or control group. One coauthor directs and owns equity in the device company. Earlier conference abstracts describe this work, not independent replication.",
+    "limitation": "No full ataxia scale or control group. One coauthor directs and owns equity in the device company. The matching sample, study dates and pooled results indicate overlap with conference abstract DOI 10.1093/neuped/wuag026.327, not independent replication.",
     "date_note": "First online July 29, 2026; September issue. Not a recruiting opportunity.",
-    "verified_on": "2026-10-26"
+    "verified_on": "2026-12-07",
+    "doi": "10.1002/1545-5017.70449"
   },
   {
     "id": "firefly1-tovorafenib-optic-pathway-glioma-vision-2025",
@@ -4973,7 +4977,7 @@
   },
   {
     "id": "scct-vr-cerebellar-ataxia-pediatric-brain-tumor-2026",
-    "title": "Short virtual-reality reaching sessions eased walking, standing and speech problems from ataxia after childhood brain tumors in a Japanese pilot",
+    "title": "VR reaching after childhood brain tumors: conference pilot overlaps a later full report",
     "source": "Neuro-Oncology Pediatrics (Yokohama City University Hospital and mediVR Rehabilitation Center)",
     "url": "https://doi.org/10.1093/neuped/wuag026.327",
     "date_published": "2026-06-23",
@@ -4989,13 +4993,16 @@
       "Leg",
       "Arm"
     ],
-    "quick_read": "Doctors in Japan tried a new kind of virtual-reality therapy on 12 children who had poor coordination (ataxia) after treatment for brain tumors, mostly tumors in the back of the brain. Each session lasted about 10 minutes and had the child reach for targets while seeing less of their own arm, which forces the brain to rely more on body sense. Ataxia scores for walking, standing and speech improved, and some children improved after just one session, with no treatment-related side effects. This is a small look back at clinic records, not a controlled trial, so it shows promise rather than proof.",
-    "summary": "A conference abstract retrospectively analyzed 12 pediatric patients with cerebellar ataxia after brain tumor treatment who received Somato-Cognitive Coordination Therapy (SCCT) at a university hospital between August 2023 and April 2025. SCCT uses repetitive reaching tasks in a virtual reality system with limited visual feedback to raise proprioceptive demand. Patients had 1 to 7 sessions of about 10 minutes. Across 21 paired observations, pooled SARA subscores for gait, stance and speech fell from a median of 3.0 to 1.0 (P < .001). Seven patients improved after a single session, effects were sustained without deterioration at later follow-up, and no treatment-related adverse events were reported. One patient with persistent cerebellar mutism showed marked speech improvement after one session.",
-    "why_it_matters": "Ataxia after brain tumor treatment has no established rehab method; this is a low-risk, non-surgical approach worth testing in proper trials.",
+    "quick_read": "A Japanese conference abstract described brief virtual-reality reaching sessions for 12 people treated in a pediatric brain tumor service. Selected walking, balance and speech scores were assessed. The pooled scores improved, but there was no comparison group. A later full paper appears to report the same series, not a second confirming study.",
+    "summary": "The retrospective SCCT pilot covered August 2023 to April 2025, with 1-7 sessions of about 10 minutes. Its 21 paired subscale observations came from 12 participants, not 21 independent patients. Although the abstract reported no treatment-related adverse events, the later full report describes temporary fatigue in two participants and no serious therapy-related events. Speech changes alone were not statistically significant in that report.",
+    "why_it_matters": "A rehabilitation research lead for coordination problems after childhood brain tumors; benefit and safety need controlled testing.",
     "relevance_reason": "Non-surgical coordination rehab directly in brain tumor survivors; small retrospective pilot.",
     "relevance_score": 9,
-    "evidence_level": "Retrospective pilot case series (12 children), conference abstract; no control group",
-    "date_note": "Published June 23, 2026 in a Neuro-Oncology Pediatrics conference supplement (abstract ID #783)."
+    "evidence_level": "Conference abstract; retrospective uncontrolled 12-person series, overlapping later full report",
+    "date_note": "Published June 23, 2026; July conference supplement, abstract #783. Later full report first online July 29, 2026.",
+    "limitation": "Matching authors, dates, sample and pooled results indicate the same cohort as Pediatric Blood & Cancer DOI 10.1002/1545-5017.70449. The full report includes ages 6-24. Neither report establishes hand recovery or benefit for adults generally, stroke or spinal cord injury.",
+    "doi": "10.1093/neuped/wuag026.327",
+    "verified_on": "2026-12-07"
   },
   {
     "id": "frontiers-oncology-exercise-brain-tumor-systematic-review-2026",
