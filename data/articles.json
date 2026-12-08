@@ -6970,5 +6970,141 @@
     "limitation": "No comparator or isolated glove effect. No dedicated dexterity outcome is reported. Functional Independence Measure denominators differ before and after treatment, limiting interpretation. No pediatric evidence or proof of durable recovery.",
     "date_note": "Background research, published March 15, 2024; added December 7, 2026. Publisher full PDF checked.",
     "verified_on": "2026-12-07"
+  },
+  {
+    "id": "pbtc-029c-selumetinib-retreatment-pediatric-low-grade-glioma-2026",
+    "title": "Children's brain tumor consortium trial: restarting the pill selumetinib kept regrowing low-grade gliomas stable for a year in most children",
+    "source": "Neuro-Oncology (Pediatric Brain Tumor Consortium)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108447/",
+    "doi": "10.1093/neuonc/noag298",
+    "date_published": "2026-11-30",
+    "date_note": "Published online ahead of print.",
+    "date_added": "2026-12-08",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human trial"
+    },
+    "quick_read": "Selumetinib is a targeted pill that blocks a growth signal (MEK) used by many low-grade gliomas, the slow-growing brain tumors common in children. This trial gave it a second time to 35 children whose tumors had grown back after they had earlier benefited from it and then stopped. Most children's tumors stayed stable for at least a year on the second round, and the side effects were mostly mild and no worse than the first time. Keeping a tumor from growing is not the same as repairing nerve damage, but stopping growth without surgery or radiation can help protect the nerve function a person still has.",
+    "summary": "Phase 2 re-treatment study (PBTC-029C) of selumetinib in children with recurrent or progressive low-grade glioma who had responded or had stable disease for at least 12 courses on PBTC-029/29B and then progressed off drug. Of 35 evaluable patients, 54% had optic pathway or hypothalamic tumors and 60% had pilocytic astrocytoma. Objective response rate was 14.3% (5 partial responses; median duration 22.4 months) and 86% had stable disease for at least 12 courses. Median treatment duration was 27.6 months. One-year and 5-year progression-free survival were 88.6% and 55.6%. Re-treatment outcome was not linked to BRAF alteration or to initial response or PFS. Most attributable toxicities were grade 1 or 2, with no difference from initial therapy.",
+    "why_it_matters": "Shows a non-surgical drug can be restarted when a low-grade glioma regrows, which may spare further surgery or radiation.",
+    "relevance_score": 8,
+    "relevance_reason": "Non-surgical targeted drug for low-grade glioma including pilocytic astrocytoma; tumor control rather than direct function outcomes.",
+    "evidence_level": "Peer-reviewed phase 2 single-arm multicenter trial (n = 35)",
+    "trial_status": {
+      "status": "Completed (results published)",
+      "phase": "Phase 2",
+      "location": "Pediatric Brain Tumor Consortium centers, USA",
+      "key_eligibility": "Children previously treated with selumetinib on PBTC-029 or 029B who had a response or at least 12 courses of stable disease and then progressed after stopping. Not open for enrollment; ask your oncology team about MEK inhibitor options."
+    },
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "wrist-worn-mechanical-stimulation-tremor-ultre-trial-2026",
+    "title": "Wrist-worn vibration device eased hand tremor more than a fake setting in a blinded trial",
+    "source": "Tremor and Other Hyperkinetic Movements",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836724/",
+    "doi": "10.5334/tohm.1251",
+    "date_published": "2026-12-01",
+    "date_added": "2026-12-08",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Hand",
+      "cause": "Disease",
+      "approach": "Device",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Arm"
+    ],
+    "quick_read": "Researchers tested a watch-like device worn on the wrist that gives gentle mechanical pulses, not electric shocks, to calm shaking in the arm and hand. Adults with essential tremor used real continuous, real pulsed and fake settings for five days each at home, without knowing which was which. The pulsed setting reduced tremor and made daily tasks easier more than the fake setting, and the device was comfortable for almost everyone. The study was in essential tremor, not tremor from a brain injury or tumor, so it is unknown whether it would help those tremors, but it is a non-invasive option worth watching.",
+    "summary": "ULTRE was a double-blind, randomized, sham-controlled, crossover, decentralized trial of the Encora wrist-worn mechanical neurostimulator in adults with essential tremor (TETRAS upper-limb score of at least 2). After a five-day baseline, participants completed five-day periods of continuous, pulsed and sham stimulation. Of 71 at baseline, 47 were randomized and 43 analyzed for efficacy. Five participants (10.6%) had non-serious device-related adverse events and 95% rated treatment as always comfortable. Pulsed stimulation improved Bain and Findley ADL and TETRAS composite scores significantly more than sham after multiplicity correction; continuous stimulation did not differ from sham. Longer-term efficacy was not established. Several authors are employees of or consultants to the device maker.",
+    "why_it_matters": "Adds controlled evidence for a drug-free, non-invasive wearable for arm and hand tremor.",
+    "relevance_score": 7,
+    "relevance_reason": "Non-surgical wearable for upper-limb tremor; essential tremor only, not lesional; company-funded.",
+    "evidence_level": "Peer-reviewed randomized sham-controlled crossover trial (n = 47 randomized); industry sponsored",
+    "trial_url": "https://clinicaltrials.gov/study/NCT06343285",
+    "trial_status": {
+      "status": "Completed (results published)",
+      "phase": "Not applicable (device study)",
+      "location": "Decentralized, USA",
+      "key_eligibility": "Adults with essential tremor and a TETRAS upper-limb score of at least 2. Tremor from brain tumors or other lesions was not studied."
+    },
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "pmr-spinal-ependymoma-paraplegia-rehab-case-2026",
+    "title": "Case report: six months of rehab helped a young woman with paralysis from an aggressive spinal tumor gain independence",
+    "source": "Cureus",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13840077/",
+    "doi": "10.7759/cureus.119164",
+    "date_published": "2026-11-05",
+    "date_added": "2026-12-08",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Spine",
+      "cause": "Spine tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "This report describes a 23-year-old woman with an aggressive spinal cord tumor (ependymoma) who was left with complete leg paralysis, stiff legs, and bladder and bowel problems after surgery and radiation. A rehab team treated her stiffness with medicine, gave her physiotherapy, and fitted her with assistive equipment. After six months her scores for independence in daily life and her own rating of her health had improved. It is one person, so it cannot prove what rehab will do for others, but it shows that rehab can still add real function even when the tumor itself is serious.",
+    "summary": "Single case of a 23-year-old woman with multifocal MYCN-amplified high-grade (CNS WHO grade 3) spinal ependymoma at the cervicomedullary junction and T10 to T12. After partial resection and craniospinal radiotherapy she had complete paraplegia (AIS A), lower-limb spasticity and neurogenic bladder and bowel. A multimodal PM&R program included pharmacological spasticity management, physiotherapy and assistive devices. At six months SCIM III rose from 18 to 32, FIM from 54 to 66 and EQ VAS from 30 to 50, without documented secondary complications.",
+    "why_it_matters": "Supports offering structured rehab and spasticity care to people with tumor-related paralysis, not only to those with a good prognosis.",
+    "relevance_score": 6,
+    "relevance_reason": "Spine tumor, non-surgical rehab and spasticity care; single case report.",
+    "evidence_level": "Case report (n = 1)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "stereotactic-radiation-glioma-function-qol-meta-analysis-2026",
+    "title": "Review of 19 studies: most people with glioma kept their day-to-day function after focused stereotactic radiation",
+    "source": "Neurosurgical Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812152/",
+    "doi": "10.1007/s10143-026-04615-0",
+    "date_published": "2026-11-26",
+    "date_added": "2026-12-08",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "Stereotactic radiation aims many precise beams at a brain tumor from outside the head, with no cut. This review pooled 19 studies to see whether people with glioma kept their ability to manage daily life afterward. Most did, especially after single-session radiosurgery, while people treated for a returning tumor more often declined. The authors say few studies measured quality of life carefully, so the picture is incomplete, but it suggests this non-incision treatment usually does not take away function.",
+    "summary": "Systematic review and meta-analysis (PRISMA) of 19 studies (21 arms) reporting standardized functional or HRQoL outcomes after stereotactic radiosurgery (SRS) or stereotactic radiotherapy (SRT) for newly diagnosed or recurrent glioma. Karnofsky Performance Status was the main outcome; multidimensional HRQoL tools were rarely and inconsistently used. Pooled preserved functional status was 86.4% (95% CI 71.4 to 94.2%) after SRS and 57.7% (95% CI 32.3 to 79.6%) after SRT. Functional decline was more common in recurrent than newly diagnosed cohorts (29.0% vs 15.8%). The authors caution that patient selection differs between groups and call for standardized long-term HRQoL measurement.",
+    "why_it_matters": "Helps people weigh focused radiation, a non-incision option, by its effect on everyday function, not only tumor control.",
+    "relevance_score": 5,
+    "relevance_reason": "Brain tumor, non-surgical radiation, function outcomes; mostly KPS and heterogeneous studies.",
+    "evidence_level": "Peer-reviewed systematic review and meta-analysis (19 studies)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "communication-disorder-children-brain-tumour-predictors-2026",
+    "title": "Australian study of 98 children treated for brain tumors: more than half developed speech or language problems, most often after posterior fossa tumors or radiation",
+    "source": "Pediatric Blood & Cancer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111225/",
+    "doi": "10.1002/1545-5017.70902",
+    "date_published": "2026-11-30",
+    "date_note": "Published online ahead of print.",
+    "date_added": "2026-12-08",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Researchers looked back at 98 children treated for malignant brain tumors at one hospital to see who later had trouble with speech, language or communication. More than half did. Children whose tumors were in the back of the brain near the brainstem and cerebellum, those who had radiation, and those with swallowing problems were more likely to be affected. The authors say speech therapists should be involved early and routinely, so problems are caught and treated sooner.",
+    "summary": "Retrospective single-centre case-control study of 98 children aged 16 or younger treated for primary malignant brain tumour from 2016 to 2021. 55 (56%) had a communication disorder identified by outpatient speech pathology. Posterior fossa location (OR 3.8) and radiotherapy exposure (OR 3.2) were significantly associated with communication disorders, as was dysphagia (OR 7.6). Tumour type, metastases and tumour size were not significantly associated. The authors support early routine speech pathology involvement and call for prospective studies.",
+    "why_it_matters": "Points to who most needs early speech therapy after a childhood brain tumor.",
+    "relevance_score": 5,
+    "relevance_reason": "Brain tumor survivorship and speech; assessment study, no intervention tested.",
+    "evidence_level": "Peer-reviewed retrospective single-centre case-control study (n = 98)",
+    "verified_on": "2026-12-08"
   }
 ]
