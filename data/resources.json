@@ -2521,5 +2521,55 @@
         "source_url": "https://www.brownhealth.org/centers-services/childrens-rehabilitation-services/appointments-and-referrals-all-child"
       }
     ]
+  },
+  {
+    "id": "urmc-spasticity-neurological-hand-occupational-assessment",
+    "name": "University of Rochester Medicine: Spasticity and Hand/Neurological Rehabilitation Assessment",
+    "kind": "Care program",
+    "location": "Rochester, New York, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease"
+    ],
+    "focus": "Spasticity assessment, hand and arm function, sensory concerns, dexterity, motor planning and neurological rehabilitation.",
+    "why_relevant": "The Adult & Pediatric Spasticity Program offers individualized assessment and options including PT/OT, splinting or casting, medication and botulinum toxin injections. Outpatient OT explicitly evaluates motor planning, strength, upper-extremity movement, sensation and dexterity, and lists brachial plexus injuries, amputations, spinal cord injuries and stroke among treated conditions. Neurological rehabilitation separately lists traumatic brain injury, spinal cord disease/injury and peripheral nerve disease. PM&R serves pediatrics through geriatrics.",
+    "url": "https://www.urmc.rochester.edu/conditions-and-treatments/spasticity",
+    "search_terms": "brain tumor hand arm clenching spasticity weakness sensory sensation dexterity fine motor motor planning occupational therapy brachial plexus peripheral nerve traumatic brain injury spinal cord accident amputation adult pediatric Rochester New York",
+    "caution": "General assessment route for tumor-related hand or arm symptoms; these pages do not explicitly confirm acceptance of brain tumors. Clenching needs assessment and is not itself a diagnosis of spasticity or dystonia; dedicated dystonia care is not verified here. After an accident, confirm whether loss of arm function involves brain, spinal cord or peripheral nerve; amputation services are a separate indication. Confirm exact age limits, appropriate clinic, diagnosis, referral, insurance and availability. Published appointment numbers were not tested; nobody contacted.",
+    "phone": "585-275-5321",
+    "verified_on": "2026-12-08",
+    "source_urls": [
+      "https://www.urmc.rochester.edu/conditions-and-treatments/spasticity",
+      "https://www.urmc.rochester.edu/conditions-and-treatments/outpatient-occupational-therapy",
+      "https://www.urmc.rochester.edu/conditions-and-treatments/neurological-rehabilitation",
+      "https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250"
+    ],
+    "contacts": [
+      {
+        "name": "PM&R physician appointments",
+        "phone": "585-275-5321",
+        "role": "Published physician appointment line for assessment routing",
+        "source_url": "https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250"
+      },
+      {
+        "name": "Physical and occupational therapy appointments",
+        "phone": "585-341-9200",
+        "role": "Published PT/OT appointment line",
+        "source_url": "https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250"
+      }
+    ]
   }
 ]

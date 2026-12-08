@@ -7106,5 +7106,31 @@
     "relevance_reason": "Brain tumor survivorship and speech; assessment study, no intervention tested.",
     "evidence_level": "Peer-reviewed retrospective single-centre case-control study (n = 98)",
     "verified_on": "2026-12-08"
+  },
+  {
+    "id": "glioma-hand-strength-structural-brain-volume-study-2024",
+    "title": "Glioma study links hand weakness to brain-volume differences, without testing recovery",
+    "source": "Human Brain Mapping",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167403/",
+    "doi": "10.1002/hbm.26723",
+    "date_published": "2024-06-12",
+    "date_added": "2026-12-08",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "Researchers compared brain scans from 59 adults with glioma and 16 healthy adults. Twenty-one patients had hand weakness. Weaker hands were associated with larger volumes in some movement-related brain regions. This snapshot cannot show that these differences restore hand use or predict recovery.",
+    "summary": "Background research: this retrospective study selected right-handed adults with sensorimotor glioma and no prior neurosurgery, chemotherapy or radiotherapy. Hand strength was graded 0 to 5, not tested with a dexterity task. Lower strength correlated with larger supplementary motor and medial BA8 volumes. Two imaging analyses used the same participants and sometimes disagreed; the region-based analysis found no supplementary motor volume difference for right-sided tumors. Small samples, coarse strength grades and possible swelling-related measurement error limit interpretation. No treatment or longitudinal recovery was tested.",
+    "why_it_matters": "Adds hand-specific assessment evidence, without establishing a recovery treatment or a clinical prediction test.",
+    "relevance_score": 9,
+    "evidence_level": "Peer-reviewed retrospective cross-sectional adult imaging study: 59 patients, 16 healthy controls; no pediatric evidence.",
+    "date_note": "Background research, first published June 12, 2024 according to the publisher; added December 8, 2026.",
+    "verified_on": "2026-12-08"
   }
 ]
