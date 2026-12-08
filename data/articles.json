@@ -395,7 +395,7 @@
   },
   {
     "id": "tongue-controlled-fes-exoskeleton-hand-cervical-sci",
-    "title": "Tongue-controlled glove that combines a soft robot and electrical muscle stimulation helped five people with cervical spinal cord injury grasp everyday objects",
+    "title": "Tongue-controlled glove assisted grasping in five adults with cervical spinal cord injury",
     "source": "npj Robotics",
     "url": "https://www.nature.com/articles/s44182-026-00117-9",
     "date_published": "2026-10-08",
@@ -407,12 +407,16 @@
       "approach": "Device",
       "stage": "Human study"
     },
-    "quick_read": "People with injuries high in the neck often lose the ability to open and close their hands, and many cannot press buttons or use joysticks to control helper devices. Researchers in Denmark and the Netherlands built a system where the user moves the tongue against a custom mouthpiece to tell a soft robotic glove to close the fingers, and to trigger mild electrical stimulation of the forearm muscles to open the hand. Five people with cervical spinal cord injury tried it on everyday tasks such as picking up a bottle or a toothbrush. With the stimulation version of the glove, 96% of grasp attempts succeeded, and users reported low discomfort, pain and fatigue. It is a small early study, but it shows a practical way to give back daily hand use when the hand itself cannot move well.",
-    "summary": "The team paired a non-invasive tongue-control interface, built into a fitted dental retainer, with a five-finger soft exoskeleton glove adapted from the commercial Carbonhand glove. Tongue commands drive tendon-based flexion of each finger, and a tongue command also triggers functional electrical stimulation (FES) to extend the fingers and open the hand. Five participants with cervical spinal cord injury tested grasping tasks over two sessions. The overall success rate was 96% with the FES opening exoskeleton and 89% with a passive opening version, and participants reported consistently low discomfort, pain and fatigue and preferred the system for its wearability and ease of use.",
-    "why_it_matters": "Hand function is a top priority for people with cervical injuries, and this approach works even for people with severe paralysis and long-standing injuries. It is an assistive device that restores use while worn, not a treatment that repairs nerves, and it was tested in only five people.",
+    "quick_read": "Five adults tested a tongue-controlled glove that closes the fingers mechanically and opens them using electrical muscle stimulation. Reported grasp success was 96% with stimulated opening and 89% with passive opening. These are repeated task attempts by five people, not recovery rates. The device assisted movement while worn; lasting recovery was not tested.",
+    "summary": "Testing took place over two consecutive days, including training. Low reported pain and fatigue came from a custom questionnaire, without objective fatigue measurement. Grasp-force differences between the two glove versions were not statistically significant.",
+    "why_it_matters": "Explores assisted hand use after spinal cord injury, rather than nerve repair.",
     "relevance_reason": "Directly targets hand grasp and release after cervical cord injury; very small study and assistive rather than regenerative.",
     "relevance_score": 7,
-    "evidence_level": "Human study (feasibility evaluation; n=5)"
+    "evidence_level": "Adult feasibility study; five participants, repeated within-person tasks",
+    "limitation": "Short supervised testing cannot establish independent home use, long-term safety or lasting recovery. Help was needed to put on and remove equipment; electrode placement required individual setup. External hardware limits portability. This is not evidence for children, brain-tumor recovery or stroke. One author disclosed inventorship on a university-owned tongue-interface patent.",
+    "doi": "10.1038/s44182-026-00117-9",
+    "verified_on": "2026-12-08",
+    "date_note": "Published October 8, 2026. Original research, not a recruiting opportunity."
   },
   {
     "id": "ntx-001-peg-fusion-phase2-results-posted",
@@ -5027,7 +5031,7 @@
   },
   {
     "id": "mdanderson-rise-ya-tele-exercise-aya-brain-tumor-nct07186556",
-    "title": "Recruiting in Houston: video-call strength and aerobic coaching for young adult brain tumor survivors with fatigue",
+    "title": "Listed as recruiting in Houston: video exercise study for young adult brain tumor survivors with fatigue",
     "source": "ClinicalTrials.gov (M.D. Anderson Cancer Center)",
     "url": "https://clinicaltrials.gov/study/NCT07186556",
     "date_published": "2025-09-22",
@@ -5039,20 +5043,22 @@
       "approach": "Rehab",
       "stage": "Recruiting trial"
     },
-    "quick_read": "MD Anderson in Houston is testing a 12-week program called RISE-YA for young adults who finished brain tumor treatment and still feel worn out. A trainer meets each person by video to coach energy-saving habits and guide gradually harder strength and aerobic exercise, with home sessions in between. It is compared with video calls on general survivorship education, and the main goal is less cancer-related fatigue. It is open to ages 18 to 39 who were treated with both chemotherapy and radiation, so it does not fit everyone with tumor-related nerve damage.",
-    "summary": "NCT07186556 is a randomized behavioral study at M.D. Anderson Cancer Center comparing the RISE-YA intervention (one-on-one energy conservation counseling, behavior coaching and individualized progressive strength and aerobic training by videoconference, twice weekly in weeks 1 to 6 and weekly in weeks 7 to 12, plus self-led sessions) with a survivorship education attention control. The primary outcome is cancer-related fatigue on the Multi-dimensional Fatigue Inventory at 12 and 24 weeks. Estimated enrollment is 75. The registry lists it as recruiting (status verified August 2026).",
-    "why_it_matters": "A rare recruiting, non-surgical exercise trial built specifically for brain tumor survivors.",
-    "relevance_reason": "Recruiting brain tumor survivorship exercise trial; outcome is fatigue, not movement, and requires prior chemo plus radiation.",
+    "quick_read": "RISE-YA tests video coaching on exercise and energy conservation against survivorship education. The main outcome is fatigue; walking, balance and handgrip strength are also measured. No results are posted. The registry still lists Recruiting, but was last updated August 12, 2026, so current openings require confirmation.",
+    "summary": "The planned enrollment is 75 adults ages 18-39. Coaching lasts 12 weeks, with assessments at baseline, 12 and 24 weeks. The registry lists randomized allocation and two intervention groups, but its intervention-model field says single group. That inconsistency needs clarification.",
+    "why_it_matters": "A brain-tumor survivorship research route, without evidence yet of improved fatigue, hand function or nerve repair.",
+    "relevance_reason": "Young-adult brain tumor fatigue study with secondary physical-function measures; requires prior chemotherapy and radiation.",
     "relevance_score": 6,
-    "evidence_level": "Randomized trial, recruiting; no results yet",
+    "evidence_level": "Registered behavioral intervention study; no posted results; inconsistent design fields",
     "trial_url": "https://clinicaltrials.gov/study/NCT07186556",
     "trial_status": {
-      "status": "Recruiting (registry verified August 2026)",
+      "status": "Recruiting in registry checked December 8, 2026; source last updated August 12, 2026. Availability unconfirmed.",
       "phase": "Not applicable",
       "location": "The University of Texas M.D. Anderson Cancer Center, Houston, Texas",
-      "key_eligibility": "Ages 18 to 39; primary brain tumor diagnosed at age 15 to 39; 6 months to under 5 years after curative treatment; treated with chemotherapy and radiation; fatigue screen (FACIT-Fatigue 43 or lower); currently under 150 minutes of activity per week; English speaking. Tumor-related damage is allowed, but cognitive or major sensory deficits that impede study tasks, recurrent disease needing brain re-irradiation, and some other conditions exclude."
+      "key_eligibility": "Selected criteria: ages 18-39, primary brain tumor diagnosed at 15-39, 6 months to under 5 years after curative treatment, prior chemotherapy and radiation, FACIT-Fatigue score 43 or lower, under 150 activity minutes and under two strengthening sessions weekly, English literacy and exercise-safety screening. Exclusions include unstable heart/lung disease, recent exercise-limiting injury, certain chronic diseases/secondary cancers/genetic syndromes, recurrence requiring brain re-irradiation, pregnancy and cognitive or major sensory deficits impeding study tasks. Other exclusions apply; study-team screening is required."
     },
-    "date_note": "First posted September 22, 2025; registry last updated August 12, 2026. Status checked November 20, 2026."
+    "date_note": "First posted September 22, 2025; last registry update August 12, 2026. MD Anderson's study page also lists Enrolling, checked December 8, 2026; these describe one protocol, not independent results.",
+    "limitation": "An older Recruiting listing does not confirm openings or eligibility. Benefits and safety are unproven in this study. Tele-exercise does not establish fully remote enrollment. Ages 18-39 excludes children and older adults; the study does not establish recovery after stroke or spinal cord injury.",
+    "verified_on": "2026-12-08"
   },
   {
     "id": "osaka-postoperative-balance-walking-predictors-2025",
