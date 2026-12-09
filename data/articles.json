@@ -712,10 +712,11 @@
     "summary": "Studies were identified through December 2025. Their varied methods and outcomes prevented a simple pooled answer about clinical effectiveness.",
     "why_it_matters": "Provides a broader view than one positive exercise study.",
     "evidence_level": "Systematic review, 31 heterogeneous studies",
-    "limitation": "Feasibility does not establish the best program or guarantee improvement.",
+    "limitation": "Feasibility does not establish the best program or guarantee safety or improvement. The PMC-linked Frontiers exercise review on this site is this same paper, DOI 10.3389/fonc.2026.1810188, not a second review confirming the findings. It includes adult, pediatric and mixed-cancer reports, with some outcomes not reported separately for brain tumors.",
     "care_question": "Can a rehabilitation professional adapt exercise around my weakness, fatigue and treatment schedule?",
     "relevance_score": 8,
-    "verified_on": "2026-10-23"
+    "verified_on": "2026-12-09",
+    "doi": "10.3389/fonc.2026.1810188"
   },
   {
     "id": "brain-tumor-rehabilitation-guidelines-scoping-2026",
@@ -5010,7 +5011,7 @@
   },
   {
     "id": "frontiers-oncology-exercise-brain-tumor-systematic-review-2026",
-    "title": "Review of 31 studies: exercise, including strength, balance and yoga, looks safe for people with brain tumors, with early signs of better physical function",
+    "title": "Exercise after brain tumors: review finds feasible programs, with uncertain benefit and safety limits",
     "source": "Frontiers in Oncology (via PubMed Central)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13590378/",
     "date_published": "2026-09-07",
@@ -5022,12 +5023,16 @@
       "approach": "Rehab",
       "stage": "Review"
     },
-    "quick_read": "Researchers gathered every study they could find, up to December 2025, on physical exercise for people with brain tumors. They found 31 studies covering aerobic exercise, strength training, mixed programs, yoga and balance exercise. People with brain tumors were able to take part, side effects were rare and similar to those seen in people without cancer, and results hinted at better physical and thinking function and quality of life. The authors stress that most studies were small and at high risk of bias, so exercise looks safe but its exact benefit still needs larger trials.",
-    "summary": "A PRISMA-guided systematic review searched PubMed and the Cochrane Library through December 2025 and included 31 studies (23 clinical trials, 4 observational studies, 2 qualitative analyses, 1 case report and 1 case study) of exercise in primary or metastatic brain tumor patients. Patients could participate in aerobic, strength, mixed, yoga and balance interventions. Findings suggest potential improvements in physical and cognitive function and quality of life. Adverse events were rare and consistent with exercise-related events in people without cancer. Most studies had high risk of bias and small samples, so clinical effectiveness remains preliminary.",
-    "why_it_matters": "Supports supervised exercise, including balance work, as a safe part of life after a brain tumor while showing where better trials are needed.",
+    "quick_read": "A review gathered 31 reports on exercise after primary or metastatic brain tumors, including adult and pediatric studies. Some outcomes improved, while others did not. Small samples and frequent bias limit confidence. Reported events included falls, dizziness and a seizure after training in a mixed-cancer study; this does not establish that exercise caused it.",
+    "summary": "The search ran through December 9, 2025. Studies varied in exercise, patient selection and outcomes; some mixed-cancer studies lacked separate brain-tumor results. A pediatric balance trial improved balance measures without better daily-life independence than its comparison group.",
+    "why_it_matters": "Supports discussing individually adapted exercise with rehabilitation professionals, without guaranteeing safety or recovery.",
     "relevance_reason": "Non-surgical, brain tumor specific; review of feasibility and safety rather than proven motor gains.",
     "relevance_score": 7,
-    "evidence_level": "Systematic review of 31 mostly small studies; high risk of bias in most"
+    "evidence_level": "Systematic review of 31 heterogeneous reports; high risk of bias in most studies",
+    "limitation": "This is the same review as this site's PubMed-linked exercise entry, DOI 10.3389/fonc.2026.1810188, not independent confirmation. It also synthesizes studies already covered here. Thirty-one reports are not 31 confirming trials. Adult and pediatric findings are not interchangeable, and the review does not prove hand recovery or benefit after stroke or spinal cord injury.",
+    "doi": "10.3389/fonc.2026.1810188",
+    "verified_on": "2026-12-09",
+    "date_note": "Published September 7, 2026; search cutoff December 9, 2025. Review, not new recruitment."
   },
   {
     "id": "mdanderson-rise-ya-tele-exercise-aya-brain-tumor-nct07186556",
@@ -5088,7 +5093,7 @@
   },
   {
     "id": "kings-neuromodulation-neuro-oncology-scoping-review-2026",
-    "title": "London review of 79 studies: magnetic and mild electrical brain stimulation in brain tumor care, with early signs of help for movement recovery",
+    "title": "Brain-tumor stimulation review: 79 studies span laboratory work, surgical mapping and limited recovery research",
     "source": "Journal of Personalized Medicine (King's College Hospital, via PubMed Central)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13413177/",
     "date_published": "2026-06-28",
@@ -5100,12 +5105,16 @@
       "approach": "Stimulation",
       "stage": "Review"
     },
-    "quick_read": "Doctors at King's College Hospital in London gathered 79 studies on using electrical or magnetic stimulation in people with brain tumors. Most of the human studies used stimulation from outside the head to map movement and speech areas before surgery or to help the brain adapt. Only three small studies, with 60 patients in all, used repeated magnetic stimulation through the scalp to help movement recover after glioma surgery, and they reported meaningful gains in arm and leg movement scores with no serious side effects. The authors call this an early field: it is promising for rehabilitation, but much larger trials are still needed.",
-    "summary": "A scoping review searched MEDLINE from inception to 1 December 2024 and included 79 studies (18 preclinical, 61 clinical) on neuromodulation in brain tumor patients. Preoperative uses included navigated TMS mapping, cortical stimulation prehabilitation and tDCS. Postoperative uses included TMS for rehabilitation, tumor treating fields and spinal cord stimulation. For rehabilitation, three studies with 60 patients were found; in a small randomized study of 22 patients, seven days of low-frequency navigated rTMS raised the Fugl-Meyer motor score by 31.9 points versus 4.2 with sham. No formal risk-of-bias assessment was done.",
-    "why_it_matters": "It maps where noninvasive brain stimulation stands for people with movement loss after a brain tumor and shows how thin the evidence still is.",
+    "quick_read": "This scoping review covers 79 studies, including 18 preclinical and 61 clinical reports. Most were not trials of movement recovery. A small postoperative magnetic-stimulation subset reported improvements, but the review itself adds no new patients. Tumor-control findings and surgical mapping are different outcomes from rehabilitation.",
+    "summary": "The stated search cutoff was December 1, 2024. No formal risk-of-bias assessment or pooled effect estimate was performed. The cited rehabilitation work includes Ille's 2021 trial and Poologaindran's 2022 feasibility series, both already covered here. Some surgical-mapping studies found similar permanent weakness or recovery outcomes between groups.",
+    "why_it_matters": "Helps distinguish experimental recovery research from mapping and tumor-directed treatments.",
     "relevance_reason": "Brain tumor specific review covering noninvasive stimulation for motor recovery.",
     "relevance_score": 8,
-    "evidence_level": "Scoping review of 79 studies; no formal risk-of-bias assessment"
+    "evidence_level": "Scoping review; heterogeneous preclinical/clinical evidence, no formal risk-of-bias assessment",
+    "limitation": "This synthesis is not independent replication of its cited trials. Participant overlap across reports was not fully resolved, so counts must not be added as unique patients. Limited adult postoperative findings do not establish benefit for children, chronic deficits, stroke or spinal cord injury. Absence of serious events in small studies does not establish long-term safety.",
+    "doi": "10.3390/jpm16070349",
+    "verified_on": "2026-12-09",
+    "date_note": "Published June 28, 2026; review search cutoff December 1, 2024. Not a recruiting opportunity."
   },
   {
     "id": "georgetown-vibrant-trns-visual-training-nct07105358",
