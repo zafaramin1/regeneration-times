@@ -7189,5 +7189,31 @@
     "relevance_reason": "Brain tumor survivorship with rehab-associated recovery; single case with limited detail on the rehab program.",
     "evidence_level": "Peer-reviewed single case report",
     "verified_on": "2026-12-09"
+  },
+  {
+    "id": "upper-limb-amputation-nerve-reconstruction-rehab-cohort-2026",
+    "title": "After upper-limb amputation, small rehab cohort reports high prosthesis retention but unchanged disability scores",
+    "source": "Journal of Hand Therapy",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43015186/",
+    "doi": "10.1016/j.jht.2026.09.009",
+    "date_published": "2026-11-11",
+    "date_added": "2026-12-09",
+    "category": "Peripheral Nerve Repair",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Surgery",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Peripheral nerve"
+    ],
+    "quick_read": "A team reviewed 24 people treated after major upper-limb amputation and nerve reconstruction. About 96% reported retaining a prosthesis at their latest follow-up. A prosthetics questionnaire improved, but an arm-disability questionnaire did not change significantly. Without a comparison group, this cannot establish that the rehabilitation program caused better outcomes.",
+    "summary": "The single-center retrospective cohort covered 2020–2025, with median follow-up of two years. Surgery included targeted muscle reinnervation and/or regenerative peripheral nerve interfaces, alongside a multidisciplinary rehabilitation protocol emphasizing certified hand therapists. Active prosthesis users reported median wear of 4.5 hours daily. QuickDASH change was not significant (p=0.875); median OPUS scores rose from 49 to 61.5 (p=0.007). All outcomes come from this same cohort. The accessible primary abstract does not specify ages, amputation causes, paired-score denominators or overlap with earlier cohorts; full-text access failed. No pediatric-specific, brain-tumor hand-recovery or biological limb-regrowth benefit is established.",
+    "why_it_matters": "Adds prosthetic rehabilitation evidence while keeping retention distinct from reduced disability.",
+    "evidence_level": "Peer-reviewed retrospective single-center cohort, 24 patients; uncontrolled; abstract-verified, age breakdown unconfirmed.",
+    "date_note": "PubMed dates online publication November 11, 2026; the publisher lists availability November 12, 2026. Full text was inaccessible.",
+    "relevance_score": 6,
+    "verified_on": "2026-12-09"
   }
 ]

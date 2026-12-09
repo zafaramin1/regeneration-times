@@ -2571,5 +2571,52 @@
         "source_url": "https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250"
       }
     ]
+  },
+  {
+    "id": "penn-state-spasticity-cancer-neurological-hand-assessment",
+    "name": "Penn State Health: Spasticity, Cancer Rehabilitation and Hand Assessment",
+    "kind": "Care program",
+    "location": "Hershey and central Pennsylvania, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma",
+      "Stroke",
+      "Chemotherapy",
+      "Disease"
+    ],
+    "focus": "Spasticity and limb weakness assessment, hand therapy, neurological rehabilitation, cancer-related neuropathy and balance concerns.",
+    "why_relevant": "PM&R lists hand-therapy expertise, neurological rehabilitation, balance training, spinal cord injuries/tumors, traumatic brain injury and amputation care, and serves all ages. Spasticity services include PT/OT, medication, injections, nerve blocks and baclofen pumps. The cancer program specifically lists chemotherapy-related peripheral neuropathy and cervical dystonia. Pediatric rehabilitation covers birth through age 21 and explicitly includes brain surgery, cancer, limb weakness, walking difficulties, spasticity and contractures.",
+    "url": "https://www.pennstatehealth.org/services-treatments/spasticity-management",
+    "phone": "800-243-1455",
+    "search_terms": "Penn State Hershey central Pennsylvania brain tumor arm hand clenching spasticity weakness occupational therapy sensory neuropathy cervical dystonia gait balance spinal cord brain injury amputation adult pediatric",
+    "caution": "General assessment route, not confirmed acceptance of a particular brain tumor or tumor-related hand disorder. Cervical dystonia is specifically listed in cancer rehabilitation; this does not establish treatment of hand dystonia. Pediatric service states birth to age 21; confirm the appropriate clinic and adult transition. Post-accident loss of arm function needs diagnosis of brain, spinal cord or peripheral nerve involvement; amputation care is a separate route, and a brachial plexus specialty is not confirmed here. Confirm referral, diagnosis, age, insurance and availability. The phone is the published general care-routing number, not a dedicated spasticity line; it was not tested and nobody was contacted.",
+    "verified_on": "2026-12-09",
+    "source_urls": [
+      "https://www.pennstatehealth.org/services-treatments/spasticity-management",
+      "https://www.pennstatehealth.org/services-treatments/physical-medicine-rehabilitation",
+      "https://www.pennstatehealth.org/services-treatments/medically-complex-cancer-rehabilitation",
+      "https://www.pennstatehealth.org/childrens/services-treatments/rehabilitation"
+    ],
+    "contacts": [
+      {
+        "name": "Penn State Health general care routing",
+        "phone": "800-243-1455",
+        "role": "Published general number on the spasticity service page; request the appropriate clinic",
+        "source_url": "https://www.pennstatehealth.org/services-treatments/spasticity-management"
+      }
+    ]
   }
 ]
