@@ -7138,5 +7138,56 @@
     "evidence_level": "Peer-reviewed retrospective cross-sectional adult imaging study: 59 patients, 16 healthy controls; no pediatric evidence.",
     "date_note": "Background research, first published June 12, 2024 according to the publisher; added December 8, 2026.",
     "verified_on": "2026-12-08"
+  },
+  {
+    "id": "crizotinib-kif5c-met-fusion-infant-glioma-hemiparesis-2026",
+    "title": "Canadian case: the targeted pill crizotinib shrank a toddler's MET-fusion brain tumor and her one-sided weakness clearly improved",
+    "source": "Pediatric Blood & Cancer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111227/",
+    "doi": "10.1002/1545-5017.70888",
+    "date_published": "2026-11-30",
+    "date_note": "Published online ahead of print.",
+    "date_added": "2026-12-09",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Some brain tumors in very young children are driven by a gene fusion involving MET, a growth signal that certain targeted pills can block. This report describes a 22-month-old girl with a large, deep glioma on the right side of her brain whose tumor kept growing after two rounds of chemotherapy. Her doctors obtained crizotinib, a MET-blocking pill, on a compassionate basis, and the tumor began shrinking within six months and kept improving at 15 months. Her weakness on one side of the body (hemiparesis) improved significantly and the tumor has not grown back while on the drug. It is a single case, but it shows that testing a tumor's genes can point to a non-surgical pill that may also help movement recover.",
+    "summary": "Case report of a 22-month-old girl with a large deep-seated right hemispheric infiltrating glioma harboring a KIF5C::MET fusion. After progression on two lines of chemotherapy, crizotinib was accessed on a compassionate basis. Radiological response was seen within 6 months and continued to improve by 15 months. The patient showed significant improvement of her hemiparesis and remains progression free on therapy. Authors note MET-involving RTK fusions are reported in up to 10% of infant high-grade gliomas.",
+    "why_it_matters": "A gene-matched pill both controlled a deep, inoperable-type tumor and was followed by better movement on the weak side, without more surgery.",
+    "relevance_score": 8,
+    "relevance_reason": "Non-surgical targeted drug in a deep pediatric glioma with reported improvement in hemiparesis; single case.",
+    "evidence_level": "Peer-reviewed single case report",
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "pcnsl-five-year-survivor-sustained-rehabilitation-case-2026",
+    "title": "Pakistani case: after a brain lymphoma, bleeding and strokes, steady rehab helped a woman recover and stay stable at five years",
+    "source": "Cureus",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13789360/",
+    "doi": "10.7759/cureus.118462",
+    "date_published": "2026-10-23",
+    "date_added": "2026-12-09",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "Primary central nervous system lymphoma is a fast-growing cancer that starts inside the brain. Doctors in Lahore describe a 51-year-old woman whose slurred speech and facial weakness were first mistaken for Bell's palsy before scans found a tumor. Her treatment was complicated by bleeding in the brain and several small strokes, but after chemotherapy and radiation she slowly improved over the following months with rehabilitation. Five years later she is in remission with stable neurological status. One case cannot prove what helped most, but it is a hopeful reminder that meaningful recovery can continue for months after severe tumor-related brain injury.",
+    "summary": "Case report of a 51-year-old immunocompetent woman presenting with two weeks of slurred speech and right facial weakness, initially managed as Bell's palsy. Imaging showed a solitary left parietal lesion; craniotomy and histopathology confirmed high-grade B-cell lymphoma. Within 24 hours after surgery she had an intracranial haemorrhage requiring re-exploration, followed by multifocal ischaemic infarcts. She then received high-dose methotrexate-based chemotherapy with rituximab and whole-brain radiotherapy. Over the following months she showed gradual neurological improvement with rehabilitation, and at five-year follow-up she remains in remission with stable neurological status.",
+    "why_it_matters": "Shows that sustained rehabilitation can go along with real neurological recovery even after a brain tumor plus serious treatment complications.",
+    "relevance_score": 5,
+    "relevance_reason": "Brain tumor survivorship with rehab-associated recovery; single case with limited detail on the rehab program.",
+    "evidence_level": "Peer-reviewed single case report",
+    "verified_on": "2026-12-09"
   }
 ]
