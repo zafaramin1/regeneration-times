@@ -7224,5 +7224,56 @@
     "date_note": "PubMed dates online publication November 11, 2026; the publisher lists availability November 12, 2026. Full text was inaccessible.",
     "relevance_score": 6,
     "verified_on": "2026-12-09"
+  },
+  {
+    "id": "holmes-tremor-brain-metastases-osimertinib-case-2026",
+    "title": "Holmes tremor from lung cancer spread to the brain improved within weeks of a targeted cancer pill, one case report",
+    "source": "Medicina (Buenos Aires)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42604519/",
+    "date_published": "2026-08-17",
+    "date_added": "2026-12-10",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "quick_read": "Doctors in Buenos Aires describe a 35-year-old woman whose lung cancer, which carried an EGFR gene change, had spread to her brain. She developed a slow, coarse shaking of her arms and head that fit Holmes tremor, a type of tremor that comes from damage to deep brain movement circuits. She was treated with steroids and whole-brain radiation, and after she started the targeted pill osimertinib her tremor improved markedly within 4 weeks, with the brain tumors partly shrinking on a scan 90 days later. This is a single case, so it cannot prove the pill caused the improvement, but it suggests that when tremor is caused by a tumor, treating the tumor itself with an effective non-surgical drug may also ease the tremor.",
+    "summary": "Spanish-language case report of a nonsmoking 35-year-old woman with stage IVB non-small cell lung cancer harboring an EGFR exon 19 mutation, with brain and bone metastases. During her illness she developed a progressive upper-extremity and head tremor consistent with Holmes tremor. She received dexamethasone and whole-brain radiotherapy. After osimertinib was started, marked clinical improvement was observed within 4 weeks, and brain MRI at 90 days showed partial remission of the lesions. The authors note Holmes tremor from brain metastases is rare, that its treatment usually relies on nonspecific medicines with variable effect, and that this is to their knowledge the first report of Holmes tremor with EGFR-mutated lung cancer responding to osimertinib.",
+    "why_it_matters": "Shows a non-surgical route where controlling the tumor with a targeted drug coincided with tremor relief, though steroids and radiation were also given.",
+    "relevance_reason": "Tumor-caused Holmes tremor improving with non-surgical tumor-directed drug therapy; single case, confounded by steroids and radiation.",
+    "relevance_score": 8,
+    "evidence_level": "Single case report (abstract-verified on PubMed; article in Spanish). Steroids and radiation given before the drug, so cause of improvement is uncertain.",
+    "date_note": "PubMed record dated August 2026 (Medicina (B Aires) 2026, volume 86, issue 4). Full text not reviewed.",
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "pediatric-brain-tumour-exercise-timing-sickkids-2023",
+    "title": "Exercise program after childhood brain tumors: motor skills improved whether started early or years after radiation, Toronto study",
+    "source": "Neuro-Oncology Practice (Hospital for Sick Children, Toronto)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10785595/",
+    "doi": "10.1093/nop/npad055",
+    "date_published": "2023-09-09",
+    "date_added": "2026-12-10",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Researchers in Toronto looked back at 32 children and teens, aged 7 to 18, who had been treated with radiation for a brain tumor and then joined a group exercise program. They compared those who started less than 2 years, 2 to 5 years, and more than 5 years after radiation. Movement skills improved in all three groups, with bigger gains in coordinating both sides of the body when exercise started earlier and bigger gains in running when it started later. The authors recommend offering exercise routinely in the first 1 to 2 years after radiation and strongly encouraging it in the first 5 years, which suggests it is never too late to gain from exercise, even if earlier may help more for some skills.",
+    "summary": "Retrospective analysis of pediatric brain tumor survivors who took part in an exercise training trial (NCT01944761), grouped by time since radiotherapy: under 2 years (n = 9), 2 to 5 years (n = 10) and over 5 years (n = 13). Participants were 7 to 18 years old, in remission, and treated with focal radiotherapy or craniospinal irradiation. The program aimed to keep heart rate at 80% of each child's baseline maximum for at least 30 minutes per session. The 2 to 5 year group had the best adherence (88.5%), retention (100%) and satisfaction. Motor function improved in all groups, with greater improvement in bilateral coordination earlier after radiotherapy and in running later; the largest gain in work rate was in the under 2 year group. Benefits for memory recognition and accuracy decreased with longer time since radiotherapy.",
+    "why_it_matters": "Supports structured, non-surgical exercise as part of recovery after childhood brain tumors, with motor gains seen even years after treatment.",
+    "relevance_reason": "Tumor-specific non-surgical rehab with motor outcomes, including survivors many years out; small retrospective sample.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed retrospective analysis of a crossover exercise trial, 32 participants; small groups, no separate control for this timing comparison.",
+    "date_note": "Published online September 9, 2023 (issue dated February 2024). Older study added because it is not yet on the site.",
+    "verified_on": "2026-12-10"
   }
 ]
