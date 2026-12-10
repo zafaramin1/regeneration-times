@@ -2050,7 +2050,7 @@
   },
   {
     "id": "et-neuro-exercise-together-brain-tumor-dyads-ohsu",
-    "title": "Recruiting in Portland: partnered strength-training study for adults with a brain tumor and their spouse or partner",
+    "title": "Listed as recruiting in Portland: partnered exercise pilot for adults with primary brain tumors",
     "source": "ClinicalTrials.gov (OHSU Knight Cancer Institute)",
     "url": "https://clinicaltrials.gov/study/NCT07278440",
     "trial_url": "https://clinicaltrials.gov/study/NCT07278440",
@@ -2063,21 +2063,22 @@
       "approach": "Rehab",
       "stage": "Recruiting trial"
     },
-    "quick_read": "The ET-NEURO study at OHSU in Portland, Oregon is testing Exercise Together, a supervised group program where a person with a primary brain tumor and their live-in spouse or partner do strength exercises side by side over video. The exercises target muscles used in everyday activities, with the aim of improving daily functioning, mood and the couple's relationship. The study also uses special MRI scans to look at how the brain's fluid-clearing system changes with exercise. It is an early safety and feasibility pilot, so it will not show whether the program restores function, but it is open to many brain tumor types, including low-grade ones.",
-    "summary": "Single-arm pilot trial (NCT07278440, ET-NEURO) of the Exercise Together partnered functional resistance-training program, delivered by videoconference, for adults with a WHO grade 1 to 4 primary brain tumor and their co-residing spouse or partner caregiver. Estimated enrollment 36. Primary outcomes are enrollment, adherence, retention and adverse events; secondary outcomes cover relationship and quality of life; exploratory glymphatic MRI. Registry lists it as recruiting at OHSU Knight Cancer Institute.",
-    "why_it_matters": "It is a rare exercise study built specifically around people with primary brain tumors, and it accepts patients still on oral targeted therapy.",
-    "relevance_reason": "Recruiting brain tumor rehabilitation trial that allows low-grade tumors and oral targeted drugs.",
+    "quick_read": "ET-NEURO tests video-based strength training for adults with a primary brain tumor and a live-in spouse or partner caregiver. The first questions are whether the program is practical and safe, not whether it restores movement. No results are posted. The registry lists Recruiting, last updated October 28, 2026; openings and individual eligibility need confirmation.",
+    "summary": "This single-group pilot plans 36 participants. Exercise Together sessions last over 75 minutes, twice weekly for 12 weeks. Outcomes include enrollment, attendance, retention and serious intervention-related adverse events, with relationship and quality-of-life measures and exploratory brain MRI. Without a comparison group, improvements would not establish that exercise caused them.",
+    "why_it_matters": "A research route for partnered supportive exercise, with substantial functional and safety screening.",
+    "relevance_reason": "Adult brain-tumor partnered exercise feasibility study; major functional exclusions and no efficacy results.",
     "relevance_score": 7,
-    "evidence_level": "Recruiting single-arm pilot feasibility trial (behavioral intervention)",
+    "evidence_level": "Single-arm adult behavioral safety/feasibility pilot; no posted results",
     "trial_status": {
-      "status": "Recruiting",
+      "status": "Recruiting in registry checked December 10, 2026; source last updated October 28, 2026. Availability unconfirmed.",
       "phase": "Not applicable",
       "location": "OHSU Knight Cancer Institute, Portland, Oregon, United States",
-      "key_eligibility": "Adults 18 or older with a confirmed WHO grade 1 to 4 primary brain tumor and a co-residing spouse or partner caregiver; oral chemotherapy or targeted therapy allowed; at least 6 weeks after IV chemotherapy or radiation and 8 weeks after craniotomy; Karnofsky score 70 or higher (or ECOG 0 to 1); home internet for video; not already doing two or more strength or physical therapy sessions a week. Tumor-related damage is allowed."
+      "key_eligibility": "Selected criteria: both partners 18 or older; patient has WHO grade 1-4 primary brain tumor and a co-residing spouse/partner caregiver; Karnofsky at least 70 or ECOG 0-1; home internet. Oral chemotherapy/targeted therapy is allowed, subject to other screening. Required intervals include six weeks after IV chemotherapy/radiation and eight weeks after craniotomy. Exclusions include patient strength training twice weekly in the prior 30 days, survey-limiting cognitive difficulty, pregnancy/planned pregnancy and exercise contraindications such as severe balance or sensory problems, inability to walk without a walker/wheelchair or stand for three minutes. Other exclusions apply; physician/study-team clearance is required."
     },
-    "date_note": "First posted 2025-12-12; study start 2026-07-10. Registry status checked 2026-10-27.",
-    "care_question": "Does my current level of daily function meet the study's performance score, and does it matter that I am on a targeted pill?",
-    "verified_on": "2026-10-27"
+    "date_note": "First posted December 12, 2025; actual start August 24, 2026; last registry update October 28, 2026. Source checked December 10, 2026.",
+    "care_question": "Which mobility, balance and treatment-timing criteria would the study team need to assess for both partners?",
+    "verified_on": "2026-12-10",
+    "limitation": "Not evidence of recovered hand function or nerve repair. A brain-tumor diagnosis or oral targeted treatment does not establish eligibility. Severe balance problems, walker/wheelchair dependence and other exercise contraindications can exclude participation. Adults only; no pediatric, stroke or spinal-cord recovery benefit established. Video sessions do not establish fully remote enrollment."
   },
   {
     "id": "protein-supplement-brain-tumor-rehabilitation-rct-2024",
@@ -2158,7 +2159,7 @@
   },
   {
     "id": "inrobics-social-robot-rehab-pediatric-acquired-brain-injury-oncology-madrid",
-    "title": "Recruiting in Madrid: robot-and-tablet rehab trial for children with brain injury, with half the places for children whose injury came from cancer",
+    "title": "Listed as recruiting in Madrid: robot-and-tablet rehabilitation trial for children with acquired brain injury",
     "source": "ClinicalTrials.gov (Inrobics Social Robotics with Hospital Infantil Universitario Niño Jesús)",
     "url": "https://clinicaltrials.gov/study/NCT07448103",
     "trial_url": "https://clinicaltrials.gov/study/NCT07448103",
@@ -2175,21 +2176,22 @@
       "Hand",
       "Brain"
     ],
-    "quick_read": "This randomized trial in Madrid is testing Inrobics Rehab, a system that pairs a friendly social robot in the hospital with game-like training on a tablet at home, for children aged 7 to 16 with an acquired brain injury. Of the 30 children planned, 15 are in a cancer group and 15 in a non-cancer group, and each child is randomly assigned to the program or to usual care. The program runs 30 sessions over about 5 weeks, half in hospital and half at home. Researchers will measure trunk control, hand and arm skills (Box and Block, ABILHAND-Kids), thinking, mood and fatigue. It is a small early study of a motivation tool, not a nerve repair treatment.",
-    "summary": "Randomized controlled trial (NCT07448103) of the CE-marked Inrobics Rehab system combining socially assistive robotics with virtual training. Thirty children with acquired brain injury will be split into oncological and non-oncological cohorts of 15 and randomized within each cohort. The intervention arm completes 15 supervised hospital sessions (30 minutes, three times a week) and 15 avatar-guided home tablet sessions; controls receive usual care and may access the platform afterward. Primary outcome is change in Trunk Control Measurement Scale score; other outcomes include Box and Block, ABILHAND-Kids, attention, memory, mood, quality of life, pain, fatigue and caregiver burden at baseline, post-intervention and 3 months.",
-    "why_it_matters": "One of few rehab trials that sets aside places specifically for children whose brain injury is cancer-related, and it measures hand and arm function.",
-    "relevance_reason": "Recruiting pediatric rehab trial with a dedicated oncology cohort and upper-limb outcomes.",
+    "quick_read": "This trial plans 30 children ages 7-16, split equally between oncology-related and other acquired brain injuries. Within each cohort, children are randomly assigned to the robot/tablet program or a control group. Researchers will measure trunk control and hand/arm function, among other outcomes. No results are posted. Recruiting is still listed in a record last updated July 23, 2026; openings require confirmation.",
+    "summary": "The planned program combines 15 supervised hospital sessions and 15 home tablet sessions over about five weeks, with follow-up at three months. Controls receive no study therapy and continue usual care outside the trial. The device-maker-sponsored study describes CE marking, which does not establish benefit for this population.",
+    "why_it_matters": "Investigates pediatric rehabilitation engagement and function, rather than demonstrated nerve repair.",
+    "relevance_reason": "Small pediatric acquired-brain-injury trial with oncology subgroup and upper-limb outcomes; no efficacy results.",
     "relevance_score": 7,
-    "evidence_level": "Recruiting randomized controlled trial (device, not applicable phase); 30 planned",
+    "evidence_level": "Registered assessor-blinded randomized device trial; 30 planned; no posted results",
     "trial_status": {
-      "status": "Recruiting",
+      "status": "Recruiting in registry checked December 10, 2026; source last updated July 23, 2026. Availability unconfirmed.",
       "phase": "Not applicable",
       "location": "Hospital Infantil Universitario Niño Jesús, Madrid, Spain",
-      "key_eligibility": "Ages 7 to 16 with confirmed acquired brain injury; clinically stable; able to follow basic instructions and sit (with or without supports). Excludes severe pain, rigidity or severe arm spasticity, unstable arm fractures, severe heart or lung disease, severe visual or cognitive impairment, or disabling psychiatric illness. Tumor-related brain injury is allowed: half the places are for an oncological cohort, although the registry does not list specific tumor types."
+      "key_eligibility": "Selected criteria: ages 7-16 with confirmed acquired brain injury, clinical stability, ability to follow basic instructions and maintain sitting independently with or without supports. The detailed protocol describes patients followed by the hospital Rehabilitation Service. Exclusions include unstable arm orthopedic injuries, severe pain/rigidity or arm spasticity, severe heart/lung disease requiring constant monitoring, abnormal response to exertion before the injury, severe visual/cognitive impairment, disabling psychiatric disease or another condition making participation unsafe. Specific tumor types are not listed; study-team screening is required."
     },
-    "date_note": "First posted March 4, 2026; started April 27, 2026; registry last updated July 23, 2026 and lists recruiting, with primary completion estimated February 2027. Sponsor is the device maker. Confirm with the study team.",
-    "care_question": "Would a game-based home rehab program like this fit alongside current therapy, given the child's arm spasticity and vision?",
-    "verified_on": "2026-10-28"
+    "date_note": "First posted March 4, 2026; actual start April 27, 2026; last update July 23, 2026. Primary completion February 2027 is estimated. Source checked December 10, 2026.",
+    "care_question": "How do the hospital's screening rules address spasticity, vision and the child's specific cause of acquired brain injury?",
+    "verified_on": "2026-12-10",
+    "limitation": "The small mixed-cause sample may not establish tumor-specific benefit. Oncology-related injury does not confirm acceptance of any particular tumor type. Severe arm spasticity or visual/cognitive impairment may exclude participation. This pediatric hospital/home protocol is not evidence for adults or a fully remote service; it establishes no stroke- or spinal-cord-specific benefit."
   },
   {
     "id": "brainstem-radionecrosis-robot-assisted-rehab-case-2020",
