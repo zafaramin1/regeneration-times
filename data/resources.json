@@ -2618,5 +2618,59 @@
         "source_url": "https://www.pennstatehealth.org/services-treatments/spasticity-management"
       }
     ]
+  },
+  {
+    "id": "uvm-health-hand-movement-neurological-rehabilitation-assessment",
+    "name": "University of Vermont Health: Hand, Movement Disorders and Rehabilitation Assessment",
+    "kind": "Care program",
+    "location": "Burlington and South Burlington, Vermont; northern New York locations, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Hand and sensory rehabilitation, clenching or dystonia assessment, neurological function and gait/balance concerns.",
+    "why_relevant": "UVM physiatry evaluates functional problems and lists brain injury, spinal cord injury, stroke and amputation care. The Binter Center explicitly evaluates dystonia and other movement disorders. Hand therapy lists traumatic injuries, nerve compression, amputations, sensory re-education, exercises and custom splints. Pediatric rehabilitation serves birth through young adulthood, with OT for handwriting, dressing and feeding and PT for muscle tone, strength and walking. Adult OT includes fall-risk assessment and hand therapy.",
+    "url": "https://www.uvmhealth.org/conditions-specialties/physiatry",
+    "search_terms": "Vermont UVM Burlington northern New York brain tumor hand arm clenching spasticity dystonia sensory sensation peripheral nerve spinal cord brain injury accident amputation gait balance occupational therapy adult pediatric",
+    "caution": "General assessment routes, not confirmed acceptance of brain tumors or tumor-related hand dysfunction. The rehabilitation index lists spasticity, but a dedicated spasticity service is not confirmed by these pages. Dystonia evaluation is verified; hand-specific or tumor-related dystonia acceptance still needs confirmation. Hand therapy emphasizes orthopedic injury/surgery; central neurological hand symptoms may need different routing. After an accident, establish whether arm dysfunction involves brain, spinal cord or peripheral nerve; amputation care is separate, and brachial plexus specialty care is not established here. Confirm clinic, exact age limits, referral, insurance and availability. Published clinic phones were not tested; nobody contacted.",
+    "phone": "802-847-4589",
+    "verified_on": "2026-12-10",
+    "source_urls": [
+      "https://www.uvmhealth.org/conditions-specialties/physiatry",
+      "https://www.uvmhealth.org/conditions-specialties/neurology/movement-disorders",
+      "https://www.uvmhealth.org/conditions-specialties/rehabilitation-therapy/hand-wrist-elbow-therapy",
+      "https://www.uvmhealth.org/conditions-specialties/golisano-childrens-hospital/pediatric-rehabilitation",
+      "https://www.uvmhealth.org/conditions-specialties/rehabilitation-therapy/occupational-therapy",
+      "https://www.uvmhealth.org/conditions-specialties/rehabilitation-therapy"
+    ],
+    "contacts": [
+      {
+        "name": "UVM Medical Center Neurology",
+        "phone": "802-847-4589",
+        "role": "Published neurology clinic number for movement-disorder routing",
+        "source_url": "https://www.uvmhealth.org/conditions-specialties/neurology/movement-disorders"
+      },
+      {
+        "name": "UVM Medical Center Orthopedic Rehabilitation Center",
+        "phone": "802-847-7910",
+        "role": "Published South Burlington physical therapy and hand-therapy clinic number",
+        "source_url": "https://www.uvmhealth.org/conditions-specialties/rehabilitation-therapy/hand-wrist-elbow-therapy"
+      }
+    ]
   }
 ]

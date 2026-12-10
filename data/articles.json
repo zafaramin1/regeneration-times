@@ -7275,5 +7275,27 @@
     "evidence_level": "Peer-reviewed retrospective analysis of a crossover exercise trial, 32 participants; small groups, no separate control for this timing comparison.",
     "date_note": "Published online September 9, 2023 (issue dated February 2024). Older study added because it is not yet on the site.",
     "verified_on": "2026-12-10"
+  },
+  {
+    "id": "bambino-gesu-posterior-fossa-swallowing-recovery-children-2026",
+    "title": "Swallowing partly recovered within a month after childhood brain-tumor surgery, but difficulties persisted",
+    "source": "Frontiers in Oncology",
+    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1910015/full",
+    "doi": "10.3389/fonc.2026.1910015",
+    "date_published": "2026-09-01",
+    "date_added": "2026-12-10",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "An Italian team followed 45 children before and after posterior-fossa tumor surgery. Swallowing and chewing worsened at one week and partly improved by four weeks. Twelve children still screened at risk of swallowing difficulty then. This was an assessment study, not a test of rehabilitation treatment.",
+    "summary": "Bambino Gesù enrolled children during June 2022–December 2024. The same cohort received three assessments, not independent replications. Dysphagia-risk screening identified 0/45 before surgery, 21/45 at one week and 12/45 at four weeks. Although swallowing-function and chewing scores remained significantly worse than baseline, the four-week screening-score difference was not significant after correction. Primary brainstem tumors were excluded. Small samples, unblinded assessments, exclusion of incomplete follow-up, unaccounted clinical confounders and no systematic instrumental swallowing tests limit interpretation. Follow-up lasted only four weeks; long-term recovery and treatment benefit were not established.",
+    "why_it_matters": "Supports repeated swallowing assessment as recovery unfolds, rather than assuming early improvement means full recovery.",
+    "relevance_score": 7,
+    "evidence_level": "Peer-reviewed prospective single-center observational cohort, 45 children; no adult or treatment-efficacy evidence.",
+    "verified_on": "2026-12-10"
   }
 ]
