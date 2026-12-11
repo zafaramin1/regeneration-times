@@ -7352,5 +7352,28 @@
     "evidence_level": "Peer-reviewed prospective single-center observational study, 9 patients, no control group, at least 3 months follow-up",
     "date_note": "Published online October 20, 2023 (January 2024 issue); older background item added because it was not yet on the site.",
     "verified_on": "2026-12-11"
+  },
+  {
+    "id": "frankfurt-adult-posterior-fossa-swallowing-fees-cohort-2020",
+    "title": "Adult brain-tumor study found swallowing problems before surgery, even when patients reported none",
+    "source": "Cancers",
+    "url": "https://www.mdpi.com/2072-6694/12/9/2561",
+    "doi": "10.3390/cancers12092561",
+    "date_published": "2020-09-09",
+    "date_added": "2026-12-11",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Endoscopic testing found swallowing problems in 15 of 26 adults before posterior-fossa tumor surgery. Ten of those 15 reported no swallowing difficulty. Surgery worsened swallowing for some and improved it for others. Returning to eating by mouth did not always mean swallowing tests were normal.",
+    "summary": "Background research: Frankfurt enrolled adults during 2015–2017; independent raters scored swallowing videos blinded to clinical condition. Dysphagia affected 15/26 before surgery and 15/26 afterward; individuals changed, with seven worsening and three developing new problems. Seven postoperative dysphagic patients required temporary nasogastric feeding. Three-month re-evaluation of the severe-at-discharge subgroup found full oral diets restored, but mild swallowing abnormalities persisted. This follow-up was part of the same cohort, not an independent replication. Small numbers, mixed tumor types and surgical approaches limit generalization. There was no randomized rehabilitation comparison or proof that assessment caused recovery.",
+    "why_it_matters": "Adds adult instrumental-assessment evidence alongside pediatric studies, without promising recovery.",
+    "evidence_level": "Peer-reviewed prospective observational cohort, 26 adults; blinded video ratings, not a controlled treatment trial.",
+    "date_note": "Background research, published September 9, 2020; added December 11, 2026.",
+    "relevance_score": 7,
+    "verified_on": "2026-12-11"
   }
 ]

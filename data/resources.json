@@ -2672,5 +2672,50 @@
         "source_url": "https://www.uvmhealth.org/conditions-specialties/rehabilitation-therapy/hand-wrist-elbow-therapy"
       }
     ]
+  },
+  {
+    "id": "nebraska-medicine-neurological-hand-rehabilitation-assessment",
+    "name": "Nebraska Medicine: Neurological and Hand Rehabilitation Assessment",
+    "kind": "Care program",
+    "location": "Omaha and Bellevue, Nebraska, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Neurological recovery, hand/arm rehabilitation, functional tone management, customized splinting and balance/gait assessment.",
+    "why_relevant": "Neurological rehabilitation explicitly offers PT/OT for daily activities, walking and balance, with computerized balance assessment, supported gait training, customized splinting and functional tone management. Listed conditions include traumatic brain injury and stroke. Hand therapy separately lists nerve compression, tendon injuries, burns and amputations. Nebraska Medicine also has a Brain and Spine Cancer Program for diagnosis, treatment and support of brain/spine tumors; its presence does not confirm a specific rehabilitation referral.",
+    "url": "https://www.nebraskamed.com/physical-occupational-therapy/neurological",
+    "phone": "800-922-0000",
+    "search_terms": "Nebraska Omaha Bellevue brain tumor spine tumor hand arm weakness clenching spasticity tone management gait balance occupational therapy neurological rehabilitation nerve compression accident amputation",
+    "caution": "Confirmed general neurological and hand-therapy services, not confirmed acceptance of tumor-related hand dysfunction by those clinics. Functional tone management is listed; a dedicated spasticity or dystonia clinic, injection service and specific hand-dystonia expertise are not verified here. Age eligibility is not stated on the reviewed service pages and must be confirmed. After an accident, establish whether arm dysfunction involves brain, spinal cord or peripheral nerve; amputation is a separate route, and brachial plexus specialty care is unconfirmed. Confirm diagnosis, clinic, referral, age, insurance and availability. The published appointment-routing number was not tested; nobody contacted.",
+    "verified_on": "2026-12-11",
+    "source_urls": [
+      "https://www.nebraskamed.com/physical-occupational-therapy/neurological",
+      "https://www.nebraskamed.com/physical-occupational-therapy/hand-therapy",
+      "https://www.nebraskamed.com/cancer/brain-and-spine-cancer-program"
+    ],
+    "contacts": [
+      {
+        "name": "Nebraska Medicine appointment routing",
+        "phone": "800-922-0000",
+        "role": "Published appointment line on neurological rehabilitation, hand therapy and brain/spine cancer pages; request the appropriate service",
+        "source_url": "https://www.nebraskamed.com/physical-occupational-therapy/neurological"
+      }
+    ]
   }
 ]
