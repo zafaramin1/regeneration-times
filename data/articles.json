@@ -2275,7 +2275,7 @@
   },
   {
     "id": "ot-smile-occupational-therapy-group-brain-tumour-trial-dublin",
-    "title": "Recruiting in Dublin: occupational therapy group program for adults with a primary brain tumor on active treatment",
+    "title": "Listed as recruiting in Dublin: occupational-therapy trial for adults during brain-tumor treatment",
     "source": "ClinicalTrials.gov (Royal College of Surgeons in Ireland)",
     "url": "https://clinicaltrials.gov/study/NCT07426848",
     "date_published": "2026-02-23",
@@ -2287,22 +2287,23 @@
       "approach": "Rehab",
       "stage": "Recruiting trial"
     },
-    "quick_read": "This randomized trial at Beaumont Hospital in Dublin tests a six-week occupational therapy group program for adults with a primary brain tumor who are getting drug-based cancer treatment. Weekly 90-minute sessions cover fatigue management, adapting daily activities, thinking strategies, relaxation, goal setting, exercise, nutrition and peer support. The comparison group gets written lifestyle information. It aims to show whether structured therapy helps quality of life and everyday function, which matters for people living with the effects of a brain tumor.",
-    "summary": "Randomized controlled trial (OT SMILE), about 96 participants, comparing a six-week occupational therapist-led group program with usual care (written information). The main outcome is health-related quality of life; fatigue and daily functioning are also measured. Registry lists the study as recruiting, last updated February 23, 2026.",
-    "why_it_matters": "One of few trials focused on daily function and rehabilitation for people with brain tumors during treatment.",
-    "relevance_reason": "Recruiting brain tumor rehab trial; daily function.",
-    "evidence_level": "Randomized controlled trial, recruiting; no results yet",
+    "quick_read": "OT SMILE compares six weekly occupational-therapy group sessions with written lifestyle information, alongside usual cancer care. It plans to measure quality of life, fatigue and self-rated daily performance. No results are posted. The registry lists Recruiting, but was last updated February 23, 2026, so current openings need confirmation.",
+    "summary": "The open-label randomized trial plans 96 adults receiving systemic anti-cancer treatment. Weekly sessions last about 90 minutes and cover fatigue management, adapting activities, thinking strategies, relaxation and other lifestyle topics. Assessments are at baseline and six weeks. The detailed protocol describes daily-performance ratings using COPM only in the intervention group; this needs clarification before treating that measure as a between-group comparison.",
+    "why_it_matters": "A supportive-care research route, without evidence yet of improved independence or hand recovery.",
+    "relevance_reason": "Adult brain-tumor supportive-care trial during systemic treatment; old recruitment listing and no results.",
+    "evidence_level": "Registered open-label randomized behavioral trial; self-reported outcomes; no posted results",
     "trial_url": "https://clinicaltrials.gov/study/NCT07426848",
     "trial_status": {
-      "status": "Recruiting",
+      "status": "Recruiting in registry checked December 11, 2026; source last updated February 23, 2026. Availability unconfirmed.",
       "phase": "Not applicable (behavioral)",
       "location": "Beaumont RCSI Cancer Centre, Dublin, Ireland",
-      "key_eligibility": "Adults 18+ with a primary brain tumor currently receiving systemic anti-cancer treatment, with difficulty in daily activities, able to join English-language group sessions, ECOG 0 to 2. Excludes inpatients and those with ECOG 3 or more. Tumor-related problems are the target, not an exclusion."
+      "key_eligibility": "Selected criteria: age 18 or older, primary brain tumor, active systemic anti-cancer treatment, difficulty with daily activities, ECOG 0-2, sufficient cognitive/communication ability for group sessions and written consent. Exclusions include ECOG 3 or higher, current inpatient status, a major depressive episode or significant psychiatric condition preventing participation, an English-language barrier preventing participation, and inability to consent. Study-team screening is required."
     },
-    "date_note": "Registry first posted February 23, 2026; recruitment status checked October 29, 2026.",
+    "date_note": "First posted and last registry update February 23, 2026. Source checked December 11, 2026; this does not confirm current recruitment.",
     "care_question": "Is there a similar occupational therapy program for brain tumor patients closer to home?",
     "relevance_score": 7,
-    "verified_on": "2026-10-29"
+    "verified_on": "2026-12-11",
+    "limitation": "Recruiting in an older record does not confirm openings or eligibility. Unblinded questionnaires and short assessment timing limit what the planned study can establish. Brain-tumor-related difficulties do not override cognitive, communication or other screening requirements. Adults on active systemic treatment only; no pediatric, stroke or spinal-cord recovery benefit established."
   },
   {
     "id": "rehabilitation-cns-oncology-review-pmr-clinics-2026",
@@ -4416,12 +4417,12 @@
   },
   {
     "id": "gothenburg-move-video-exercise-medulloblastoma-trial-2025",
-    "title": "Recruiting in Sweden: video-call exercise program with balance and coordination training for children after medulloblastoma",
+    "title": "Listed as recruiting in Gothenburg: video exercise pilot after childhood medulloblastoma",
     "source": "ClinicalTrials.gov (MOVE study, Queen Silvia Children's Hospital, Gothenburg)",
     "url": "https://clinicaltrials.gov/study/NCT06898684",
-    "date_published": "2025-12-16",
+    "date_published": "2025-03-27",
     "date_added": "2026-11-15",
-    "date_note": "Registry record first posted March 27, 2025; last updated December 16, 2025. Status checked November 15, 2026.",
+    "date_note": "First posted March 27, 2025; last update December 16, 2025. Primary completion December 2026 is estimated. Source checked December 11, 2026.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Leg",
@@ -4429,20 +4430,21 @@
       "approach": "Rehab",
       "stage": "Recruiting trial"
     },
-    "quick_read": "This small pilot study tests whether children and teens who finished treatment for medulloblastoma, a brain tumor, can exercise at home with a trainer over video calls. Sessions are individualized, three times a week for 12 weeks, and mix aerobic work, strength training, and exercises for coordination and balance. The main goal is to see whether this remote setup is practical and safe, not yet to prove it improves movement. If it works, it could make guided rehab easier to reach for families who live far from a specialist center.",
-    "summary": "Single-group feasibility study planning about 15 participants. Feasibility targets include at least 70% session adherence and at least 90% of video-based measurements completed per protocol, plus adverse-event tracking. Gothenburg is listed as recruiting and Technical University Munich as not yet recruiting.",
-    "why_it_matters": "Remote supervised exercise could extend balance and coordination training after a brain tumor beyond the clinic.",
-    "relevance_reason": "Non-surgical brain tumor rehab trial with coordination and balance training; pediatric only and feasibility-focused.",
+    "quick_read": "MOVE plans to test video-supervised exercise in 15 participants ages 3-18 after medulloblastoma treatment. Training combines aerobic, strength, balance and coordination work three times weekly for 12 weeks. The main question is whether remote training and assessments are practical and safe, not proven recovery. No results are posted; the Recruiting listing comes from a record last updated December 16, 2025.",
+    "summary": "The single-group pilot adds another 12 weeks of behavioral support. Planned measures include attendance, technical problems, adverse events and whether remote assessments can be completed. Secondary measures include handgrip, ataxia, leg strength, fitness and quality of life. Without a control group, changes cannot establish that exercise caused improvement.",
+    "why_it_matters": "Explores access to guided rehabilitation after childhood medulloblastoma, without established benefit.",
+    "relevance_reason": "Age 3-18 medulloblastoma exercise feasibility pilot; unsupported walking excluded, old site statuses and no results.",
     "relevance_score": 8,
-    "evidence_level": "Registered single-arm feasibility pilot (no results yet)",
+    "evidence_level": "Registered single-arm feasibility pilot; 15 planned; no posted results",
     "trial_url": "https://clinicaltrials.gov/study/NCT06898684",
     "trial_status": {
-      "status": "Recruiting (Gothenburg); Munich site not yet recruiting. Record last updated December 16, 2025. Checked November 15, 2026.",
+      "status": "Registry checked December 11, 2026: Gothenburg Recruiting; Munich Not yet recruiting. Last source update December 16, 2025; current availability unconfirmed.",
       "phase": "Not applicable",
       "location": "Queen Silvia Children's Hospital, Gothenburg, Sweden; Technical University Munich, Germany",
-      "key_eligibility": "Ages 3 to 18. Completed medulloblastoma therapy, including craniospinal radiation, within 36 months before entry. Excludes inability to walk without support and progressive disease. Tumor-related damage is the study's focus."
+      "key_eligibility": "Ages 3-18; completed medulloblastoma therapy including craniospinal radiation within 36 months before entry. Excludes inability to walk without support and progressive disease. These are registry criteria, not an individual eligibility decision; confirm the full assessment and local enrollment requirements with the study team."
     },
-    "verified_on": "2026-11-15"
+    "verified_on": "2026-12-11",
+    "limitation": "The old registry record cannot confirm current site openings. A December 2026 estimated primary-completion date does not establish completion or results. Walking without support is required; not all tumor-related impairments qualify. Results would not establish benefit for other tumors, adults generally, stroke or spinal cord injury."
   },
   {
     "id": "hku-rtms-pediatric-cerebellar-ataxia-trial-2025",
