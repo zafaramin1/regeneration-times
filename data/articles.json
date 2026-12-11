@@ -7299,5 +7299,58 @@
     "relevance_score": 7,
     "evidence_level": "Peer-reviewed prospective single-center observational cohort, 45 children; no adult or treatment-efficacy evidence.",
     "verified_on": "2026-12-10"
+  },
+  {
+    "id": "ucsf-rubral-tremor-levodopa-long-term-complications-2026",
+    "title": "Rubral arm tremor after a midbrain bleed eased 50 to 75% on levodopa, but years later doses wore off and caused extra movements, UCSF case",
+    "source": "MDS 2026 International Congress abstract (UCSF)",
+    "url": "https://www.mdsabstracts.org/abstract/development-of-motor-complications-in-rubral-tremor-treated-with-levodopa/",
+    "date_published": "2026-10-04",
+    "date_added": "2026-12-11",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Disease",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Doctors at UCSF describe a woman whose left arm developed a rubral tremor (shaking at rest, when holding a position and when moving) after repeated bleeding from a blood-vessel malformation called a cavernoma in the midbrain. Benztropine, gabapentin, clonazepam and topiramate did not help, but carbidopa-levodopa, a Parkinson's medicine, improved her tremor by about 50 to 75%. About four years later each dose began wearing off after 3 to 4 hours, and she later developed cramping when doses wore off and extra involuntary movements, which were partly eased with standard Parkinson's adjustments. For people with tremor from a midbrain or thalamic lesion, it suggests levodopa can be worth trying, but long-term use needs regular review by a movement disorder specialist.",
+    "summary": "Conference abstract from the UCSF Movement Disorders clinic describing about 20 years of care for one patient. At 20 she had visual changes, left leg weakness and left arm tremor after a right midbrain cavernoma hemorrhage; these resolved, but a re-hemorrhage four years later left a persistent left arm tremor with rest, postural and action components plus left-sided ataxia, without parkinsonism. Benztropine, gabapentin, clonazepam and topiramate were ineffective. Carbidopa-levodopa IR, raised to two 25/100 mg tablets three times a day, gave 50 to 75% tremor improvement. Four years later she developed wearing off 3 to 4 hours after each dose; entacapone helped somewhat, she was switched to an extended-release form, and later developed OFF dystonia and biphasic dyskinesia. Adding opicapone reduced wearing off, and dyskinesia improved after lowering the extended-release dose. The authors note that levodopa has been reported effective in about 54% of rubral tremor patients in earlier literature, and that motor complications developed here despite a presumably static injury.",
+    "why_it_matters": "Levodopa is one of the few non-surgical medicines with a track record in rubral (Holmes) tremor from a brain lesion; this case adds that its benefit can last years but may bring Parkinson's-style dose problems that need specialist adjustment.",
+    "relevance_reason": "Non-surgical drug treatment of midbrain lesional (rubral) tremor with very long follow-up; not tumor-related.",
+    "relevance_score": 9,
+    "evidence_level": "Single-patient case report presented as a conference abstract (not a full peer-reviewed paper); about 20 years of clinic follow-up",
+    "date_note": "Presented at the MDS 2026 International Congress (October 4 to 8, 2026); the abstract page gives no exact posting date, so the congress start date is used.",
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "jmd-thalamic-stroke-holmes-tremor-levodopa-2023",
+    "title": "Indian study of 9 people with Holmes tremor after a thalamic stroke: about half improved on levodopa, and responders needed lower doses",
+    "source": "Journal of Movement Disorders",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846970/",
+    "doi": "10.14802/jmd.23095",
+    "date_published": "2023-10-20",
+    "date_added": "2026-12-11",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Stroke",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Doctors in Kolkata followed nine people who developed Holmes tremor, a coarse shaking at rest, when holding a position and when moving, weeks to months after a stroke in the thalamus. Everyone was given levodopa, a Parkinson's medicine, in slowly rising doses, with other medicines added when it was not enough, and was followed for at least three months. Five of the nine improved by at least 30% on a tremor rating scale, and those who responded did so at lower levodopa doses than those who did not. For people with tremor from a deep brain lesion, it suggests levodopa is worth a careful trial, but simply pushing the dose higher may not help.",
+    "summary": "Prospective study at the Institute of Post Graduate Medical Education and Research and Bangur Institute of Neurosciences, West Bengal, of nine patients with a Holmes tremor phenotype after thalamic stroke, with MRI or CT and PET imaging. Tremor began a mean of about 50 days after the stroke (range 21 to 90 days). Dystonia was the most common accompanying movement (88.8%), and tremor was bilateral in 22.2%. Levodopa was given in sequentially increasing doses, with other drugs added when response was inadequate, and patients were followed for at least three months using the TETRAS scale. Five patients (55.5%) met the response threshold of at least 30% score reduction; responders improved on significantly lower levodopa doses than non-responders (mean 240 mg vs 400 mg per day). The authors conclude that raising levodopa beyond a certain point may not add benefit and that the location of the lesion within the thalamus may shape the tremor.",
+    "why_it_matters": "One of the few prospective studies of medication for lesional Holmes tremor; it supports a measured levodopa trial and warns against expecting more benefit from ever-higher doses.",
+    "relevance_reason": "Non-surgical medication outcomes in thalamic lesional Holmes tremor; small, stroke-related rather than tumor-related.",
+    "relevance_score": 8,
+    "evidence_level": "Peer-reviewed prospective single-center observational study, 9 patients, no control group, at least 3 months follow-up",
+    "date_note": "Published online October 20, 2023 (January 2024 issue); older background item added because it was not yet on the site.",
+    "verified_on": "2026-12-11"
   }
 ]
