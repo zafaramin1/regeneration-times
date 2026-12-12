@@ -7377,5 +7377,52 @@
     "date_note": "Background research, published September 9, 2020; added December 11, 2026.",
     "relevance_score": 7,
     "verified_on": "2026-12-11"
+  },
+  {
+    "id": "spinal-metastases-exercise-during-radiotherapy-review-jcm-2026",
+    "title": "Review: gentle back-stabilizing exercise during radiation for cancer in the spine looked safe and eased pain when the spine was stable",
+    "source": "Journal of Clinical Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175323/",
+    "doi": "10.3390/jcm15239372",
+    "date_published": "2026-11-29",
+    "date_added": "2026-12-12",
+    "category": "Spinal Cord & Nerve Roots",
+    "tags": {
+      "body_area": "Back spine",
+      "cause": "Spine tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Researchers in Seoul looked for studies that tested exercise for people getting radiation for cancer that had spread to the spine. They found two small randomized trials with 120 people in total, both from one German research group. The exercise was supervised, low-load tightening of the back muscles during radiation, followed by exercise at home. When the spine was stable, people who exercised had less pain and did better on a sit-to-stand test, with no clear safety problems, but benefits were not consistent when the spine was unstable. It suggests careful, supervised exercise may be a reasonable non-surgical option for some people with spine tumors, though the evidence is still thin.",
+    "summary": "A PRISMA 2020 systematic review searched PubMed, EMBASE, CINAHL and CENTRAL for intervention studies published from January 1980 to June 2026. Eight reports from two independent randomized trials (DISPO-I and DISPO-II) met the criteria, with 120 randomized participants whose mean ages ranged from about 61 to 64 years. The interventions were supervised, low-load paravertebral isometric stabilization exercises during radiotherapy followed by home exercise. Thoracic and lumbar metastases predominated and no neck (cervical) lesions were included. In patients with stable lesions, exercise was associated with reduced pain, better chair-stand performance, favorable bone-related outcomes and improvements in some fatigue and psychosocial measures. In patients with unstable or high-fracture-risk lesions, improvements were not consistently seen. The authors note the evidence comes from two trial cohorts from a single research group and call for independent multicenter studies.",
+    "why_it_matters": "Points to a non-surgical, supervised exercise approach for people whose spine is affected by tumors, while being clear that the evidence base is small.",
+    "relevance_reason": "Non-surgical rehab for spinal tumor involvement; review of two small RCT cohorts from one group.",
+    "relevance_score": 6,
+    "evidence_level": "Systematic review of two randomized controlled trial cohorts (120 participants), single research group.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "foggia-glioma-rehabilitation-interventions-mini-review-2023",
+    "title": "Italian review maps rehab for people with glioma: physical and thinking therapies appeared safe and helped function, but best programs are still unclear",
+    "source": "Frontiers in Surgery",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10313351/",
+    "doi": "10.3389/fsurg.2023.1137516",
+    "date_published": "2023-06-16",
+    "date_added": "2026-12-12",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Rehabilitation doctors at the University of Foggia, whose unit specializes in spasticity and movement disorders, gathered studies of rehab for adults with glioma, a common type of brain tumor. They sorted the programs into physical therapy (including occupational therapy and exercise) and cognitive therapy for thinking and memory. They describe motor problems after brain tumors such as one-sided weakness with spasticity, trouble walking, poor balance and clumsiness. Their conclusion is that rehab appears safe, feasible and well tolerated and can improve function and quality of life, but the best type, amount and length of rehab is not yet known. For people living with nerve damage from a brain tumor, it supports asking for organized PT, OT and cognitive rehab rather than waiting.",
+    "summary": "This mini-review classifies and maps rehabilitation interventions used for the disabling effects of glioma in adults, organized into physical and cognitive therapy, with study details summarized in tables. The authors describe motor deficits after brain tumors, including hemiparesis or hemiplegia with spasticity, gait impairment, ataxia and incoordination, as well as weakness and reduced activity linked to chronic steroid use. Included physical rehabilitation work ranges from inpatient PT and OT programs to a randomized trial of individual home-based exercise in grade II to III glioma. They conclude that rehabilitation, including physical and cognitive therapies, can enhance quality of life and function and is safe, feasible and well tolerated, while noting limited evidence for glioma-specific protocols. They call for studies on the best rehabilitation models, motor and cognitive outcomes, physical activity strategies, long-term effects, and impact on daily life and caregivers, and mention neuromodulation as a proposed future strategy to support recovery.",
+    "why_it_matters": "A practical overview of non-surgical rehab options for brain tumor survivors, written by a spasticity and movement disorders rehab team.",
+    "relevance_reason": "Non-surgical brain tumor rehab overview covering spasticity, ataxia and incoordination; older narrative mini-review.",
+    "relevance_score": 7,
+    "evidence_level": "Narrative mini-review of published studies of mixed design; not a meta-analysis.",
+    "date_note": "Background research, published June 16, 2023; added December 12, 2026.",
+    "verified_on": "2026-12-12"
   }
 ]
