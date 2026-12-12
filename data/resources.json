@@ -2717,5 +2717,51 @@
         "source_url": "https://www.nebraskamed.com/physical-occupational-therapy/neurological"
       }
     ]
+  },
+  {
+    "id": "mainehealth-portland-neurorehabilitation-spasticity-assessment",
+    "name": "MaineHealth: Neurorehabilitation and Spasticity Assessment",
+    "kind": "Care program",
+    "location": "Portland and other Maine/New Hampshire locations, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Neurological rehabilitation and spasticity assessment for hand/arm function, daily activities and mobility, with separate hand-therapy and limb-loss routes.",
+    "why_relevant": "MaineHealth explicitly lists brain and spinal tumors, traumatic/acquired brain injury, spinal cord injury and spasticity among neurorehabilitation conditions, with care for adults and children. Physiatrists coordinate PT, OT and speech therapy. Spasticity services include botulinum toxin injections, nerve blocks and management of implanted baclofen pumps; mobility assessment covers braces and walking aids. Hand therapy separately evaluates hand, wrist and arm function after injury or surgery and offers exercises and custom splints. The amputee program explicitly covers traumatic limb loss and upper-limb daily activities and fine motor skills.",
+    "url": "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/neurorehabilitation",
+    "phone": "207-662-4892",
+    "search_terms": "MaineHealth Maine Medical Center Portland New Hampshire brain tumor spine tumor hand arm weakness clenching spasticity dystonia assessment gait walking mobility occupational therapy brain injury spinal cord accident limb loss amputation adult pediatric",
+    "caution": "Brain/spinal tumors and spasticity are explicitly listed, but acceptance of an individual tumor-related hand problem, a particular injection or a specific clinic is not confirmed. Clenching needs assessment; a dedicated dystonia service is not verified here. Adult/pediatric neurorehabilitation is confirmed at program level; confirm exact age limits and ages accepted by hand therapy and amputee services. Hand therapy emphasizes injury/surgery and is a separate referral route, not confirmed tumor-specific hand care. After an accident, establish whether arm dysfunction involves brain, spinal cord or peripheral nerve; this entry does not establish brachial plexus or peripheral nerve repair expertise. Limb-loss care is separate from loss of movement in an intact arm. Ask a PCP or specialist about referral and confirm location, diagnosis, insurance and availability. Published phone not tested; nobody contacted.",
+    "verified_on": "2026-12-12",
+    "source_urls": [
+      "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/neurorehabilitation",
+      "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/mainehealth-maine-medical-center-portland-physical-medicine-and-rehab",
+      "https://www.mainehealth.org/services/physical-occupational-and-speech-therapy/occupational-therapy/hand-therapy",
+      "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/amputee-care-program"
+    ],
+    "contacts": [
+      {
+        "name": "MaineHealth Maine Medical Center Portland Physical Medicine and Rehab",
+        "phone": "207-662-4892",
+        "role": "Published clinic phone; request neurorehabilitation or spasticity assessment routing",
+        "source_url": "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/mainehealth-maine-medical-center-portland-physical-medicine-and-rehab"
+      }
+    ]
   }
 ]

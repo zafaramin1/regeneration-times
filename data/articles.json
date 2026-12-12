@@ -7424,5 +7424,35 @@
     "evidence_level": "Narrative mini-review of published studies of mixed design; not a meta-analysis.",
     "date_note": "Background research, published June 16, 2023; added December 12, 2026.",
     "verified_on": "2026-12-12"
+  },
+  {
+    "id": "ucsf-postoperative-glioma-nrtms-ot-four-cases-2026",
+    "title": "Brain stimulation followed by OT after glioma surgery: four U.S. cases test delivery for hand and arm weakness",
+    "source": "Journal of Neuro-Oncology Discovery",
+    "url": "https://link.springer.com/article/10.1007/s44499-026-00021-8",
+    "doi": "10.1007/s44499-026-00021-8",
+    "date_published": "2026-12-08",
+    "date_added": "2026-12-12",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Hand"
+    ],
+    "quick_read": "A UCSF team reviewed four adults who received magnetic brain stimulation alongside rehabilitation for new hand or arm weakness after glioma surgery. They delivered one to five inpatient sessions, each immediately followed by occupational therapy, with physical therapy also provided. Three patients had better strength scores at later follow-up, but without a comparison group the study cannot show whether stimulation helped beyond rehabilitation and natural recovery. Overall performance was unchanged in three patients and declined in one. This was an experimental feasibility study, and four selected cases cannot establish safety or recovery benefit.",
+    "summary": "This retrospective UCSF series describes four adults, aged 37 to 65, treated in 2022 to 2023 after diffuse glioma resection, including two with IDH-wildtype glioblastoma. Participants had new postoperative weakness with some retained muscle activation and MRI changes in descending motor pathways; complete paralysis with a strength score of 0/5 was excluded. Low-frequency, MRI-guided stimulation targeted the opposite hemisphere's hand motor area, beginning on postoperative day 3 or 4. Each session was followed by 25 to 45 minutes of OT for daily activities and movement retraining. Strength assessments covered the weakest affected upper-limb muscles, including hand and wrist muscles in some cases. Three of four patients improved from postoperative day 1 to follow-up at 91 to 140 days. Karnofsky overall performance scores were unchanged in three and lower in one at 90 days. One patient reported stimulation pain and another fatigue. No serious TMS-related adverse events were reported; one patient had breakthrough seizures at one and three months, with tumor progression at three months, but none during or immediately after stimulation. The main objective was whether treatment could be delivered: short hospital stays and staffing limited exposure. Eligible patients were not systematically counted, so an uptake or completion rate cannot be calculated.",
+    "why_it_matters": "Directly addresses brain-tumor surgery-related hand and arm weakness and the practical challenge of pairing stimulation with OT. It does not demonstrate improved dexterity, grasp/release or independence caused by stimulation.",
+    "relevance_reason": "New original adult glioma research explicitly assessing hand/wrist and arm weakness and pairing hand motor-cortex stimulation with OT; very small uncontrolled feasibility series.",
+    "relevance_score": 9,
+    "evidence_level": "Adult retrospective case series, four selected patients at one center; experimental stimulation plus standard rehabilitation, no control group.",
+    "limitation": "Natural postoperative recovery and concurrent PT/OT cannot be separated from stimulation effects. Strength was graded by different clinical providers, without dedicated grip or dexterity testing. No pediatric evidence or basis for treating complete paralysis is provided. This is one UCSF cohort, distinct from the European studies discussed in the paper.",
+    "care_question": "What OT and PT assessment would address hand weakness and daily tasks after glioma surgery, and is any proposed stimulation available only through research?",
+    "verified_on": "2026-12-12",
+    "date_note": "Published online December 8, 2026 as a peer-reviewed accepted Article in Press; the reported patients were treated in 2022 to 2023."
   }
 ]
