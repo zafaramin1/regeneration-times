@@ -21,6 +21,17 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 12, 2026
+
+- Continued the recorded pair: `hku-rtms-pediatric-cerebellar-ataxia-trial-2025` and `brigham-exercise-testing-neurological-conditions-nct07883720`. Added dedicated limitations and refreshed check dates. Preserved IDs, original/registry links and publication/addition dates.
+- Retrieved both complete registry API records with HTTP 200: https://clinicaltrials.gov/api/v2/studies/NCT07211490 and https://clinicaltrials.gov/api/v2/studies/NCT07883720. Checked inclusion AND exclusion criteria, designs, interventions, outcomes, contacts and locations. Neither has posted results.
+- Hong Kong: still Not yet recruiting, last updated October 8, 2025. Made that old source date and unconfirmed availability explicit; the old estimated start does not establish that recruitment began. Removed gentle/safety-forward wording and inferred tumor eligibility. Flagged 15 versus 20 minutes in active-stimulation descriptions and masking listed as none despite a sham comparator. Kept pediatric lesion-related evidence separate from background adult/stroke evidence, genetic ataxia and sensory/peripheral/spinal causes.
+- Brigham: Recruiting listing last updated October 20, 2026; openings unconfirmed. Reclassified approach from Rehab to Assessment because EXPLAIN is a single-visit basic-science exercise-testing study. Clarified 240 across mixed participant groups, not a brain-tumor cohort or therapy trial. Replaced blanket acceptance of tumor-related damage with explicit bike/exercise, medication and MRI screening caveats.
+- Canonical source URL, NCT and protocol-identity checks found no additional matching stories or linked care resources. Registry contacts were read, none added or contacted. Searches did not verify separate institutional study pages; secondary mirrors were not used as clinical evidence or independent confirmation. No source-access failure affected the direct registry checks.
+- Read current README, backlog, schemas, app files, tree and recent collector commits. README SHA remains 3648a787611d0c9c13b8f88e6278375856a7c76b; no AGENTS.md found. Collector additions retained.
+- Checks: valid JSON, 273 unique article IDs and 74 unique resource IDs; exactly two article objects changed. app.js syntax passed. Full-app DOM integration passed topic/search, Brigham Assessment inclusion and Rehab exclusion, quick/full reading, limitations/check dates/original and registry links, trial fields, saved reading and Escape/focus return. No script/layout edits or new rendered-mobile/screen-reader-audio checks.
+- Publication: tested payload ready; live deployment verification pending. Missing fields: 27 dedicated limitations, zero check dates (not a fresh whole-collection review). Next rotating pair: `beijing-nrtms-postop-glioma-motor-nct07285525` and `nexstim-nbs6-eu-mdr-post-brain-tumor-surgery-rehab-2026`, distinguishing recruitment and device-certification claims from recovery evidence. Continue pending phone/screen-reader checks and December 4 overlap follow-up. Collector, resources, private helpers, forms, access and billing unchanged. No owner decision required.
+
 ### December 11, 2026
 
 - Continued the recorded pair: `ot-smile-occupational-therapy-group-brain-tumour-trial-dublin` and `gothenburg-move-video-exercise-medulloblastoma-trial-2025`. Added dedicated limitations and refreshed check dates; preserved IDs, addition dates and original/registry links.

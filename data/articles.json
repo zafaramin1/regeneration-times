@@ -4448,12 +4448,12 @@
   },
   {
     "id": "hku-rtms-pediatric-cerebellar-ataxia-trial-2025",
-    "title": "Planned Hong Kong trial: magnetic brain stimulation plus motor training for children with ataxia from cerebellar lesions, including tumors",
+    "title": "Hong Kong childhood ataxia trial: older registry lists Not yet recruiting",
     "source": "ClinicalTrials.gov (The University of Hong Kong)",
     "url": "https://clinicaltrials.gov/study/NCT07211490",
     "date_published": "2025-10-08",
     "date_added": "2026-11-15",
-    "date_note": "Registry record first posted and last updated October 8, 2025; listed start date October 1, 2025 is an estimate. Status checked November 15, 2026.",
+    "date_note": "First posted and last updated October 8, 2025. October 1, 2025 start remains an estimate. Source checked December 12, 2026.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Brain",
@@ -4466,20 +4466,21 @@
       "Hand",
       "Leg"
     ],
-    "quick_read": "This randomized trial plans to test gentle magnetic stimulation through the scalp (rTMS), with no surgery, in children whose balance and coordination problems come from damage to the cerebellum. Each session pairs 20 minutes of real or sham stimulation with about 1.5 hours of motor training. The registry notes that such damage can come from stroke or a tumor, and children with genetic ataxia are excluded. It has not started recruiting yet, so there are no results, but it is one of few trials testing noninvasive stimulation for lesion-related incoordination in children.",
-    "summary": "Planned 20 participants randomized to 1 Hz rTMS or sham, each followed by motor training. Main outcomes are the SARA and ICARS ataxia scales, which include finger-chase, finger-to-nose, fast alternating hand movement, gait and stance items, measured during treatment and two months after.",
-    "why_it_matters": "Tests whether a noninvasive stimulation approach studied in adults can help children with lesion-related ataxia.",
-    "relevance_reason": "Non-surgical stimulation for lesional incoordination; tumor-caused cerebellar lesions appear eligible; not yet recruiting.",
+    "quick_read": "This planned trial compares magnetic stimulation with sham stimulation, each followed by motor training, in 20 participants ages 4-18 with cerebellar ataxia. Ataxia means poor balance and coordination. The background discusses tumor- and stroke-related lesions, but does not confirm acceptance of a particular diagnosis. No results are posted. The registry still says Not yet recruiting, last updated October 8, 2025.",
+    "summary": "Planned outcomes include ataxia scales, walking, balance and upper-limb coordination, with follow-up two months after treatment. The record lists no masking despite a sham comparator. Active stimulation is described as 15 minutes in the arm description and 20 minutes in the intervention description; the intended duration needs clarification.",
+    "why_it_matters": "Research on coordination problems in children, without established tumor-specific benefit or confirmed openings.",
+    "relevance_reason": "Planned pediatric cerebellar ataxia research; tumors mentioned in background, not confirmed individual eligibility.",
     "relevance_score": 7,
-    "evidence_level": "Registered randomized sham-controlled trial (not yet recruiting; no results)",
+    "evidence_level": "Registered randomized trial with sham comparator; masking listed as none; no posted results",
     "trial_url": "https://clinicaltrials.gov/study/NCT07211490",
     "trial_status": {
-      "status": "Not yet recruiting; record last updated October 8, 2025. Checked November 15, 2026.",
+      "status": "Not yet recruiting in registry checked December 12, 2026; source last updated October 8, 2025. Current study availability unconfirmed.",
       "phase": "Not applicable",
       "location": "The University of Hong Kong, Hong Kong",
-      "key_eligibility": "Ages 4 to 18. Clinical cerebellar ataxia with a cerebellar lesion on MRI and IQ of at least 50. Excludes genetic ataxia, sensory ataxia, rTMS contraindications, severe spasticity or contractures, uncontrolled epilepsy, and Botox or arm casting in the prior 6 months. Lesions from tumors are not excluded; the registry names tumor among acquired causes."
+      "key_eligibility": "Selected criteria: ages 4-18, clinical cerebellar ataxia, cerebellar lesion on MRI and IQ at least 50. Exclusions include sensory ataxia involving peripheral nerves or spinal posterior columns, rTMS contraindications, severe spasticity (Modified Ashworth score 4) and contractures, uncontrolled epilepsy, botulinum toxin A injection or upper-limb casting within six months, and genetic cerebellar ataxia. Tumor type/treatment-specific acceptance is not confirmed; study-team screening is required."
     },
-    "verified_on": "2026-11-15"
+    "verified_on": "2026-12-12",
+    "limitation": "An old planned start date does not establish that recruitment began. Mentioning tumors or stroke in background text does not establish eligibility or benefit. Genetic and sensory ataxia are excluded. This study does not establish general adult or spinal-cord recovery benefit, long-term safety or restored hand use."
   },
   {
     "id": "xian-home-mcimt-after-botox-chronic-stroke-2026",
@@ -4730,33 +4731,34 @@
   },
   {
     "id": "brigham-exercise-testing-neurological-conditions-nct07883720",
-    "title": "Recruiting in Boston: one-day exercise test study for adults with neurological conditions, including brain tumors",
+    "title": "Listed as recruiting in Boston: one-day exercise physiology study includes adults with brain tumors",
     "source": "ClinicalTrials.gov (Brigham and Women's Hospital)",
     "url": "https://clinicaltrials.gov/study/NCT07883720",
     "date_published": "2026-10-20",
     "date_added": "2026-11-17",
-    "date_note": "Date is first posting on ClinicalTrials.gov; study start July 22, 2026.",
+    "date_note": "First posted and last updated October 20, 2026; actual start July 22, 2026. Source checked December 12, 2026.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Brain",
       "cause": "Brain tumor",
-      "approach": "Rehab",
+      "approach": "Assessment",
       "stage": "Recruiting trial"
     },
-    "quick_read": "This Brigham and Women's Hospital study is looking at how a single hard exercise session on a stationary bike affects the brain in people with neurological conditions, compared with healthy volunteers. Adults 18 and older with a brain tumor, epilepsy, Parkinson's disease, concussion, mild cognitive impairment, dementia or functional neurological disorder can take part. In one visit, participants have a brain MRI, a blood draw and nervous system measurements before and after the bike test. It is not a treatment, but it could help researchers learn how exercise changes the brain in people with brain tumors, a step toward better exercise rehab.",
-    "summary": "Interventional single-visit study (phase not applicable), estimated enrollment 240. All participants perform one exhaustive cardiopulmonary exercise test on a bicycle ergometer, with brain MRI, blood sampling and autonomic measurements before and after. Aims: compare fitness, exercise performance and exhaustion between patients and healthy controls, and measure acute exercise effects on brain function and physiological biomarkers. Inclusion: age 18 or older with a clinical diagnosis of epilepsy, functional neurological disorder, mild cognitive impairment, dementia, Parkinson's disease, concussion or brain tumor, or healthy controls. Exclusions include non-English speakers, physical impairments limiting bike use, severe heart disease, uncontrolled hypertension, exercise-associated seizures, cardiac rhythm or rate medicines, and MRI contraindications such as electrical or ferromagnetic implants.",
-    "why_it_matters": "One of few open studies that explicitly lists brain tumor; it studies exercise effects on the brain rather than treating symptoms.",
-    "relevance_reason": "Recruiting, tumor-related conditions allowed, non-surgical; one-time exercise test only, not a therapy; MRI and bike requirements limit eligibility.",
+    "quick_read": "EXPLAIN studies the immediate response to a single exercise test, not a rehabilitation program. Adults with several neurological diagnoses, including brain tumor, are compared with healthy volunteers. Everyone performs a supervised cycling test to exhaustion, with MRI, blood and nervous-system measurements before and after. No results are posted. The registry lists Recruiting, last updated October 20, 2026; openings require confirmation.",
+    "summary": "The planned enrollment is 240 across all participant groups, not 240 brain-tumor patients. This is a nonrandomized, single-visit basic-science study. Main measures concern brain networks, metabolites, blood biomarkers and autonomic responses; it does not test a course of therapy or lasting functional recovery.",
+    "why_it_matters": "Explores short-term exercise physiology, rather than a treatment for weakness or nerve damage.",
+    "relevance_reason": "Basic-science study including adults with brain tumors, not rehabilitation; exercise/MRI exclusions and no results.",
     "relevance_score": 4,
-    "evidence_level": "Recruiting interventional study (single visit)",
+    "evidence_level": "Registered nonrandomized basic-science exercise-testing study; no posted results",
     "trial_url": "https://clinicaltrials.gov/study/NCT07883720",
     "trial_status": {
-      "status": "Recruiting",
+      "status": "Recruiting in registry checked December 12, 2026; source last updated October 20, 2026. Availability unconfirmed.",
       "phase": "Not applicable",
       "location": "Brigham and Women's Hospital, Boston, Massachusetts, United States",
-      "key_eligibility": "Age 18+ (no upper limit); brain tumor or other listed neurological condition, or healthy; English speaking; able to use a bicycle ergometer; no MRI contraindications such as electrical or metal implants; no exercise-associated seizures. Tumor-related damage allowed."
+      "key_eligibility": "Selected criteria: age 18 or older with a listed neurological diagnosis, including brain tumor, or a healthy control. Exclusions include non-English speakers, exercise contraindications such as bike-limiting physical impairment, acute infection, severe heart disease, uncontrolled hypertension or exercise-associated seizures; current cardiac rhythm/rate-control medication; and MRI contraindications such as electrical/ferromagnetic implants or pregnancy. Study-team safety screening is required; tumor-related deficits are not automatically accepted."
     },
-    "verified_on": "2026-11-17"
+    "verified_on": "2026-12-12",
+    "limitation": "A listed diagnosis does not establish eligibility. Immediate biomarker changes would not prove recovery, safety of independent exercise or tumor-specific benefit. Mixed diagnoses must not be treated as one brain-tumor cohort. Adults only; this study does not establish pediatric, stroke- or spinal-cord-specific recovery benefit."
   },
   {
     "id": "moscow-short-visual-motor-training-childhood-pft-2021",
