@@ -7456,5 +7456,141 @@
     "care_question": "What OT and PT assessment would address hand weakness and daily tasks after glioma surgery, and is any proposed stimulation available only through research?",
     "verified_on": "2026-12-12",
     "date_note": "Published online December 8, 2026 as a peer-reviewed accepted Article in Press; the reported patients were treated in 2022 to 2023."
+  },
+  {
+    "id": "botulinum-toxin-upper-limb-tremor-systematic-review-2024",
+    "title": "Botox for shaking arms and hands: Paris review of 15 studies finds it often helps when injections are tailored, but weakness is the main risk",
+    "source": "Toxins (MDPI)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436131/",
+    "doi": "10.3390/toxins16090392",
+    "date_published": "2024-09-13",
+    "date_added": "2026-12-13",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Any cause",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "Doctors in Paris gathered every study they could find, up to July 2023, on using botulinum toxin (Botox) injections to calm tremor in the arm and hand. They found only eight randomized trials and seven open studies, all fairly small, covering tremor from essential tremor, multiple sclerosis and Parkinson's disease. Injections planned for each person's own tremor pattern tended to work better, but temporary hand or wrist weakness was a common side effect. The authors suggest injecting the muscles that turn the forearm and bend the wrist while sparing the muscles that open the hand, and including shoulder muscles when needed. It is not a tumor study, but it is a practical guide to a non-surgical option for disabling arm tremor.",
+    "summary": "This systematic review searched the literature to July 2023 for randomized controlled trials and open-label studies of botulinum toxin for upper-limb tremor. Eight RCTs and seven open-label studies were included, with relatively small samples. Subjective and objective tremor measures frequently improved, and results appeared better when injections were tailored using clinical judgement or movement (kinematic) analysis. Transient weakness was a recurring problem, especially when wrist or finger extensors were injected. In multiple sclerosis, two RCTs using customized injections improved tremor scores, writing and spiral drawing for up to 12 weeks, but not quality of life, and excessive weakness was reported in both. The authors note that forearm rotation (pronation and supination) is common in action and cerebellar tremors and that shoulder rotation is frequent in cerebellar tremor. They propose asymmetric distal injections (flexors and pronators, sparing extensors and supinators) plus proximal shoulder injections where indicated. They state that double-blind evidence of benefit on upper-limb function is still lacking.",
+    "why_it_matters": "Botox is one of the few non-surgical options discussed for disabling arm tremor, including tremor from brain lesions. This review explains which muscles are usually targeted and why grip weakness is the main trade-off. Holmes or tumor-related tremor was not specifically studied.",
+    "relevance_reason": "Non-surgical, practical injection guidance for upper-limb tremor including cerebellar and MS (lesional) tremor; no tumor-specific data; 2024 back-catalog.",
+    "relevance_score": 8,
+    "evidence_level": "Systematic review of 8 small RCTs and 7 open-label studies; methodological limitations noted.",
+    "limitation": "No studies of Holmes, rubral or tumor-related tremor were identified in the review text. All authors report consulting for botulinum toxin manufacturers.",
+    "care_question": "Would a tailored botulinum toxin plan for arm tremor, sparing the hand-opening muscles, be reasonable, and how would weakness be monitored?",
+    "verified_on": "2026-12-13",
+    "date_note": "Published September 13, 2024; added in the Sunday back-catalog review."
+  },
+  {
+    "id": "oculopalatal-tremor-oncologic-causes-treatment-review-2021",
+    "title": "Eye and palate tremor caused by brain tumors: review finds Botox, memantine and gabapentin eased the jumping eye movements in trials",
+    "source": "Acta Neurologica Belgica",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34286476/",
+    "doi": "10.1007/s13760-021-01761-8",
+    "date_published": "2021-07-20",
+    "date_added": "2026-12-13",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Face"
+    ],
+    "quick_read": "Oculopalatal tremor is a rare movement problem where the soft palate at the back of the mouth moves rhythmically and the eyes swing back and forth (pendular nystagmus). Besides strokes and bleeds, tumors in the back of the brain that damage a circuit linking the cerebellum, brainstem and red nucleus can cause it. This review pulled together drug trials that included people with this tremor. Anticholinergic drugs mostly did not help and were poorly tolerated, while Botox, and more recently memantine and gabapentin, eased the eye movements. Overall, medicines gave only limited control, so it remains a hard symptom to treat.",
+    "summary": "The authors review the neurophysiology of oculopalatal tremor (OPT), its oncologic causes, and treatment data from clinical trials that enrolled at least one participant whose symptoms were attributed to OPT, including acquired pendular nystagmus (APN). Trials of APN from other causes, such as multiple sclerosis, were excluded. They describe OPT as a manifestation of posterior fossa tumors disrupting the Guillain-Mollaret triangle (the dentato-rubro-olivary pathway). Several early treatments failed. Anticholinergic agents were largely ineffective and poorly tolerated. Botulinum toxin A improved APN symptoms, and more recent trials with memantine and gabapentin showed attenuation of APN. DBS has only a single case report and has not yet shown improvement. Overall symptom control with medication has had limited success because of poor response and intolerance.",
+    "why_it_matters": "Ties a specific eye and palate movement problem to tumors in the brainstem and cerebellar circuit and lists which medicines have shown any benefit, all non-surgical.",
+    "relevance_reason": "Tumor-caused lesional tremor of the eyes, involving the red nucleus circuit; non-surgical drug evidence; older (2021) back-catalog.",
+    "relevance_score": 7,
+    "evidence_level": "Narrative literature review of small drug trials including people with oculopalatal tremor.",
+    "limitation": "Review of small trials, most not specific to tumor patients; abstract does not give effect sizes. Published about five years ago.",
+    "care_question": "If jumping eye movements affect vision, have memantine or gabapentin been considered, and who should assess them (neuro-ophthalmology)?",
+    "verified_on": "2026-12-13",
+    "date_note": "Published online July 20, 2021 (print October 2021); added in the Sunday back-catalog review."
+  },
+  {
+    "id": "cognitive-interventions-adult-brain-tumours-systematic-review-2023",
+    "title": "Helping thinking after a brain tumor: UK review of 35 studies finds medicines, cognitive rehab and exercise showed possible benefits",
+    "source": "Cancer Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242361/",
+    "doi": "10.1002/cam4.5760",
+    "date_published": "2023-03-07",
+    "date_added": "2026-12-13",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Researchers in London reviewed treatments meant to improve or protect thinking skills such as memory and attention in adults with current or past brain tumors. From nearly 10,000 articles, 35 studies qualified. Some medicines (such as memantine, donepezil, methylphenidate and modafinil) and non-drug approaches (cognitive rehabilitation, working memory training, Goal Management Training, aerobic exercise, and virtual reality combined with computer-based training) were linked to better thinking. Most studies were small or had risk of bias, and it is unclear whether benefits last after treatment stops.",
+    "summary": "This systematic review searched Ovid MEDLINE, PsycINFO and PsycTESTS from inception to September 2021 for interventions to improve or prevent cognitive impairment in adults with brain tumours. Of 9998 articles plus 14 from other sources, 35 randomised and nonrandomised studies were included. Pharmacological agents associated with positive cognitive effects included memantine, donepezil, methylphenidate, modafinil, ginkgo biloba and shenqi fuzheng. Nonpharmacological interventions with positive effects included general and cognitive rehabilitation, working memory training, Goal Management Training, aerobic exercise, virtual reality training combined with computer-assisted cognitive rehabilitation, hyperbaric oxygen therapy and semantic strategy training. Most studies had methodological limitations with moderate-to-high risk of bias, and durability of benefit after stopping was unclear.",
+    "why_it_matters": "Thinking problems are common after brain tumors and their treatment. This gives a map of the non-surgical options that have been tested, while being honest that the evidence is weak.",
+    "relevance_reason": "Brain tumor survivorship, non-surgical cognitive rehab and drugs; adult population; 2023 back-catalog.",
+    "relevance_score": 6,
+    "evidence_level": "Systematic review of 35 randomised and nonrandomised studies, mostly moderate-to-high risk of bias.",
+    "limitation": "Search ended September 2021. Adults only; studies varied widely in tumor type and treatment. Not focused on movement.",
+    "care_question": "Would a referral for cognitive rehabilitation or a neuropsychology review of medicines such as memantine or methylphenidate be appropriate?",
+    "verified_on": "2026-12-13",
+    "date_note": "Published online March 7, 2023; added in the Sunday back-catalog review."
+  },
+  {
+    "id": "neurological-medical-complications-brain-tumor-2026-update",
+    "title": "2026 update on brain tumor complications: seizures, swelling and steroids, blood clots, hormones and thinking problems, and how they are managed",
+    "source": "Current Neurology and Neuroscience Reports",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748063/",
+    "doi": "10.1007/s11910-026-01529-8",
+    "date_published": "2026-11-09",
+    "date_added": "2026-12-13",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "Doctors at the University of Louisville and University of Virginia updated their overview of the medical problems people with brain tumors commonly face, from the tumor itself and from its treatment. They cover seizures, brain swelling, infections, blood clots, hormone problems, and thinking difficulties. They note newer findings, such as IDH inhibitor drugs possibly lowering seizures in IDH-mutant gliomas, and that pill blood thinners (DOACs) are the treatment of choice for clots with retrospective data supporting their safety in brain tumor patients. They stress team care using seizure medicines, corticosteroids, blood thinners and thinking rehabilitation.",
+    "summary": "This narrative review updates a 2020 article and discusses tumor-related epilepsy, vasogenic edema, infection, thromboembolism, endocrine abnormalities and cognitive impairment in brain tumor patients. Recent findings include that IDH-mutant gliomas cause neuronal hyperexcitability via D-2-hydroxyglutarate, and IDH inhibitors may lower seizure rates. Pneumocystis antibiotic prophylaxis has traditionally been recommended with radiation and temozolomide, but newer data suggest no difference in hospitalization or survival. Tumor-produced podoplanin may activate platelets and contribute to venous clots. Direct oral anticoagulants are the treatment of choice for venous thromboembolism in cancer-associated thrombosis; brain tumor patients were underrepresented in trials, but retrospective studies support safety. Management requires a multidisciplinary approach including antiseizure medications, corticosteroids, anticoagulants and neurocognitive rehabilitation.",
+    "why_it_matters": "A current, plain overview of the everyday medical issues that affect quality of life for people living with a brain tumor, including steroid use and hormone problems.",
+    "relevance_reason": "Recent brain tumor survivorship and supportive-care review; non-surgical; not movement-specific.",
+    "relevance_score": 6,
+    "evidence_level": "Narrative expert review; no new patient data.",
+    "limitation": "Broad overview; does not address tremor, hand function or motor rehabilitation in detail.",
+    "care_question": "Are hormone levels, steroid plans and seizure risk being reviewed together by the care team?",
+    "verified_on": "2026-12-13",
+    "date_note": "Published online November 9, 2026."
+  },
+  {
+    "id": "self-glioma-survivor-symptom-education-development-2026",
+    "title": "Glioma survivors and care partners help shape a five-session virtual nurse-led program for managing long-term symptoms",
+    "source": "Patient Education and Counseling",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159799/",
+    "doi": "10.1016/j.pec.2026.110436",
+    "date_published": "2026-11-30",
+    "date_added": "2026-12-13",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "People who live for many years with IDH-mutant glioma often keep neurological and thinking symptoms that affect daily life, but few programs teach them how to manage these symptoms. Researchers interviewed eight survivors, seven care partners and six clinicians to shape a five-session, nurse-led virtual program called SELF. Participants asked for help spotting symptom triggers, healthy habits, flexible timing, optional care-partner involvement, and learning aids such as short summaries and repetition. This is an early design step, and a small pilot study is planned next.",
+    "summary": "Using a formative qualitative design, investigators conducted individual and dyadic interviews with IDH-mutant glioma survivors and care partners and a focus group with clinical team members to refine Symptom Management Education for Living Fully (SELF), a five-session, nurse-led virtual survivorship intervention. Twenty-one stakeholders took part (8 patients, 7 care partners, 6 clinicians). Feedback fell into four categories: educational content for survivorship and brain health, timing, participation preferences, and program design and learning supports. Participants emphasized symptom monitoring and trigger recognition, health-promoting behaviors, flexible timing, optional care-partner involvement, and learning aids including concise summaries, patient examples, repetition and interactive discussion. Curriculum refinement is underway and a pilot feasibility study is planned.",
+    "why_it_matters": "Shows growing attention to long-term survivors living with lasting neurological symptoms and to the role of care partners. It does not test whether the program works.",
+    "relevance_reason": "Brain tumor long-term survivorship with neurological disability; non-surgical; early qualitative development only.",
+    "relevance_score": 5,
+    "evidence_level": "Qualitative interviews and focus group, 21 participants; no outcome testing.",
+    "limitation": "IDH-mutant glioma only; design stage; no effectiveness data; not enrolling through this paper.",
+    "care_question": "Is there a survivorship or nurse-led symptom management program available through the current cancer center?",
+    "verified_on": "2026-12-13",
+    "date_note": "Published online ahead of print November 30, 2026."
   }
 ]
