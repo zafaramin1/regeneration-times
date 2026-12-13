@@ -4818,12 +4818,12 @@
   },
   {
     "id": "beijing-nrtms-postop-glioma-motor-nct07285525",
-    "title": "Beijing trial testing magnetic brain stimulation to speed arm and hand recovery after glioma surgery (not recruiting)",
+    "title": "Beijing glioma stimulation trial: registry lists Active, not recruiting, with no results",
     "source": "ClinicalTrials.gov (Beijing Neurosurgical Institute, Beijing Tiantan Hospital)",
     "url": "https://clinicaltrials.gov/study/NCT07285525",
     "date_published": "2025-12-16",
     "date_added": "2026-11-18",
-    "date_note": "Date is first posting on ClinicalTrials.gov; study start April 1, 2025; listed as active, not recruiting; estimated completion October 2027.",
+    "date_note": "First posted and last updated December 16, 2025; actual start April 1, 2025. October 2027 completion remains estimated. Source checked December 13, 2026.",
     "category": "Clinical Trials & Experimental Opportunities",
     "tags": {
       "body_area": "Hand",
@@ -4835,20 +4835,21 @@
       "Arm",
       "Brain"
     ],
-    "quick_read": "This Chinese trial tests navigated magnetic brain stimulation (nrTMS), a non-invasive treatment given through the scalp, for people who lost strength after surgery for a glioma. Patients are randomly given real or sham stimulation over the hand area of the brain for 7 days in a row. The team will measure muscle strength recovery in the weak limb and a standard movement score, and check MRI scans for safety. It is no longer enrolling and only accepts newly diagnosed adults shortly after surgery, so it mainly matters for what its results may show later.",
-    "summary": "Randomized trial with sham control (the summary calls it double-blind; the registry masking field lists none) in postoperative glioma patients with motor deficits still present on day 7 after surgery. High-frequency nrTMS or sham targets the contralateral hand motor area (thumb region) for 7 consecutive days. Primary outcome is muscle strength recovery rate of the affected limb; secondary is Fugl-Meyer Assessment recovery; MRI before and after checks safety. The study has two parts of 43 patients each and also looks at changes in motor brain networks.",
-    "why_it_matters": "One of few sham-controlled tests of a non-invasive stimulation for weakness caused by brain tumor treatment.",
-    "relevance_reason": "Tumor-specific non-invasive stimulation trial; not recruiting, newly diagnosed adults only, acute postoperative window.",
+    "quick_read": "This trial studies magnetic stimulation versus sham after new weakness following glioma surgery. It focuses on adults ages 25-65 whose motor function has not returned to its pre-surgery level by day seven. No results are posted. Active, not recruiting is still listed in a record last updated December 16, 2025; the listing does not confirm current access.",
+    "summary": "Planned outcomes include return to preoperative muscle strength and upper-limb Fugl-Meyer scores. The record conflicts on stimulation target side: some sections say contralateral, others ipsilateral. Narrative descriptions say double-blind, while masking is listed as none. Enrollment is 43 in the structured field, but the narrative describes two parts of 43; these must not be summed as verified participants.",
+    "why_it_matters": "A tumor-surgery research protocol, rather than evidence that stimulation accelerates recovery.",
+    "relevance_reason": "Early postoperative adult glioma protocol; no recruitment invitation or efficacy results, with unresolved design fields.",
     "relevance_score": 6,
-    "evidence_level": "Randomized sham-controlled interventional trial (registry entry, no results yet)",
+    "evidence_level": "Registered randomized sham-comparator trial; inconsistent protocol fields; no posted results",
     "trial_url": "https://clinicaltrials.gov/study/NCT07285525",
     "trial_status": {
-      "status": "Active, not recruiting",
+      "status": "Active, not recruiting in registry checked December 13, 2026; source last updated December 16, 2025. Current access unconfirmed.",
       "phase": "Not applicable",
       "location": "Beijing Tiantan Hospital, Capital Medical University, Beijing, China",
-      "key_eligibility": "Ages 25 to 65; right-handed; newly diagnosed glioma confirmed by pathology; awake surgery with motor mapping; weakness not back to pre-surgery level on day 7 after surgery; no prior neurological disease; excludes tumors crossing the midline. Tumor-related damage is the focus."
+      "key_eligibility": "Selected criteria: ages 25-65, right-handed, newly diagnosed glioma confirmed by pathology, specified awake motor-mapping surgery, no prior neurological-disease treatment, and persistent motor dysfunction on postoperative day seven. Exclusions include tumor crossing the midline, excessive movement during resting-state MRI, absence of postoperative motor/language-motor deficits and vulnerable populations such as pregnancy. Study-team screening is required; a tumor-related deficit alone does not establish eligibility."
     },
-    "verified_on": "2026-11-18"
+    "verified_on": "2026-12-13",
+    "limitation": "Eligibility concerns early postoperative weakness, not established benefit for longstanding deficits or children. Preliminary percentages in the narrative are background, not posted trial results. Overlap with earlier studies from this research program is unresolved; do not count them as independent confirmation. Stroke or spinal-cord recovery findings cannot establish this trial's benefit."
   },
   {
     "id": "sickkids-group-exercise-content-children-brain-tumors-2026",
@@ -5185,7 +5186,7 @@
   },
   {
     "id": "nexstim-nbs6-eu-mdr-post-brain-tumor-surgery-rehab-2026",
-    "title": "EU clears a navigated magnetic brain stimulation system to help arm weakness after brain tumor surgery",
+    "title": "Nexstim reports EU MDR certification for adult arm rehabilitation after brain-tumor surgery",
     "source": "Nexstim Plc press release",
     "url": "https://www.nexstim.com/news-and-events/news/press-release/nexstims-nbs-6-system-receives-mdr-certification-in-the-eu-for-use-in-post-operative-rehabilitation",
     "date_published": "2026-02-19",
@@ -5197,14 +5198,15 @@
       "approach": "Stimulation",
       "stage": "Approved"
     },
-    "quick_read": "A Finnish company says its NBS 6 system can now be sold in the European Union to help adults whose arm movement got worse after brain tumor surgery. The device uses magnetic pulses through the scalp, aimed with 3D brain navigation at the healthy side of the movement area, and it is used together with physical therapy. No surgery or implant is involved. This is a company announcement of a regulatory approval, not a new study, and it applies to the EU only.",
-    "summary": "Nexstim reports MDR certification in the EU for NBS 6 as an adjunct therapy for surgically induced new or worsening upper-limb motor deficits in adults after brain tumor surgery. Navigated rTMS is applied to the non-injured motor cortex combined with physical therapy. The company cites a multicenter study from Heidelberg, Technical University of Munich, Charite Berlin, King's College Hospital London and MD Anderson. The system was already certified for pre-surgical mapping, depression and chronic neuropathic pain.",
-    "why_it_matters": "It is a noninvasive, regulator-cleared option for arm weakness after brain tumor surgery in Europe, though the approval covers new post-surgical deficits rather than long-standing ones.",
-    "relevance_reason": "Noninvasive stimulation approved specifically for arm deficits after brain tumor surgery.",
+    "quick_read": "Nexstim announced EU MDR certification for NBS 6 as an adjunct to rehabilitation for adults with new or worsening arm-movement deficits caused by brain-tumor surgery. This is manufacturer regulatory news, not a new clinical trial. Its current regulatory page lists postoperative rehabilitation as investigational use only in the United States. Certification does not guarantee recovery or clinic availability.",
+    "summary": "The announcement cites multicenter work already covered here: Rosenstock and colleagues, DOI 10.1007/s11060-024-04931-9. That secondary analysis reused randomized and single-arm studies. Early strength findings favored stimulation, but three-month strength and Fugl-Meyer differences were uncertain.",
+    "why_it_matters": "Defines a reported regional intended use, rather than an individual treatment recommendation.",
+    "relevance_reason": "Manufacturer-reported EU postoperative adult upper-limb indication; separate from US investigational status and clinical efficacy.",
     "relevance_score": 9,
-    "evidence_level": "Regulatory certification announced by the manufacturer; supporting multicenter study cited but not detailed in the release",
-    "date_note": "Announced February 19, 2026; added as a strong recent item not yet on the site.",
-    "verified_on": "2026-11-22"
+    "evidence_level": "Manufacturer-announced EU MDR certification; not new independent efficacy evidence",
+    "date_note": "Announced February 19, 2026. Manufacturer announcement/regulatory pages and cited study abstract checked December 13, 2026.",
+    "verified_on": "2026-12-13",
+    "limitation": "The underlying certificate and notified-body decision were not independently inspected in this check. Manufacturer pages are not independent confirmation of clinical benefit. The adult postoperative indication does not establish pediatric effectiveness or benefit for longstanding deficits, stroke or spinal cord injury. Mapping/depression clearances are separate from postoperative rehabilitation."
   },
   {
     "id": "holmes-tremor-postpartum-thalamic-subthalamic-lesion-tohm-2026",
