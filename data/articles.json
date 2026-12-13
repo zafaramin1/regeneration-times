@@ -7592,5 +7592,32 @@
     "care_question": "Is there a survivorship or nurse-led symptom management program available through the current cancer center?",
     "verified_on": "2026-12-13",
     "date_note": "Published online ahead of print November 30, 2026."
+  },
+  {
+    "id": "gliomatosis-cerebri-physiotherapy-balance-gait-case-2024",
+    "title": "Balance improved during physiotherapy for gliomatosis cerebri, but walking speed barely changed: one adult case",
+    "source": "Anales del Sistema Sanitario de Navarra",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11410294/",
+    "doi": "10.23938/ASSN.1087",
+    "date_published": "2024-08-22",
+    "date_added": "2026-12-13",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "This background case report describes five months of physiotherapy for an adult with gliomatosis cerebri and walking difficulties. Balance and walking coordination scores improved during 50 sessions. Walking speed and endurance changed little, and three personal goals were rated below target. Without a comparison group or later follow-up, the report cannot establish treatment benefit or lasting recovery.",
+    "summary": "The program combined balance, coordination, trunk and leg strengthening, and aerobic exercise. Berg Balance Scale scores rose from 42/56 to 50/56 and Functional Gait Assessment from 7/30 to 23/30. Walking speed changed from 0.63 to 0.64 m/s; six-minute distance from 193.5 to 200 meters. Timed Up and Go worsened from 10.32 to 11.05 seconds. Three of five goals were below target; some goal descriptions differ between the narrative and table. The participant stopped rehabilitation after five months, and attempted later follow-up received no response.",
+    "why_it_matters": "Shows why neurological rehabilitation should track daily goals alongside balance, speed and endurance.",
+    "evidence_level": "Single adult case report; no control group or pediatric evidence.",
+    "limitation": "Cannot separate treatment effects from other changes or establish durability. No hand-recovery outcome, tumor-control benefit or cure was demonstrated.",
+    "relevance_score": 7,
+    "date_note": "Background research published August 22, 2024; added December 13, 2026.",
+    "verified_on": "2026-12-13"
   }
 ]

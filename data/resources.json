@@ -2763,5 +2763,40 @@
         "source_url": "https://www.mainehealth.org/services/physical-medicine-and-rehabilitation/mainehealth-maine-medical-center-portland-physical-medicine-and-rehab"
       }
     ]
+  },
+  {
+    "id": "sanford-sioux-falls-neurological-spasticity-hand-assessment",
+    "name": "Sanford Sioux Falls: Neurological Rehabilitation, Spasticity and Hand Assessment",
+    "kind": "Care program",
+    "location": "Sioux Falls, South Dakota, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Spasticity, hand/arm function and neurological rehabilitation assessment, with separate amputee rehabilitation.",
+    "why_relevant": "The clinic lists cancer rehabilitation, certified hand therapy, brain rehabilitation, spasticity management and Botox injections. It treats traumatic brain injury, spinal cord injury and radiculopathy, and offers EMG/nerve conduction studies and amputee rehabilitation. Outpatient care is coordinated with PT, OT and speech therapy. Its page states services can be used with or without a primary-care referral. Brooke Madson's institutional profile confirms outpatient brain-injury, stroke and spinal-cord-injury management, spasticity care and amputee rehabilitation at this clinic.",
+    "url": "https://www.sanfordhealth.org/locations/sanford-physical-medicine-and-rehabilitation-clinic",
+    "phone": "605-312-8500",
+    "search_terms": "Sanford Sioux Falls South Dakota brain tumor hand arm weakness clenching spasticity dystonia assessment sensation sensory EMG nerve conduction radiculopathy spinal cord brain injury stroke accident amputation limb loss rehabilitation occupational therapy",
+    "caution": "General assessment route, not confirmed acceptance of brain tumors or tumor-related hand dysfunction. Specific dystonia expertise, brachial plexus repair and peripheral nerve reconstruction are not verified. Age eligibility is not stated on the reviewed pages and must be confirmed. Following an accident, determine whether loss of arm function arises from brain, spinal cord or peripheral nerve injury; actual limb loss has a separate amputee route. Confirm individual diagnosis, age, clinic, referral/insurance requirements and availability despite the general no-referral statement. The published phone was not tested; nobody contacted.",
+    "verified_on": "2026-12-13",
+    "source_urls": [
+      "https://www.sanfordhealth.org/locations/sanford-physical-medicine-and-rehabilitation-clinic",
+      "https://www.sanfordhealth.org/doctors/brooke-madson"
+    ]
   }
 ]
