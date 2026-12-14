@@ -5210,7 +5210,7 @@
   },
   {
     "id": "holmes-tremor-postpartum-thalamic-subthalamic-lesion-tohm-2026",
-    "title": "Holmes tremor after a thalamus lesion: levodopa and three more inexpensive pills gave moderate relief in one case",
+    "title": "Holmes tremor after a presumed stroke: one adult case reported moderate improvement with several medicines",
     "source": "Tremor and Other Hyperkinetic Movements (Nag, Ghosh, Benito-Leon and colleagues)",
     "url": "https://tremorjournal.org/articles/10.5334/tohm.1308",
     "date_published": "2026-11-19",
@@ -5226,14 +5226,16 @@
       "Brain",
       "Hand"
     ],
-    "quick_read": "A 27-year-old woman developed a large, slow shaking of her right arm three months after a presumed stroke that left a scar in the thalamus and the area just below it. The shaking was present at rest, when holding her arms out, and got much worse when reaching. Doctors tried levodopa first, then added levetiracetam, trihexyphenidyl and a small bedtime dose of clonazepam one after another, and the overall mix gave moderate improvement. It is a single video case, but it shows a pill-only approach for this hard-to-treat tremor.",
-    "summary": "Video case report of Holmes tremor in the right upper limb that began about three months after acute postpartum right hemiparesis, treated elsewhere as a presumed stroke. MRI later showed a chronic left thalamic-subthalamic cavity. Treatment: levodopa/carbidopa 100/25 mg up to one tablet three times daily, then levetiracetam 500 mg twice daily, trihexyphenidyl titrated to 2 mg three times daily, and clonazepam 0.25 to 0.5 mg at bedtime, used sequentially, with moderate overall improvement. The authors note levodopa has the most consistent observational support and evidence for other drugs is limited.",
-    "why_it_matters": "Adds a recent example of nonsurgical, step-by-step medicine treatment for Holmes tremor from a thalamic lesion.",
-    "relevance_reason": "Non-surgical drug treatment of thalamic lesional Holmes tremor; newest item found.",
+    "quick_read": "A 27-year-old woman developed persistent right-arm shaking after an event treated elsewhere as a presumed stroke. Doctors reported moderate improvement after introducing several medicines in sequence. The report cannot show which medicine helped or predict another person's response. It concerns one adult with a chronic thalamic lesion, not recovery after a brain tumor.",
+    "summary": "This video case describes Holmes tremor with rest, postural and intention components. Later MRI showed a chronic left thalamic-subthalamic cavity. Levodopa/carbidopa was followed by levetiracetam, trihexyphenidyl and clonazepam; the authors described moderate overall improvement without a quantified treatment effect or controlled comparison.",
+    "why_it_matters": "An example to discuss with a clinician when investigating tremor after a brain lesion; it does not establish a treatment sequence.",
+    "relevance_reason": "Adult lesional tremor case with uncertain original stroke type; no tumor-specific recovery evidence.",
     "relevance_score": 9,
     "evidence_level": "Single-patient video case report",
-    "date_note": "Published November 19, 2026. The original event was a presumed stroke without full records, so the exact lesion type is unknown.",
-    "verified_on": "2026-11-22"
+    "date_note": "Published November 19, 2026; checked against the publisher's full report and PubMed on December 14. The original event remains a presumed stroke.",
+    "verified_on": "2026-12-14",
+    "limitation": "One uncontrolled adult case cannot establish drug effectiveness, comparative safety or benefit from each medicine. Original acute-event records were unavailable, so ischemic versus hemorrhagic stroke could not be confirmed. This is not pediatric or brain-tumor rehabilitation evidence.",
+    "doi": "10.5334/tohm.1308"
   },
   {
     "id": "wuhan-noninvasive-bci-exoskeleton-walking-after-meningioma-2026",
@@ -5260,7 +5262,7 @@
   },
   {
     "id": "tumor-related-spinal-cord-injury-rehab-timing-turkey-2026",
-    "title": "Turkish study of 29 people with spinal cord damage from tumors: rehab helped walking and daily living whether it started early or late",
+    "title": "Spinal-tumor rehabilitation: 29-person study reports functional gains but cannot settle when to start",
     "source": "Turkish Journal of Physical Medicine and Rehabilitation (Yorulmaz and colleagues)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13266558/",
     "date_published": "2026-06-10",
@@ -5275,14 +5277,16 @@
     "related_body_areas": [
       "Leg"
     ],
-    "quick_read": "Researchers looked back at 29 people, aged 8 to 78, whose spinal cord was damaged by a tumor, mostly in the mid-back. Both the group that started rehab early and the group that started later improved in walking and in daily self-care scores. The amount of improvement was similar between the two groups, and starting early did not seem to raise the risk of surgery-related problems. It suggests rehab is worth doing for tumor-related spinal cord damage, even if it cannot start right away.",
-    "summary": "Retrospective cohort, January 2015 to March 2021: 31 patients with tumor-related spinal cord injury assessed, 29 analyzed (15 early rehabilitation, 14 late). Most were thoracic level and ASIA D. Functional Ambulation Category and Barthel Index improved significantly within both groups. The late group had higher scores before and after rehab, but changes did not differ significantly between groups. Early rehab did not appear to increase surgery-related adverse events.",
-    "why_it_matters": "Supports offering rehab to people with tumor-related spinal cord damage without waiting, and shows gains are still possible when rehab starts later.",
-    "relevance_reason": "Spine tumor rehab outcomes; small retrospective study.",
+    "quick_read": "A Turkish hospital reviewed 29 people, aged 8 to 78, receiving rehabilitation after spinal-tumor surgery. Walking and daily-activity scores improved in both timing groups. Differences in improvement were not statistically significant, which does not prove equivalent outcomes. The study cannot establish the best or safest starting time.",
+    "summary": "Records from 2015 to 2021 compared 15 patients admitted within 15 days of surgery with 14 admitted later. The later group already had better function. Three complications occurred: respiratory arrest and postoperative hematoma in the early group, and seroma in the later group. Rehabilitation stopped for the hematoma and seroma.",
+    "why_it_matters": "Provides spinal-tumor rehabilitation observations for discussion with a rehabilitation team.",
+    "relevance_reason": "Small retrospective spinal-tumor cohort; timing and safety remain uncertain.",
     "relevance_score": 7,
-    "evidence_level": "Single-center retrospective cohort; 29 patients",
-    "date_note": "Published online June 10, 2026 (June 2026 issue).",
-    "verified_on": "2026-11-22"
+    "evidence_level": "Single-center retrospective cohort; 29 patients, mixed ages",
+    "date_note": "June 10, 2026 is the publisher/PubMed listing date. The publisher PDF instead states online publication February 17, 2026; this discrepancy remains unresolved.",
+    "verified_on": "2026-12-14",
+    "limitation": "No randomization or untreated comparison; baseline differences and selection limit causal conclusions. Minor complications were not systematically recorded. Mixed ages do not establish pediatric effectiveness. This is spinal-cord evidence, not brain-tumor or stroke recovery evidence.",
+    "doi": "10.5606/tftrd.2026.17637"
   },
   {
     "id": "peripheral-cooling-ms-intention-tremor-jcm-2023",

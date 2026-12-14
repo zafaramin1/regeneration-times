@@ -21,6 +21,18 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 14, 2026
+
+- Continued the recorded pair: `holmes-tremor-postpartum-thalamic-subthalamic-lesion-tohm-2026` and `tumor-related-spinal-cord-injury-rehab-timing-turkey-2026`. Added dedicated limitations, DOI identities and refreshed source-check dates. Preserved stable IDs, original links and publication/addition dates.
+- Read the tremor publisher's complete report (HTTP 200) and primary PubMed record https://pubmed.ncbi.nlm.nih.gov/43066401/. Removed unsupported inexpensive wording and treatment-sequence implications. Clarified one uncontrolled adult case, uncertain original stroke type, unquantified response to sequential medicines and no tumor/pediatric recovery evidence. Original source: https://tremorjournal.org/articles/10.5334/tohm.1308.
+- Read the spinal study's publisher full text, PDF and primary PubMed record https://pubmed.ncbi.nlm.nih.gov/42306010/. Replaced causal/timing-equivalence and blanket safety claims with observational wording, baseline imbalance and three reported complications. Minor complications were not systematically recorded. Distinguished mixed-age spinal-tumor evidence from pediatric efficacy and brain-tumor/stroke recovery. Publisher: https://ftrdergisi.com/article/10.5606/tftrd.2026.17637.
+- Date discrepancy remains explicit: publisher/PubMed list June 10, 2026, but publisher PDF states online February 17. Kept the existing listing date without claiming the conflict resolved. Neither item is a recruiting trial; no recruitment/contact route added.
+- Checked source URL, DOI, PMID/PMC identifiers, titles and cohort descriptions against current articles/resources. No duplicate identity found for either item. Earlier Holmes reviews predate this case; the spinal compression review concerns surgery/radiation timing, not this rehabilitation comparison. Reviews were not counted as independent confirmation; no full review-wide participant-overlap audit claimed.
+- Access limits: web opening of the tremor page failed although direct retrieval succeeded; direct PMC spinal access returned a challenge. Used original publisher/PubMed evidence instead. Neither failure establishes a dead link.
+- Read current README, backlog, schemas, app files, tree and recent commits. README SHA remains 3648a787611d0c9c13b8f88e6278375856a7c76b; no AGENTS.md found. Collector additions retained.
+- Checks: valid JSON, 282 unique article IDs and 76 unique resource IDs; exactly two article objects changed. app.js syntax and full-app DOM integration passed cause-specific searches, quick/full reading, visible limitations/check dates/original links, saved reading and Escape/focus return. No script/layout edits or new rendered-mobile/screen-reader-audio checks.
+- Publication verification pending. Missing dedicated limitations: 23; missing check dates: zero (not a fresh whole-collection review). Next rotating pair: `wuhan-noninvasive-bci-exoskeleton-walking-after-meningioma-2026` (trace original evidence) and `peripheral-cooling-ms-intention-tremor-jcm-2023`. Continue phone/screen-reader checks and December 4 overlap follow-up. Collector, resources, private helpers, forms, access and billing unchanged. No owner decision required.
+
 ### December 13, 2026
 
 - Continued the recorded pair: `beijing-nrtms-postop-glioma-motor-nct07285525` and `nexstim-nbs6-eu-mdr-post-brain-tumor-surgery-rehab-2026`. Added dedicated limitations and refreshed check dates; preserved IDs, links and publication/addition dates.
