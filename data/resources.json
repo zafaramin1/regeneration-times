@@ -2798,5 +2798,38 @@
       "https://www.sanfordhealth.org/locations/sanford-physical-medicine-and-rehabilitation-clinic",
       "https://www.sanfordhealth.org/doctors/brooke-madson"
     ]
+  },
+  {
+    "id": "unitypoint-st-lukes-cedar-rapids-spasticity-neuro-rehabilitation",
+    "name": "UnityPoint St. Luke's Cedar Rapids: Spasticity and Neuro Rehabilitation",
+    "kind": "Care program",
+    "location": "Cedar Rapids, Iowa, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Assessment of muscle stiffness, clenching, daily hand/arm use, gait and balance, with separate spinal-cord-injury and amputee routes.",
+    "why_relevant": "The clinic offers neurological PT, OT and speech therapy. OT lists daily activities, modified constraint-induced movement therapy, upper-extremity exercise and prosthetics. The spasticity program discusses spasticity and dystonia and assesses tone, mobility and daily function, with therapy and orthotics. Its vestibular clinic explicitly lists acoustic neuroma and evaluates balance and gait. Separate spinal-cord-injury and amputee clinics are described.",
+    "url": "https://www.unitypoint.org/locations/unitypoint-health---st-lukes-hospital---neuro-rehabilitation-clinic",
+    "phone": "319-369-7331",
+    "search_terms": "UnityPoint St Lukes Cedar Rapids Iowa brain tumor acoustic neuroma hand arm clenching spasticity dystonia gait balance brain injury spinal cord accident amputation prosthetics occupational therapy",
+    "caution": "General assessment route for tumor-related hand dysfunction; acceptance of that diagnosis is not confirmed. Acoustic neuroma is listed for vestibular care, not hand recovery. Confirm dystonia-specific expertise, exact age eligibility, referral, insurance and availability. A referral is explicitly required for vestibular rehabilitation. After an accident, establish whether arm dysfunction involves brain, spinal cord or peripheral nerve; brachial plexus/peripheral nerve repair expertise is not verified. Amputation care is separate from impaired movement of an intact arm. Published main phone not tested; nobody contacted.",
+    "verified_on": "2026-12-14",
+    "source_urls": [
+      "https://www.unitypoint.org/locations/unitypoint-health---st-lukes-hospital---neuro-rehabilitation-clinic"
+    ]
   }
 ]

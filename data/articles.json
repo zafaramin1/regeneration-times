@@ -7678,5 +7678,32 @@
     "relevance_reason": "Noninvasive stimulation for lesional cerebellar ataxia and gait; non-surgical.",
     "date_note": "Published September 11, 2026; added December 14, 2026.",
     "verified_on": "2026-12-14"
+  },
+  {
+    "id": "yale-mirror-movements-bimanual-hand-tumor-case-2018",
+    "title": "Difficulty holding objects with both hands after brain-tumor treatment: persistent mirror movements in one adult",
+    "source": "JAMA Neurology",
+    "url": "https://jamanetwork.com/journals/jamaneurology/article-abstract/2671396",
+    "doi": "10.1001/jamaneurol.2017.4879",
+    "date_published": "2018-04-01",
+    "date_added": "2026-12-14",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "This older case report describes trouble holding objects when both hands were used together after brain-tumor treatment. Fingers in one hand involuntarily copied the other hand's movements. These mirror movements persisted despite stable follow-up scans. The report describes a coordination problem, without testing rehabilitation.",
+    "summary": "Yale clinicians observed left-hand finger movements copying voluntary right-hand movements after surgery, radiation and chemotherapy for a tumor near hand motor cortex. MRI showed scar tissue or residual infiltrative tumor near the surgical cavity, extending into movement-related pathways. Scans showed no progression over the next two years, while mirror movements persisted. The report does not resolve the relative contributions of tumor and treatment.",
+    "why_it_matters": "Adds loss of independent finger control to coverage of impaired hand use.",
+    "evidence_level": "Single adult clinical case; no controlled treatment study or pediatric evidence.",
+    "limitation": "Visible publisher case description verified; PDF access restricted. No rehabilitation benefit or recovery was demonstrated.",
+    "date_note": "Background research. April 1, 2018 is the verified journal issue date, not a verified first-online date.",
+    "verified_on": "2026-12-14",
+    "relevance_score": 7
   }
 ]
