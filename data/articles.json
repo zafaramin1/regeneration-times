@@ -7621,5 +7621,62 @@
     "relevance_score": 7,
     "date_note": "Background research published August 22, 2024; added December 13, 2026.",
     "verified_on": "2026-12-13"
+  },
+  {
+    "id": "basal-ganglia-germinoma-delayed-diagnosis-girl-frontiers-2026",
+    "title": "Basal ganglia germinoma: tumor nearly vanished after treatment, but one girl's arm and leg weakness kept worsening; review of 15 female cases",
+    "source": "Frontiers in Oncology",
+    "url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.2045700/full",
+    "doi": "10.3389/fonc.2026.2045700",
+    "date_published": "2026-12-14",
+    "date_added": "2026-12-14",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg",
+      "Hand"
+    ],
+    "quick_read": "Doctors in China describe a 10-year-old girl whose germ cell brain tumor, deep in the basal ganglia, took years to diagnose. After chemotherapy and radiation the tumor almost disappeared on MRI, yet her one-sided weakness and slurred speech kept getting worse. The authors also pulled together 14 earlier published cases in girls and found that most were left with lasting nerve problems even though no tumor came back. The message for families is that a shrinking tumor does not always mean returning function, so rehab and earlier diagnosis both matter.",
+    "summary": "Retrospective case report plus review of 14 earlier published female cases (15 total). The girl's first sign, a left foot turning inward, began at age 7.5; diagnosis by biopsy came about 42 months after first symptoms, after she had been treated for a suspected mitochondrial disorder. She received five chemotherapy cycles and 20 radiotherapy fractions; MRI at 7 months showed near-complete regression, but left hemiparesis and dysarthria progressed. Across pooled cases the median age at onset was 12, 73.3% presented with hemiparesis, the median diagnostic delay was 13 months, no recurrence was documented, and 83.3% of the 12 with reported outcomes had lasting neurological deficits. Authors advise measuring serum and spinal fluid beta-HCG together and early biopsy in children with slowly worsening basal ganglia lesions.",
+    "why_it_matters": "Shows that tumor control and movement recovery can go separate ways, supporting long-term rehab follow-up after deep brain tumors.",
+    "evidence_level": "Single case report with a descriptive literature review; no comparison group.",
+    "limitation": "Small, selected published cases from 1990 to 2025; pathology was not centrally reviewed and the cause of worsening (tumor injury versus treatment effects) could not be separated. No rehab treatment was tested.",
+    "relevance_score": 7,
+    "relevance_reason": "Deep midline-adjacent brain tumor with persistent one-sided motor deficits after tumor control; survivorship relevance.",
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "ktmp-cerebellar-stroke-ataxia-case-cerebellum-2026",
+    "title": "New painless magnetic brain stimulation (kTMP) aimed at the cerebellum improved balance and walking in one person with ataxia after a cerebellar bleed",
+    "source": "The Cerebellum",
+    "url": "https://link.springer.com/article/10.1007/s12311-026-02078-z",
+    "doi": "10.1007/s12311-026-02078-z",
+    "date_published": "2026-09-11",
+    "date_added": "2026-12-14",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Stroke",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "Researchers in the US and Mexico tried a new noninvasive brain stimulation method called kilohertz transcranial magnetic perturbation (kTMP) in a 78-year-old woman with poor coordination and balance three years after a bleed in the cerebellum, the brain area that controls coordination. Stimulation was paired with training, first openly and then with a fake (sham) week followed by a real week. Her ataxia score improved by 8 points, her balance score rose by 10 points, and walking became steadier, with no device side effects. It is only one patient, but it suggests a comfortable, non-surgical way to target the cerebellum that may be worth testing in other lesion-related coordination problems.",
+    "summary": "Single-patient case study: a 78-year-old woman with chronic cerebellar ataxia after a 2021 spontaneous midline cerebellar hemorrhage, using a walker. Amplitude-modulated kTMP was aimed at vermal and paravermal cerebellum during a stimulation-and-training protocol: an open-label phase, then a fixed-sequence sham-then-active phase. ICARS fell from 38 to 30 after phase 1, with gains confined to posture and gait; arm coordination (kinetic), speech and eye-movement subscores did not change. Berg Balance rose from 28 to 38 by the end. Stride time variability improved after active but not sham stimulation. Discomfort ratings were 0 throughout, with no device-related adverse reactions. Cognitive gains appeared after both sham and active weeks, so practice effects cannot be excluded.",
+    "why_it_matters": "Points to a well-tolerated, noninvasive way to reach the cerebellum, a common source of lesional incoordination.",
+    "evidence_level": "Single case study with partial sham comparison; open-label first phase.",
+    "limitation": "One patient after stroke, not tumor; no improvement in arm coordination or tremor; durability and generalization are unknown and kTMP is an investigational device.",
+    "relevance_score": 6,
+    "relevance_reason": "Noninvasive stimulation for lesional cerebellar ataxia and gait; non-surgical.",
+    "date_note": "Published September 11, 2026; added December 14, 2026.",
+    "verified_on": "2026-12-14"
   }
 ]
