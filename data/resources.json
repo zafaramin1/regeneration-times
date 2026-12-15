@@ -2831,5 +2831,54 @@
     "source_urls": [
       "https://www.unitypoint.org/locations/unitypoint-health---st-lukes-hospital---neuro-rehabilitation-clinic"
     ]
+  },
+  {
+    "id": "st-lukes-boise-shenk-tumor-spasticity-hand-assessment",
+    "name": "St. Luke's Boise: Brain Tumor, Spasticity and Hand Rehabilitation Assessment",
+    "kind": "Care program",
+    "location": "Boise and other Idaho locations, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Neurological rehabilitation and spasticity assessment, with a separate hand-therapy referral route for arm/hand function.",
+    "why_relevant": "Lynn F. Shenk's official physiatry profile explicitly lists brain tumors, traumatic brain injury, stroke, spasticity and spinal cord injuries. The Boise physical medicine clinic lists spasticity management and EMG and requires a referral for new patients. St. Luke's hand therapy separately evaluates shoulder, arm, elbow, wrist and hand conditions after trauma, surgery or chronic conditions, including adaptation after stroke.",
+    "url": "https://stlukesonline.org/en/get-care/locations/clinics/st-lukes-clinic-physical-medicine-and-rehabilitation-boise/",
+    "phone": "208-706-0400",
+    "search_terms": "St Lukes Boise Idaho Lynn Shenk brain tumor hand arm weakness clenching spasticity coordination daily function brain injury spinal cord accident rehabilitation occupational therapy hand therapy EMG",
+    "caution": "Brain-tumor rehabilitation and spasticity are explicit clinical interests, not confirmed acceptance of an individual's tumor-related hand problem. Hand therapy is a separate service, not verified tumor-specific hand care. Exact age eligibility is unstated and must be confirmed. Dedicated dystonia care, specific injections, neuro-ophthalmology and brachial plexus/peripheral nerve reconstruction are not verified. After an accident, establish whether loss of arm function involves brain, spinal cord or peripheral nerve injury; amputation care is not established by these pages. Confirm diagnosis, referral, age, insurance and availability. Published phones not tested; nobody contacted.",
+    "verified_on": "2026-12-15",
+    "source_urls": [
+      "https://stlukesonline.org/en/get-care/providers/shenk-lynn/",
+      "https://stlukesonline.org/en/get-care/locations/clinics/st-lukes-clinic-physical-medicine-and-rehabilitation-boise/",
+      "https://stlukesonline.org/en/specialties-services/hand-therapy/"
+    ],
+    "contacts": [
+      {
+        "name": "St. Luke's Boise Physical Medicine and Rehabilitation",
+        "phone": "208-706-0400",
+        "role": "Published clinic number for physiatry assessment; new-patient referral required",
+        "source_url": "https://stlukesonline.org/en/get-care/locations/clinics/st-lukes-clinic-physical-medicine-and-rehabilitation-boise/"
+      },
+      {
+        "name": "St. Luke's Boise W. Fairview hand therapy",
+        "phone": "208-385-3725",
+        "role": "Published hand-therapy location number; confirm appropriate routing and eligibility",
+        "source_url": "https://stlukesonline.org/en/specialties-services/hand-therapy/"
+      }
+    ]
   }
 ]

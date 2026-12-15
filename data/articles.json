@@ -7767,5 +7767,29 @@
     "limitation": "Children only, single snapshot in time, no rehabilitation intervention evaluated.",
     "date_note": "Background research. April 27, 2022 is the online publication date.",
     "verified_on": "2026-12-15"
+  },
+  {
+    "id": "kentucky-vr-cognitive-rehabilitation-six-completers-2026",
+    "title": "Six-person brain-tumor VR thinking-skills pilot missed its retention target; recovery benefit remains unproven",
+    "source": "Healthcare",
+    "url": "https://www.mdpi.com/2227-9032/14/23/4190",
+    "doi": "10.3390/healthcare14234190",
+    "date_published": "2026-12-03",
+    "date_added": "2026-12-15",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "A Kentucky pilot tested four weeks of virtual-reality exercises for thinking problems after brain cancer treatment. Six of ten participants completed the program, falling short of the stated retention target of greater than 60%. Researchers dropped the planned comparison after recruiting only three controls, leaving an uncontrolled analysis. Most thinking-test changes were not statistically significant, although one memory-recognition measure improved. This experimental program has not demonstrated lasting cognitive recovery or better hand function.",
+    "summary": "The six completers were adults aged 30 to 59. Home training followed clinic onboarding, with seated sessions six days per week for four weeks. Verbal-fluency scores increased, but the reported p value was 0.06, above the conventional 0.05 threshold. Trail Making A/B changes and immediate recall, delayed recall and retention percentage were not significant; a memory-recognition discrimination index improved at p = 0.04. No adverse events were reported in the experimental group, but this sample cannot establish safety. The paper makes inconsistent claims about meeting its feasibility target; its methods acknowledge that six of ten completers is 60%, below the strict greater-than-60% criterion. Usability testing in a separate non-cancer sample must not be counted as additional evidence of patient recovery.",
+    "why_it_matters": "Explores neurological rehabilitation beyond movement while showing why retention, comparison groups and negative outcomes matter.",
+    "evidence_level": "Adult single-arm, unblinded pilot; six completers, no analyzed control group. Preliminary experimental cognitive rehabilitation.",
+    "limitation": "Convenience sampling, attrition, repeated-test practice effects, multiple outcomes and no longer-term follow-up limit interpretation. Handheld controllers were used, but hand recovery was not tested. No pediatric evidence or demonstrated nerve regeneration.",
+    "date_note": "Published December 3, 2026. Recruitment occurred in 2023 to 2024; the paper gives differing recruitment windows. Earlier preprint versions describe this study, not independent confirmation.",
+    "verified_on": "2026-12-15",
+    "relevance_score": 7
   }
 ]
