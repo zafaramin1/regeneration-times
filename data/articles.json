@@ -7709,5 +7709,63 @@
     "date_note": "Background research. April 1, 2018 is the verified journal issue date, not a verified first-online date.",
     "verified_on": "2026-12-14",
     "relevance_score": 7
+  },
+  {
+    "id": "neurology-holmes-tremor-thalamic-midbrain-glioma-dopamine-2022",
+    "title": "Holmes tremor from a thalamic and midbrain glioma improved with dopamine medicine in a reported case",
+    "source": "Neurology (Pearls & Oy-sters)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35803716/",
+    "doi": "10.1212/WNL.0000000000201000",
+    "date_published": "2022-07-08",
+    "date_added": "2026-12-15",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Hand"
+    ],
+    "quick_read": "This case report describes a man with a slowly worsening one-sided Holmes tremor, a slow, coarse shake caused by damage in deep brain pathways. Scans found a glioma in the thalamus and midbrain, and a dopamine scan showed the tumor had cut into the brain's dopamine supply to movement areas. When doctors tried a dopamine medicine, his tremor and related symptoms improved a lot. It suggests that some people with tremor from a deep brain tumor may be worth a trial of dopamine medicine, and that a dopamine scan might help guide that choice. It is a single case, so it cannot show how often this works.",
+    "summary": "The authors report progressive left-sided Holmes tremor with parkinsonism, reduced sensation, a right oculomotor nerve palsy, cognitive dysfunction and excessive sleepiness in an otherwise healthy man. MRI showed a right-sided thalamic and midbrain glioma. Dopamine transporter imaging showed marked loss of dopamine nerve endings in the right caudate and putamen, more severe than expected for Parkinson disease. A trial of a dopaminergic agent significantly improved the tremor and associated symptoms. The authors note that Holmes tremor from midbrain lesions can interrupt the nigrostriatal pathway and suggest striatal dopamine imaging may help assess this and guide treatment.",
+    "why_it_matters": "A non-surgical, medicine-based option for tremor caused by a deep thalamic and midbrain tumor, with a possible test to predict who might respond.",
+    "relevance_reason": "Non-surgical drug response in Holmes tremor from a thalamic/midbrain glioma.",
+    "relevance_score": 9,
+    "evidence_level": "Single adult case report; no controlled trial.",
+    "limitation": "One patient. The specific dopamine medicine and dose are not stated in the abstract checked. Responses vary between people.",
+    "date_note": "Background research. July 8, 2022 is the online date; the journal issue is September 13, 2022.",
+    "verified_on": "2026-12-15"
+  },
+  {
+    "id": "eur-j-pediatr-motor-function-childhood-brain-tumor-survivors-2022",
+    "title": "Many children who survive a brain tumor have hidden movement problems that parents underestimate",
+    "source": "European Journal of Pediatrics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9192471/",
+    "doi": "10.1007/s00431-022-04472-1",
+    "date_published": "2022-04-27",
+    "date_added": "2026-12-15",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Leg"
+    ],
+    "quick_read": "Researchers tested movement skills in 52 children who had finished treatment for a brain tumor, including pilocytic astrocytoma and medulloblastoma. Using standard motor tests and a six-minute walk, they found problems in every area tested, including coordination, balance and fine hand control. Children diagnosed before age 5 had lower body coordination scores, and those who had extra treatment beyond surgery did worse on fine hand control and balance. Parents' questionnaires tended to underestimate the problems. The authors say regular, objective movement screening could help get survivors into rehabilitation sooner.",
+    "summary": "This cross-sectional study evaluated 52 childhood brain tumor patients at least 6 months after treatment (mean age at testing 11.7 years) with the MABC-2-NL and/or BOT-2 motor tests, the 6-minute walk test, and parent questionnaires (ABILHAND-Kids, ABILOCO-Kids). Patients showed impaired motor functioning in all domains. Diagnosis before age 5 was associated with lower body coordination scores, and adjuvant treatment with lower fine manual control and balance scores. Parent reports underestimated motor problems. The authors call for timely prospective motor screening so rehabilitation programs can be applied.",
+    "why_it_matters": "Supports objective movement testing after a brain tumor so hand, balance and coordination problems are not missed and rehab can start.",
+    "relevance_reason": "Brain tumor survivors' coordination and fine hand control deficits; supports screening and rehab.",
+    "relevance_score": 7,
+    "evidence_level": "Cross-sectional study of 52 children; no treatment tested.",
+    "limitation": "Children only, single snapshot in time, no rehabilitation intervention evaluated.",
+    "date_note": "Background research. April 27, 2022 is the online publication date.",
+    "verified_on": "2026-12-15"
   }
 ]
