@@ -5239,7 +5239,7 @@
   },
   {
     "id": "wuhan-noninvasive-bci-exoskeleton-walking-after-meningioma-2026",
-    "title": "Noninvasive brain-signal cap linked to a leg robot: a woman paralyzed on one side after meningioma surgery walked again, news report says",
+    "title": "Wuhan walking-device report after meningioma surgery: one adult story, primary study unverified",
     "source": "Global Times",
     "url": "https://www.globaltimes.cn/page/202606/1364357.shtml",
     "date_published": "2026-06-24",
@@ -5251,14 +5251,15 @@
       "approach": "Device",
       "stage": "Human study"
     },
-    "quick_read": "A 36-year-old woman in Wuhan lost movement on her left side after surgery for a meningioma, a usually benign brain tumor. In rehab she wore an EEG cap and imagined steps; when the system read her intent, a robotic exoskeleton moved her legs through a normal walking pattern. The report says she walked on her own and climbed stairs after less than a month. This is one patient described in a news story using company and hospital statements, not a published trial.",
-    "summary": "Global Times reports that a patient treated at Zhongnan Hospital of Wuhan University's neurological rehabilitation department regained independent walking and stair climbing after under one month of training with the HanBRAIN ZhiXing noninvasive brain-computer interface from Wuhan Yiruide Medical Equipment New Technology Co. Imagined leg movements decoded from EEG triggered an exoskeleton. The company claims intention-decoding accuracy up to 97 percent. It is described as the first reported case in China of a brain tumor patient regaining walking through noninvasive BCI rehab.",
-    "why_it_matters": "Shows how noninvasive brain-computer interface rehab is being tried for leg weakness after brain tumor surgery, though the evidence is a single news-reported case.",
-    "relevance_reason": "Noninvasive brain-tumor motor rehab; low evidence, news source.",
+    "quick_read": "A news story describes an adult using an EEG cap linked to a leg exoskeleton after meningioma surgery. It reports walking gains during rehabilitation. We could recheck the story, but could not verify a primary paper or registry result for this case. It does not establish that the device caused recovery.",
+    "summary": "Global Times describes HanBRAIN ZhiXing training at Zhongnan Hospital. Earlier Chinese coverage appears to describe the same patient, not independent confirmation. The company's decoding-accuracy claim is not a clinical recovery rate, and this check did not verify a controlled comparison supporting faster recovery.",
+    "why_it_matters": "A lead for further evidence tracing, not a basis for predicting recovery or choosing a device.",
+    "relevance_reason": "Brain-tumor recovery news lead; no verified primary study.",
     "relevance_score": 7,
-    "evidence_level": "News report of a single case, based on hospital and company statements; not peer reviewed",
-    "date_note": "Published June 24, 2026; added as a recent item not yet on the site.",
-    "verified_on": "2026-11-22"
+    "evidence_level": "News account of one adult case; primary study and registry results unverified",
+    "date_note": "Retains the June 24, 2026 news date. December 15 check verified the news account only, not the clinical outcome. Earlier coverage is not another study.",
+    "verified_on": "2026-12-15",
+    "limitation": "News coverage, not independently verified clinical results. No primary paper, standardized outcome dataset, long-term follow-up or registry result was verified in this check. Other rehabilitation and postoperative recovery cannot be separated from device effects. No pediatric evidence or confirmed recruitment route."
   },
   {
     "id": "tumor-related-spinal-cord-injury-rehab-timing-turkey-2026",
@@ -5290,7 +5291,7 @@
   },
   {
     "id": "peripheral-cooling-ms-intention-tremor-jcm-2023",
-    "title": "Cooling the arm with cold packs for 15 minutes calmed intention tremor for about half an hour in people with MS",
+    "title": "Adult MS tremor study: arm cooling produced temporary changes, without grip-strength gains",
     "source": "Journal of Clinical Medicine (Feys and colleagues, Hasselt University and National MS Center Melsbroek)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342717/",
     "date_published": "2023-07-07",
@@ -5305,14 +5306,16 @@
     "related_body_areas": [
       "Hand"
     ],
-    "quick_read": "People with multiple sclerosis often have a shaking that gets worse as the hand nears a target, caused by damage in the brain's coordination pathways. In two small experiments, 17 and then 22 patients had their forearm or whole arm cooled for 15 minutes with cold packs or a cooling cuff. Tremor scores and some hand tasks improved right after cooling, and the effect lasted at least 25 minutes, strongest in the first half hour. Cooling is cheap and noninvasive and could be tried before meals or fine tasks, though the effect is short-lived.",
-    "summary": "Experiment 1: 17 patients had two 15-minute forearm cooling conditions (cold pack and cryomanchet) and one control. Experiment 2: 22 patients had whole-arm cooling with multiple cold packs. Testing used the Fahn tremor rating scale, Nine Hole Peg Test and TEMPA tasks at four time points. Forearm cooling reduced tremor scores and improved several tasks, mostly regardless of method; whole-arm cooling gave a clinically noticeable tremor reduction and faster performance on two of four tasks, pronounced in the first 30 minutes.",
-    "why_it_matters": "A simple, no-cost way to briefly reduce lesional intention tremor during important daily tasks.",
-    "relevance_reason": "Sunday back-catalog: noninvasive treatment of lesional intention tremor.",
+    "quick_read": "Two small experiments studied arm cooling in adults with multiple sclerosis and intention tremor. Tremor ratings and some timed tasks improved briefly. Grip strength did not significantly improve, and whole-arm cooling did not significantly improve the peg test. These findings do not establish lasting recovery or benefit after a brain tumor.",
+    "summary": "Seventeen adults entered the forearm experiment; 16 were analyzed per condition. Twenty-two entered whole-arm testing; 19 were analyzed, with smaller task-specific samples. Testing followed 15 minutes of cooling through 50 minutes afterward. Whole-arm effects were clearest immediately and at 25 minutes.",
+    "why_it_matters": "A short-term MS symptom study to discuss with a rehabilitation clinician.",
+    "relevance_reason": "Adult MS tremor background evidence, not tumor-specific rehabilitation.",
     "relevance_score": 7,
-    "evidence_level": "Two small experimental within-subject studies (17 and 22 patients)",
-    "date_note": "Background research: published July 7, 2023; added as a Sunday back-catalog item. Studied MS tremor, not tumor-related tremor.",
-    "verified_on": "2026-11-22"
+    "evidence_level": "Two small adult MS experiments; 17 and 22 enrolled, 16 per condition and 19 analyzed",
+    "date_note": "Published July 7, 2023; primary publisher text and PubMed checked December 15, 2026.",
+    "verified_on": "2026-12-15",
+    "limitation": "Different samples prevent direct forearm-versus-whole-arm comparison. Forearm testing used a no-cooling control first; whole-arm testing lacked that comparison. Fatigue/severe tremor exclusions limit applicability. Participants with upper-limb spasticity, weakness or sensory loss were excluded. No pediatric, tumor-recovery or unsupervised home-use evidence.",
+    "doi": "10.3390/jcm12134549"
   },
   {
     "id": "md-anderson-glioma-daily-independence-dexterity-2025",
