@@ -7794,5 +7794,51 @@
     "date_note": "Published December 3, 2026. Recruitment occurred in 2023 to 2024; the paper gives differing recruitment windows. Earlier preprint versions describe this study, not independent confirmation.",
     "verified_on": "2026-12-15",
     "relevance_score": 7
+  },
+  {
+    "id": "md-anderson-ntms-motor-map-after-rolandic-tumor-surgery-2026",
+    "title": "MD Anderson pilot: painless magnetic brain mapping tracked how the movement map shifted and recovered over a year after brain-tumor surgery",
+    "source": "Brain Communications (MD Anderson Cancer Center)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832321/",
+    "doi": "10.1093/braincomms/fcag451",
+    "date_published": "2026-11-19",
+    "date_added": "2026-12-16",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Researchers at MD Anderson used navigated transcranial magnetic stimulation, a painless, noninvasive magnetic pulse over the scalp, to map the brain's hand and arm movement area in 17 adults with tumors near the main movement strip. They repeated the mapping with special MRI scans of the movement wiring before surgery and about 1, 6 and 12 months afterward. People who became weak right after surgery had needed stronger pulses to trigger a muscle twitch before surgery, and that measure returned toward normal by 6 months. The movement map itself shifted backward by about 15 mm, and a cleaner border of the main movement wiring tended to go with better recovery, though the study was too small to prove it. This is a measuring tool, not a treatment, but it could one day help doctors follow and predict movement recovery after a brain tumor.",
+    "summary": "Seventeen adults (mean age 48) with Rolandic tumors, 12 of them WHO grade 2 diffuse gliomas and five non-infiltrative lesions, underwent navigated TMS and diffusion MRI before surgery and at about 1, 6 and 12 months after. Serial mapping was feasible, with 71% retention at 1 month and 65% at 12 months. Early postoperative weakness was linked to a higher preoperative resting motor threshold (difference of about 16% of maximum stimulator output), which normalized by 6 months. Motor-map centers shifted posteriorly by about 15 mm. Corticospinal tract boundary measures showed the most consistent exploratory links with functional improvement (Karnofsky Performance Status), but analyses were underpowered and the authors call the findings hypothesis-generating.",
+    "why_it_matters": "Shows a noninvasive way to watch the movement system reorganize after brain-tumor treatment, which could later guide rehab timing and expectations.",
+    "relevance_reason": "Brain tumor motor recovery with noninvasive TMS mapping; assessment only, small pilot.",
+    "relevance_score": 7,
+    "evidence_level": "Adult single-center longitudinal pilot cohort, 17 participants; exploratory, underpowered analyses. No treatment tested.",
+    "limitation": "Small sample, dropout over time, mixed tumor types and adults only; it measures change rather than improving recovery."
+  },
+  {
+    "id": "case-western-oculopalatal-tremor-pooled-501-patients-2026",
+    "title": "Pooled study of 501 people: where a brainstem or cerebellum lesion sits, and what caused it, shapes eye and palate tremor, but cannot predict it for one person",
+    "source": "medRxiv preprint (Case Western Reserve University)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826644/",
+    "doi": "10.64898/2026.11.23.26368778",
+    "date_published": "2026-11-24",
+    "date_added": "2026-12-16",
+    "date_note": "Preprint posted November 2026; not yet peer reviewed.",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Any cause",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "Oculopalatal tremor is a rhythmic jumping of the eyes and sometimes the roof of the mouth that can appear months after damage to a loop linking the brainstem, cerebellum and a small structure called the inferior olive. Case Western researchers pooled published patient data on 501 people with enlargement of that structure after bleeds, strokes, blood-vessel malformations, tumors and other lesions. Lesion location predicted which side was affected, and tumor-related lesions produced the most varied picture, more often a palate-only tremor. The typical delay before the tremor appeared was about 6 months, but nothing reliably predicted which form a single person would get. It is a not-yet-peer-reviewed analysis, not a treatment study, but it helps explain why eye tremor after a brain lesion can look so different from one person to the next.",
+    "summary": "The authors analyzed 501 patients with hypertrophic olivary degeneration (HOD), 424 with classifiable laterality (52.1% unilateral, 47.9% bilateral). Brainstem or pontine lesions produced same-side HOD in 70.0%, and cerebellar lesions produced opposite-side HOD in 86.4%. Bilateral HOD was associated with eye oscillations (odds ratio 2.66). Phenotype differed by cause: hemorrhagic and vascular-malformation lesions more often produced combined eye and palate tremor, ischemic lesions more often eye-only, and neoplastic lesions the most varied pattern, overrepresented among palate-only cases. Age, sex and lesion side were not associated with phenotype, and four-way prediction was poor (macro AUC about 0.56). Median onset was 6 months after the lesion. One author reports serving on a speaker bureau for Merz Therapeutics.",
+    "why_it_matters": "Clarifies how lesional eye tremor develops after brainstem and cerebellar damage, including from tumors, while showing it cannot yet be predicted for individuals.",
+    "relevance_reason": "Lesional eye tremor including neoplastic causes; descriptive, preprint, no treatment data.",
+    "relevance_score": 6,
+    "evidence_level": "Pooled patient-level analysis of published cases (preprint, not peer reviewed). No treatment outcomes."
   }
 ]
