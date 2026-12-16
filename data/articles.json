@@ -6536,7 +6536,7 @@
   },
   {
     "id": "botulinum-toxin-tremor-review-bellows-jankovic-2025",
-    "title": "Baylor review: what Botox injections can and cannot do for hard-to-treat tremors, including MS and Holmes-type arm tremor",
+    "title": "Botulinum toxin for tremor: review highlights mixed functional results and weakness risk",
     "source": "Toxins (Baylor College of Medicine, Bellows and Jankovic)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389811/",
     "doi": "10.3390/toxins17080401",
@@ -6549,18 +6549,19 @@
       "approach": "Drug",
       "stage": "Review"
     },
-    "quick_read": "Two movement-disorder specialists gathered the published trials and case series on using Botox-type injections to calm tremor. Botox weakens the specific shaking muscles for a few months, so it sits between pills and surgery as a non-surgical option. Most evidence comes from essential tremor and Parkinson's, but the review also covers tremor from multiple sclerosis and large proximal arm tremors, including a Holmes tremor patient in one small trial. Benefits were real in several trials, but temporary weakness was common and many studies were small, so careful muscle selection matters.",
-    "summary": "Narrative review of randomized and open-label evidence for botulinum toxin across tremor types: essential tremor, Parkinson's disease, head and voice tremor, dystonic tremor, tremor due to multiple sclerosis and proximal tremor. In a crossover placebo-controlled trial in MS, 33 arms in 23 patients were injected (mean 83 units per limb). A double-blind trial of 20 patients with proximal tremor (including 1 with Holmes tremor) missed its main goal-attainment outcome but improved tremor rating scores, without a change in patient-reported outcomes; weakness occurred in 7 of 20. The authors note a lack of well-designed trials, small cohorts and varied doses, muscle choices and injection methods.",
-    "why_it_matters": "Gives a balanced picture of a non-surgical injection option for lesional and other hard-to-treat arm tremors, including the weakness trade-off.",
+    "quick_read": "This review brings together existing botulinum-toxin studies across several tremor types. Some tremor ratings improved, but daily function and patient-reported outcomes did not consistently improve. Temporary muscle weakness is an important trade-off. The review adds no new trial participants.",
+    "summary": "The cited proximal-arm crossover trial enrolled 20 adults; 19 completed it. Its primary goal-attainment outcome and patient-rated outcomes did not significantly improve, despite better secondary tremor scores. Seven patients developed mild weakness and one developed severe weakness affecting function. Both resolved. Only one participant had Holmes tremor.",
+    "why_it_matters": "Useful background for discussing symptom goals and weakness risk with a movement-disorders clinician.",
     "relevance_reason": "Non-surgical tremor treatment review touching MS and Holmes-type proximal tremor; not tumor specific.",
     "relevance_score": 7,
-    "evidence_level": "Peer-reviewed narrative review of trials and case series",
-    "date_note": "Published August 11, 2025; added December 4, 2026 as background.",
-    "verified_on": "2026-12-04"
+    "evidence_level": "Narrative review of existing trials and case series; no new patient cohort",
+    "date_note": "Published August 11, 2025. Publisher review and cited primary proximal-tremor trial checked December 16, 2026.",
+    "verified_on": "2026-12-16",
+    "limitation": "Small, varied studies cannot establish a preferred injection protocol. One Holmes participant does not establish tumor-related benefit. This is not pediatric or nerve-regeneration evidence. Review text and tables describe the same studies, not independent confirmation."
   },
   {
     "id": "kusaba-brain-tumour-physical-function-rehab-review-2025",
-    "title": "Japanese review: people with brain tumors lose physical function over years, so rehab needs to be long term",
+    "title": "Brain-tumor rehabilitation review calls for longer-term research; evidence is mainly from glioma",
     "source": "BMJ Supportive & Palliative Care (Kusaba, Sakurai, Fukushima)",
     "url": "https://doi.org/10.1136/spcare-2025-005761",
     "doi": "10.1136/spcare-2025-005761",
@@ -6573,14 +6574,15 @@
       "approach": "Rehab",
       "stage": "Review"
     },
-    "quick_read": "Rehabilitation doctors in Japan reviewed what is known about physical function and rehab in people with brain tumors. They found that strength, mobility and daily activity tend to decline over a long period, and that this decline is linked to how people do overall. Randomized trials and before-and-after studies have reported benefits from rehab, but most of the research is in gliomas. Their main message is that rehab should not stop after the hospital stay; long-term programs matter for people living with a brain tumor.",
-    "summary": "Narrative review of physical function, its link to prognosis, and the effects of rehabilitation interventions in patients with brain tumours. The authors report that patients experience long-term declines in physical function and physical activity that relate to prognosis, that rehabilitation effects have been reported in randomised clinical trials and before-and-after studies, and that most research is limited to gliomas, with further investigation needed.",
-    "why_it_matters": "Supports asking for ongoing, not just short-term, physical and occupational therapy after a brain tumor.",
+    "quick_read": "This narrative review discusses physical function and rehabilitation after brain tumors. Its abstract describes long-term declines and reports benefits in some rehabilitation studies. Most research concerns gliomas, leaving gaps for other tumor types. The review does not establish one lasting recovery program for everyone.",
+    "summary": "The authors discuss links between physical function, activity and prognosis, alongside randomized and before-and-after rehabilitation studies. They call for further investigation. This check reached the primary abstract, but not the full text or reference list.",
+    "why_it_matters": "Supports discussing ongoing assessment and rehabilitation goals with a care team.",
     "relevance_reason": "Brain tumor rehab review; non-surgical; general rather than tremor specific.",
     "relevance_score": 7,
-    "evidence_level": "Peer-reviewed narrative review",
-    "date_note": "Published online November 20, 2025; added December 4, 2026.",
-    "verified_on": "2026-12-04"
+    "evidence_level": "Narrative review; this check limited to primary abstract and metadata",
+    "date_note": "Existing November 20, 2025 date retained with uncertainty: indexed BMJ early-version URL uses November 19, while current PubMed lists December 23, 2025. Full publication history was not verified.",
+    "verified_on": "2026-12-16",
+    "limitation": "Abstract-only verification; underlying cohorts and overlap could not be checked. A narrative review adds no new trial participants. Association with prognosis does not show that rehabilitation prolongs survival. Tumor-specific, pediatric and hand-recovery benefits are not established by the accessible abstract."
   },
   {
     "id": "sno-eano-braf-altered-glioma-consensus-2026",
