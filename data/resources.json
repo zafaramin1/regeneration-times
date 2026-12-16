@@ -2880,5 +2880,50 @@
         "source_url": "https://stlukesonline.org/en/specialties-services/hand-therapy/"
       }
     ]
+  },
+  {
+    "id": "aaron-flanagan-billings-montana-spasticity-neurological-assessment",
+    "name": "Aaron M. Flanagan, MD: Montana Spasticity and Neurological Assessment",
+    "kind": "Specialist profile",
+    "location": "Billings, Montana, USA",
+    "age_groups": [
+      "adult"
+    ],
+    "body_areas": [
+      "Brain",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Disease"
+    ],
+    "focus": "General assessment route for spasticity, functional neurological limitations and possible nerve-testing needs.",
+    "why_relevant": "The official Intermountain Health profile lists spasticity management, functional management of chronic neurological disorders and injuries, and EMG/nerve conduction studies. It identifies physical medicine and rehabilitation board certification and publishes scheduling contacts at St. Vincent Neurosurgery, Rehabilitation Hospital of Montana and Billings Clinic. The listed age group is adults 19 to 64.",
+    "url": "https://doctors.intermountainhealth.org/provider/aaron-m-flanagan/2638952",
+    "phone": "406-237-5577",
+    "search_terms": "Aaron Flanagan Billings Montana spasticity clenching hand arm weakness functional neurological assessment EMG nerve conduction brain tumor brain injury accident sensation sensory leg",
+    "caution": "General assessment route, not confirmed acceptance of brain tumors, tumor-related hand dysfunction or any specific injury. Hand-specific therapy, dystonia expertise, spinal cord specialty care, brachial plexus/peripheral nerve reconstruction and amputation care are not established by this profile. Listed age eligibility is 19–64; confirm for anyone younger or older. After an accident, establish the injury location before choosing a service. Confirm diagnosis, clinic, referral, insurance and availability. Published phones not tested; nobody contacted.",
+    "verified_on": "2026-12-16",
+    "source_urls": [
+      "https://doctors.intermountainhealth.org/provider/aaron-m-flanagan/2638952"
+    ],
+    "contacts": [
+      {
+        "name": "St. Vincent Neurosurgery scheduling",
+        "phone": "406-237-5577",
+        "role": "Published scheduling help and primary-location phone on the specialist profile",
+        "source_url": "https://doctors.intermountainhealth.org/provider/aaron-m-flanagan/2638952"
+      },
+      {
+        "name": "Billings Clinic Physical Medicine and Rehabilitation",
+        "phone": "406-238-2739",
+        "role": "Published additional-location phone; confirm routing to this specialist",
+        "source_url": "https://doctors.intermountainhealth.org/provider/aaron-m-flanagan/2638952"
+      }
+    ]
   }
 ]

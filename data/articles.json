@@ -7840,5 +7840,29 @@
     "relevance_reason": "Lesional eye tremor including neoplastic causes; descriptive, preprint, no treatment data.",
     "relevance_score": 6,
     "evidence_level": "Pooled patient-level analysis of published cases (preprint, not peer reviewed). No treatment outcomes."
+  },
+  {
+    "id": "tokyo-glioma-cognition-daily-function-189-cohort-2026",
+    "title": "Thinking scores improved by two months after glioma surgery, while daily-function averages remained below baseline",
+    "source": "Neurosurgical Review",
+    "url": "https://link.springer.com/article/10.1007/s10143-026-04610-5",
+    "doi": "10.1007/s10143-026-04610-5",
+    "date_published": "2026-11-25",
+    "date_added": "2026-12-16",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "A Japanese hospital reviewed 189 people assessed before glioma surgery, one week afterward and at two months. Average thinking-test scores were higher at two months, but daily-function averages remained below their preoperative levels. Participants received rehabilitation, although the study could not separate its contribution from other recovery processes. People with severe language or consciousness problems were excluded, limiting how broadly the findings apply. This was an observational study, not a controlled test of rehabilitation.",
+    "summary": "The Tokyo Women's Medical University cohort covered December 2021 to October 2024 and included ages 14 to 82, so it was not exclusively adult. Of 276 screened patients, 189 were included and completed all three assessments. Overall MoCA-J cognitive-screening scores averaged 23.8 before surgery, 23.5 at one week and 25.2 at two months. The first change was not significant (p = 0.3833); the two-month score was higher than baseline (p < 0.0001). Mean motor and cognitive Functional Independence Measure scores recovered from their one-week lows in both hemisphere groups, but remained numerically below baseline. Higher two-month motor scores were associated with home discharge, though some assessments occurred after discharge, preventing firm temporal interpretation.",
+    "why_it_matters": "Supports repeated assessment of thinking and daily activities rather than judging recovery from one early postoperative test.",
+    "evidence_level": "Retrospective single-center observational cohort, 189 participants; adults and at least one adolescent; no randomized rehabilitation comparison.",
+    "limitation": "Surgical approach was selected clinically, and rehabilitation's independent effect was not determined. Location/subscale comparisons were exploratory and uncorrected for multiple testing. Steroids, antiseizure medicines and adjuvant therapy were not accounted for. Two-month follow-up and a global cognitive screen do not establish lasting recovery, restored hand dexterity or comprehensive pediatric outcomes.",
+    "date_note": "Published November 25, 2026. Describes one 2021–2024 hospital cohort, not independent evidence for each subgroup.",
+    "verified_on": "2026-12-16",
+    "relevance_score": 7
   }
 ]
