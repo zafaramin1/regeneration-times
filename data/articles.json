@@ -7866,5 +7866,77 @@
     "date_note": "Published November 25, 2026. Describes one 2021–2024 hospital cohort, not independent evidence for each subgroup.",
     "verified_on": "2026-12-16",
     "relevance_score": 7
+  },
+  {
+    "id": "minnesota-posterior-fossa-syndrome-eeg-delta-alpha-pilot-2026",
+    "title": "A simple brain-wave test may help track coordination and speech problems after posterior fossa tumor surgery in children",
+    "source": "The Cerebellum",
+    "url": "https://link.springer.com/article/10.1007/s12311-026-02127-7",
+    "doi": "10.1007/s12311-026-02127-7",
+    "date_published": "2026-12-16",
+    "date_added": "2026-12-17",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Some children develop posterior fossa syndrome after a tumor is removed from the back of the brain, with problems in coordination, movement and speech. A University of Minnesota team recorded resting brain waves (EEG) with scalp sensors and compared children who developed the syndrome, children who did not, and healthy peers. Children with the syndrome had a higher ratio of slow to faster brain waves over the front of the brain, and that ratio rose along with worse ataxia and speech scores. This is a small early pilot, but a painless, noninvasive marker like this could one day help track recovery and test rehab.",
+    "summary": "The blinded controlled pilot measured the delta/alpha ratio (DAR) from resting-state EEG over left and right frontal regions in three groups: children with posterior fossa tumor resection who acquired posterior fossa syndrome (PFS), children with resection who did not, and healthy age-matched peers. Ataxia was rated with the Scale for Assessment and Rating of Ataxia (SARA), and motor speech with a perceptual speech assessment. DAR was consistently higher in the PFS group, with statistically significant differences at F3, F4, F8 and Fp2. The PFS group also had higher SARA and speech severity ratings. DAR correlated positively with total SARA scores, speech rate, prosody and overall speech severity at F3 and F7. The authors suggest raised DAR may reflect the integrity of the dento-thalamo-cortical pathway and cross cerebellar-cortical diaschisis, and call for a larger trial to test reliability and validity.",
+    "why_it_matters": "A noninvasive, objective measure linked to ataxia and speech severity could help monitor recovery and judge therapy after cerebellar and brainstem tumor treatment.",
+    "evidence_level": "Blinded controlled pilot study in children after posterior fossa tumor resection, with healthy controls; small sample, not a treatment trial.",
+    "limitation": "Pilot size; the marker has not yet been validated for reliability or for predicting recovery, and it does not treat symptoms.",
+    "date_note": "Published online December 16, 2026.",
+    "verified_on": "2026-12-17",
+    "relevance_score": 7
+  },
+  {
+    "id": "pavia-childhood-cancer-cognitive-nonpharmacological-rct-review-2026",
+    "title": "Review of 11 trials: structured brain training and active games may help thinking skills in young survivors of brain tumors and blood cancers",
+    "source": "Neuroscience & Biobehavioral Reviews",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42976972/",
+    "doi": "10.1016/j.neubiorev.2026.107067",
+    "date_published": "2026-11-03",
+    "date_added": "2026-12-17",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Researchers at the University of Pavia in Italy pulled together randomized trials of non-drug ways to help thinking problems in children and teens who survived cancer, including solid brain tumors. The programs included computer and paper brain training, combined thinking-and-movement training, web-based exercise, and active video games (exergaming). Structured brain-training programs were linked with gains in intellectual function and thinking abilities. The evidence is still limited, but it supports building these low-risk programs into long-term survivorship care across hospital, school and family.",
+    "summary": "The systematic review followed Cochrane and PRISMA methods across six databases and included thirteen publications describing eleven randomized trials, plus two quasi-experimental studies and six pilot and feasibility studies. Participants were aged 4 to 17 years with solid brain tumors or blood cancers. Interventions included academic skills programs, digital and analogue cognitive-motor training, computerized and non-computerized cognitive training, web-based physical activity, and physical activity through active video gaming. The authors report improvements in intellectual function and cognitive abilities after structured cognitive training, and recommend coordinated survivorship plans spanning healthcare, education and family. They note that more randomized trials are needed before pooled quantitative analysis is possible.",
+    "why_it_matters": "Points to safe, non-surgical options, including movement-based games, for thinking problems after childhood brain tumor treatment.",
+    "evidence_level": "Systematic review of randomized and pilot trials; qualitative synthesis without meta-analysis; mixed brain tumor and blood cancer populations.",
+    "limitation": "Studies were small and varied; results were not pooled, and findings were not separated for brain tumor survivors alone. Only children and teens were studied.",
+    "date_note": "Published online November 3, 2026 (January 2027 issue). Older than a few weeks but not yet on the site.",
+    "verified_on": "2026-12-17",
+    "relevance_score": 6
+  },
+  {
+    "id": "ucsf-botox-eye-muscles-ocular-bobbing-pontine-stroke-case-2026",
+    "title": "Botox injected into eye muscles calmed bouncing eye movements after a brainstem stroke, over three years of repeat treatments",
+    "source": "Frontiers in Ophthalmology",
+    "url": "https://www.frontiersin.org/journals/ophthalmology/articles/10.3389/fopht.2026.1993354/full",
+    "doi": "10.3389/fopht.2026.1993354",
+    "date_published": "2026-11-16",
+    "date_added": "2026-12-17",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Stroke",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "quick_read": "Damage to the pons, part of the brainstem, can cause ocular bobbing, where the eyes jerk up and down and the world seems to jump. This case report describes a 76-year-old woman with this problem after a pontine stroke who received Botox injections into selected eye muscles 11 times between 2022 and 2025. She reported steadier vision after each round, with benefit lasting about six to eight weeks, and eye-tracking recordings showed smaller vertical movements. Eye alignment sometimes shifted as a side effect, so dosing needs an experienced specialist, but it shows a non-surgical option for some brainstem-lesion eye movement problems.",
+    "summary": "The patient had a left lateral pontine infarction extending across the midline into the left middle cerebellar peduncle, with bilateral horizontal gaze palsies, left sixth and seventh nerve palsies, acquired pendular nystagmus and strabismus. For disabling oscillopsia, she received serial onabotulinumtoxinA injections mainly into the vertical rectus muscles of both eyes, with horizontal rectus injections adjusted for sixth nerve palsy-related strabismus. Eleven sessions took place from October 2022 to October 2025. She consistently reported better visual stability and less oscillopsia lasting about 6 to 8 weeks per injection. Three-dimensional video-oculography showed smaller vertical oscillation amplitudes, with the largest reduction 1.5 months after the second injection. Visual acuity stayed relatively stable and there were no documented procedural complications, but alignment and motility changed, including transient worsening of left hypotropia after the first right inferior rectus injection.",
+    "why_it_matters": "Ocular bobbing from brainstem lesions has no established treatment; this suggests repeatable, non-surgical eye-muscle Botox may reduce disabling visual jumping.",
+    "evidence_level": "Single case report with objective video-oculography measurements over three years.",
+    "limitation": "One patient after stroke, not a tumor; no control; eye-alignment side effects occurred and efficacy needs formal study.",
+    "date_note": "Published November 16, 2026. Cause is a stroke, included as a lesional brainstem eye-movement problem.",
+    "verified_on": "2026-12-17",
+    "relevance_score": 6
   }
 ]
