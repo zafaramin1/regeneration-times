@@ -2925,5 +2925,83 @@
         "source_url": "https://doctors.intermountainhealth.org/provider/aaron-m-flanagan/2638952"
       }
     ]
+  },
+  {
+    "id": "sanford-tong-yang-fargo-pediatric-tumor-spasticity-assessment",
+    "name": "Tong Yang, MD: Sanford Fargo Pediatric Tumor and Spasticity Assessment",
+    "kind": "Specialist profile",
+    "location": "Fargo, North Dakota, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma"
+    ],
+    "focus": "Pediatric neurosurgical assessment for brain/spinal tumors, trauma and spasticity.",
+    "why_relevant": "Sanford's profile explicitly lists brain and spinal tumors, brain and spine trauma, and spasticity care through baclofen pump implantation. It identifies pediatric neurosurgery certification and a Fargo clinic location. This is a potential assessment route for neurological limb dysfunction in a child, rather than evidence of hand recovery.",
+    "url": "https://www.sanfordhealth.org/doctors/tong-yang",
+    "phone": "701-234-4023",
+    "contacts": [
+      {
+        "name": "Tong Yang, MD clinic",
+        "phone": "701-234-4023",
+        "role": "Published pediatric neurosurgery clinic phone; not tested",
+        "source_url": "https://www.sanfordhealth.org/doctors/tong-yang"
+      }
+    ],
+    "search_terms": "Sanford Tong Yang Fargo North Dakota pediatric child brain tumor spinal tumor hand arm weakness clenching spasticity baclofen pump brain spine trauma accident assessment",
+    "caution": "Pediatric specialty is verified; exact age limits, referral requirements and openings require confirmation. Hand-specific rehabilitation, dystonia treatment and acceptance of a particular tumor-related hand problem are not confirmed. Brain and spine trauma are listed; peripheral nerve/brachial plexus reconstruction and amputation services are not verified in this profile. After an accident, confirm the injury location before choosing a route. No provider contacted and no phone tested.",
+    "verified_on": "2026-12-17",
+    "source_urls": [
+      "https://www.sanfordhealth.org/doctors/tong-yang",
+      "https://www.sanfordhealth.org/locations/sanford-brain-and-spine-center-fargo"
+    ]
+  },
+  {
+    "id": "sanford-tanya-harlow-fargo-dystonia-spasticity-assessment",
+    "name": "Tanya Harlow, MD: Sanford Fargo Dystonia and Spasticity Assessment",
+    "kind": "Specialist profile",
+    "location": "Fargo, North Dakota, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Disease"
+    ],
+    "focus": "Movement-disorder assessment, including dystonia, ataxia and spasticity.",
+    "why_relevant": "Sanford lists dystonia and ataxia among this neurologist's specialties and Botox injections for dystonia and spasticity. The official profile provides a Fargo clinic phone and confirms movement-disorders fellowship training. This offers a potential assessment route for clenching or coordination concerns; it does not establish the cause of a symptom.",
+    "url": "https://www.sanfordhealth.org/doctors/tanya-harlow",
+    "phone": "701-234-4036",
+    "contacts": [
+      {
+        "name": "Tanya Harlow, MD clinic",
+        "phone": "701-234-4036",
+        "role": "Published neurology clinic phone; not tested",
+        "source_url": "https://www.sanfordhealth.org/doctors/tanya-harlow"
+      }
+    ],
+    "search_terms": "Sanford Tanya Harlow Fargo North Dakota hand arm clenching dystonia spasticity ataxia coordination gait brain tumor treatment brain injury trauma assessment Botox",
+    "caution": "General movement-disorder assessment route. Acceptance of brain tumors, post-accident dysfunction or a specific hand/arm diagnosis is not confirmed. Age eligibility is unstated and must be confirmed, along with referrals, insurance and openings. Injections are listed services, not evidence of hand-recovery benefit for an individual. This profile does not verify peripheral nerve/brachial plexus reconstruction, spinal cord rehabilitation, amputation care or neuro-ophthalmology. No provider contacted and no phone tested.",
+    "verified_on": "2026-12-17",
+    "source_urls": [
+      "https://www.sanfordhealth.org/doctors/tanya-harlow",
+      "https://www.sanfordhealth.org/locations/sanford-brain-and-spine-center-fargo"
+    ]
   }
 ]

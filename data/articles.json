@@ -7938,5 +7938,29 @@
     "date_note": "Published November 16, 2026. Cause is a stroke, included as a lesional brainstem eye-movement problem.",
     "verified_on": "2026-12-17",
     "relevance_score": 6
+  },
+  {
+    "id": "amsterdam-glioma-clinical-notes-function-nlp-validation-2026",
+    "title": "Automated readings of glioma clinic notes showed limited agreement with patients' reports of functioning",
+    "source": "Neuro-Oncology Advances (Amsterdam UMC)",
+    "url": "https://academic.oup.com/noa/advance-article/doi/10.1093/noajnl/vdag294/9208464",
+    "doi": "10.1093/noajnl/vdag294",
+    "date_published": "2026-12-09",
+    "date_added": "2026-12-17",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "Amsterdam researchers compared automated readings of clinic notes with questionnaires completed by adults with glioma. The study covered exercise tolerance, energy and emotional functioning. Agreement was limited to moderate. The authors judge performance insufficient for immediate clinical use.",
+    "summary": "The analysis used 2016-2023 records, with 128 patients per exercise/energy analysis and 135 for emotions; overlapping groups must not be added together. At selected thresholds, classifiers often flagged unimpaired people or missed impairment. Thresholds were chosen and tested in the same dataset.",
+    "why_it_matters": "Patients' own accounts remain important when assessing rehabilitation needs.",
+    "evidence_level": "Exploratory single-center adult observational validation study; accepted manuscript",
+    "relevance_score": 6,
+    "limitation": "Reuses clinical-care and observational-study questionnaire records. Only questionnaire completers were included; some cutoffs were unvalidated. Abstract and main results assign different AUC values to energy versus emotions, so category-specific AUC claims are withheld. No hand-recovery treatment or pediatric benefit was tested.",
+    "date_note": "Published December 9, 2026. Publisher date and accepted manuscript checked December 17.",
+    "verified_on": "2026-12-17"
   }
 ]
