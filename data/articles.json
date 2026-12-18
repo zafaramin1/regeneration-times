@@ -7007,12 +7007,12 @@
   },
   {
     "id": "pbtc-029c-selumetinib-retreatment-pediatric-low-grade-glioma-2026",
-    "title": "Children's brain tumor consortium trial: restarting the pill selumetinib kept regrowing low-grade gliomas stable for a year in most children",
+    "title": "Selumetinib retreatment: selected pediatric cohort met the disease-stability target, not the response target",
     "source": "Neuro-Oncology (Pediatric Brain Tumor Consortium)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43108447/",
     "doi": "10.1093/neuonc/noag298",
     "date_published": "2026-11-30",
-    "date_note": "Published online ahead of print.",
+    "date_note": "Manuscript published November 30, 2026. Primary abstracts and parent registry checked December 18; registry updated November 12, 2026.",
     "date_added": "2026-12-08",
     "category": "Experimental Drug Research",
     "tags": {
@@ -7021,23 +7021,25 @@
       "approach": "Drug",
       "stage": "Human trial"
     },
-    "quick_read": "Selumetinib is a targeted pill that blocks a growth signal (MEK) used by many low-grade gliomas, the slow-growing brain tumors common in children. This trial gave it a second time to 35 children whose tumors had grown back after they had earlier benefited from it and then stopped. Most children's tumors stayed stable for at least a year on the second round, and the side effects were mostly mild and no worse than the first time. Keeping a tumor from growing is not the same as repairing nerve damage, but stopping growth without surgery or radiation can help protect the nerve function a person still has.",
-    "summary": "Phase 2 re-treatment study (PBTC-029C) of selumetinib in children with recurrent or progressive low-grade glioma who had responded or had stable disease for at least 12 courses on PBTC-029/29B and then progressed off drug. Of 35 evaluable patients, 54% had optic pathway or hypothalamic tumors and 60% had pilocytic astrocytoma. Objective response rate was 14.3% (5 partial responses; median duration 22.4 months) and 86% had stable disease for at least 12 courses. Median treatment duration was 27.6 months. One-year and 5-year progression-free survival were 88.6% and 55.6%. Re-treatment outcome was not linked to BRAF alteration or to initial response or PFS. Most attributable toxicities were grade 1 or 2, with no difference from initial therapy.",
-    "why_it_matters": "Shows a non-surgical drug can be restarted when a low-grade glioma regrows, which may spare further surgery or radiation.",
+    "quick_read": "This study restarted selumetinib in 35 children whose gliomas had previously benefited from it and then progressed off treatment. Most had prolonged tumor control. The disease-stability target was met, but the tumor-response target was not. These selected patients do not represent everyone with low-grade glioma, and tumor control does not show repaired nerve function.",
+    "summary": "Five of 35 had partial responses, below the prespecified seven-response threshold; 30/35 had stable disease for at least 12 courses, exceeding the 23-patient threshold. One-year progression-free survival was 88.6%. The earlier conference report on the same cohort described grade 3/4 creatine-phosphokinase elevation in 5/35.",
+    "why_it_matters": "Provides evidence for an oncology discussion about retreatment after prior benefit.",
     "relevance_score": 8,
     "relevance_reason": "Non-surgical targeted drug for low-grade glioma including pilocytic astrocytoma; tumor control rather than direct function outcomes.",
-    "evidence_level": "Peer-reviewed phase 2 single-arm multicenter trial (n = 35)",
+    "evidence_level": "Phase 2 single-arm pediatric retreatment cohort; 35 evaluable; abstract-level manuscript check",
     "trial_status": {
-      "status": "Completed (results published)",
-      "phase": "Phase 2",
+      "status": "Parent registry: Active, not recruiting; retreatment findings published",
+      "phase": "Phase 2 retreatment within a broader phase 1/2 protocol",
       "location": "Pediatric Brain Tumor Consortium centers, USA",
-      "key_eligibility": "Children previously treated with selumetinib on PBTC-029 or 029B who had a response or at least 12 courses of stable disease and then progressed after stopping. Not open for enrollment; ask your oncology team about MEK inhibitor options."
+      "key_eligibility": "Historical retreatment cohort required prior PBTC-029/029B benefit followed by progression off selumetinib. Progression while on the original treatment was excluded, as were other MEK inhibitors, uncontrolled seizures, significant systemic illness and specified cardiac/QT risks. Prior-treatment recovery and washout requirements applied. Parent registry enrollment spans several cohorts; it is not the 35-person retreatment sample. Not an open enrollment offer or individual eligibility assessment."
     },
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-18",
+    "limitation": "Single-arm, selected prior-benefit cohort, reused from PBTC-029/29B. No independent confirmation from its earlier conference report. This check reached abstracts, not the full manuscript or toxicity tables. No adult, motor-recovery or radiation/surgery-sparing benefit established.",
+    "trial_url": "https://clinicaltrials.gov/study/NCT01089101"
   },
   {
     "id": "wrist-worn-mechanical-stimulation-tremor-ultre-trial-2026",
-    "title": "Wrist-worn vibration device eased hand tremor more than a fake setting in a blinded trial",
+    "title": "Short wrist-device trial: pulsed stimulation improved secondary tremor scores; lasting benefit remains uncertain",
     "source": "Tremor and Other Hyperkinetic Movements",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13836724/",
     "doi": "10.5334/tohm.1251",
@@ -7053,20 +7055,22 @@
     "related_body_areas": [
       "Arm"
     ],
-    "quick_read": "Researchers tested a watch-like device worn on the wrist that gives gentle mechanical pulses, not electric shocks, to calm shaking in the arm and hand. Adults with essential tremor used real continuous, real pulsed and fake settings for five days each at home, without knowing which was which. The pulsed setting reduced tremor and made daily tasks easier more than the fake setting, and the device was comfortable for almost everyone. The study was in essential tremor, not tremor from a brain injury or tumor, so it is unknown whether it would help those tremors, but it is a non-invasive option worth watching.",
-    "summary": "ULTRE was a double-blind, randomized, sham-controlled, crossover, decentralized trial of the Encora wrist-worn mechanical neurostimulator in adults with essential tremor (TETRAS upper-limb score of at least 2). After a five-day baseline, participants completed five-day periods of continuous, pulsed and sham stimulation. Of 71 at baseline, 47 were randomized and 43 analyzed for efficacy. Five participants (10.6%) had non-serious device-related adverse events and 95% rated treatment as always comfortable. Pulsed stimulation improved Bain and Findley ADL and TETRAS composite scores significantly more than sham after multiplicity correction; continuous stimulation did not differ from sham. Longer-term efficacy was not established. Several authors are employees of or consultants to the device maker.",
-    "why_it_matters": "Adds controlled evidence for a drug-free, non-invasive wearable for arm and hand tremor.",
+    "quick_read": "Adults with essential tremor tested pulsed, continuous and inactive wrist-device settings for five days each. Safety and comfort were the primary outcomes. Pulsed stimulation improved secondary scores more than the inactive setting; continuous stimulation did not. These results are preliminary for efficacy and do not establish benefit for brain-tumor or other lesional tremor.",
+    "summary": "ULTRE assessed 71 at baseline, randomized 47 and analyzed 43 for efficacy. Five participants had six non-serious device-related events, all resolving spontaneously. Pulsed-versus-inactive composite-score differences survived multiplicity correction. The study was industry-funded; authors were company employees or paid consultants.",
+    "why_it_matters": "An early symptom-management study to follow, without evidence of nerve repair.",
     "relevance_score": 7,
     "relevance_reason": "Non-surgical wearable for upper-limb tremor; essential tremor only, not lesional; company-funded.",
-    "evidence_level": "Peer-reviewed randomized sham-controlled crossover trial (n = 47 randomized); industry sponsored",
+    "evidence_level": "Randomized crossover trial; primary safety/tolerability, exploratory efficacy; industry funded",
     "trial_url": "https://clinicaltrials.gov/study/NCT06343285",
     "trial_status": {
-      "status": "Completed (results published)",
+      "status": "Completed; paper published, no posted registry results",
       "phase": "Not applicable (device study)",
       "location": "Decentralized, USA",
-      "key_eligibility": "Adults with essential tremor and a TETRAS upper-limb score of at least 2. Tremor from brain tumors or other lesions was not studied."
+      "key_eligibility": "Registry: ages 22-80 with essential tremor, stable medication and screening/baseline severity requirements. Exclusions included other tremor causes, seizure disorders, recent tremor Botox, prior study-limb tremor surgery, adverse skin conditions and numbness, tingling or pain in the tested limb. Paper uses inclusive severity cutoffs where the registry uses greater-than notation; no individual eligibility inferred. Not recruiting."
     },
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-18",
+    "limitation": "No efficacy power calculation; secondary/exploratory findings are hypothesis-generating. Five-day periods cannot establish durable benefit. Composite scores lack independent validation, and sensory differences limit masking assessment. Adult essential tremor only, not pediatric or tumor-recovery evidence.",
+    "date_note": "Published December 1, 2026. Registry checked December 18, last updated October 1, 2025. Paper calls January 26, 2024 registration; registry records that as submission, with first posting April 2."
   },
   {
     "id": "pmr-spinal-ependymoma-paraplegia-rehab-case-2026",
