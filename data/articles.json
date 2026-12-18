@@ -8100,5 +8100,33 @@
     "verified_on": "2026-12-18",
     "relevance_score": 7,
     "relevance_reason": "Recent brain tumor study of a non-surgical drug protecting against cisplatin-related hearing/nerve injury."
+  },
+  {
+    "id": "kyoto-callosal-apraxia-bimanual-hand-rehabilitation-case-2021",
+    "title": "Hand use improved during rehabilitation after meningioma treatment, but motor-planning problems persisted: one adult's case",
+    "source": "Higher Brain Function Research (Kyoto University)",
+    "url": "https://www.jstage.jst.go.jp/article/hbfr/41/2/41_227/_article/-char/en",
+    "doi": "10.2496/hbfr.41.227",
+    "date_published": "2021-06-30",
+    "date_added": "2026-12-18",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm"
+    ],
+    "quick_read": "A left-handed adult developed impaired right-hand control and two-hand coordination after meningioma treatment. Occupational therapy combined hand practice with compensatory strategies. Daily hand use improved, but apraxia, a difficulty planning skilled actions, remained. This is background research from one case, not proof of treatment efficacy.",
+    "summary": "Treatment-related changes included a thalamic infarction and parietal injury. Rehabilitation covered postoperative days 5-32, using bilateral tasks, left-hand guidance, verbal cues and relaxation. Right-hand STEF scores rose from 5 to 74, below the preoperative 97. The hand could assist with holding a plate or paper.",
+    "why_it_matters": "Assessment can distinguish weakness, involuntary grasping and impaired skilled-action control.",
+    "evidence_level": "Single adult case report; uncontrolled rehabilitation observations",
+    "relevance_score": 8,
+    "limitation": "Apraxia persisted; restored callosal function was not demonstrated. Natural recovery from postoperative swelling or inflammation could contribute. No controlled efficacy or pediatric evidence. Expands a 2017 conference presentation, not an independent cohort.",
+    "date_note": "Background research: published June 30, 2021; J-STAGE release June 30, 2022. Publisher lists a July 5, 2024 correction.",
+    "verified_on": "2026-12-18"
   }
 ]

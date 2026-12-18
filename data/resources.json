@@ -3003,5 +3003,73 @@
       "https://www.sanfordhealth.org/doctors/tanya-harlow",
       "https://www.sanfordhealth.org/locations/sanford-brain-and-spine-center-fargo"
     ]
+  },
+  {
+    "id": "anchorage-neurosurgical-tumor-spasticity-assessment",
+    "name": "Anchorage Neurosurgical Associates: Tumor and Spasticity Assessment",
+    "kind": "Care program",
+    "location": "Anchorage, Alaska, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Spine tumor",
+      "Trauma",
+      "Disease"
+    ],
+    "focus": "Neurosurgical tumor, spine, peripheral nerve and spasticity assessment.",
+    "why_relevant": "The institutional specialties page lists adult and pediatric brain tumors, trauma, spasticity, spine tumors and peripheral nerve disorders. Services include intrathecal baclofen pumps, brain tumor surgery and ulnar nerve decompression. The published referral form requests records and imaging for physician review before an appointment decision.",
+    "url": "https://www.akneurosurgery.com/specialties-services",
+    "phone": "907-258-6999",
+    "search_terms": "Anchorage Alaska brain tumor spine tumor hand arm weakness clenching spasticity baclofen pump peripheral nerve ulnar compression accident trauma assessment",
+    "caution": "Potential assessment route, not confirmed acceptance of tumor-related hand dysfunction or a particular patient. Adult/pediatric brain tumor categories are explicit; exact ages and age eligibility for each other service require confirmation. Hand rehabilitation, dystonia expertise, brachial plexus reconstruction and amputation care are not verified. After an accident, establish the injury location rather than assuming a peripheral nerve injury. The referral form states no Federal workers' compensation patients and no motor-vehicle-accident claim billing; confirm current insurance rules. Published phone not tested; nobody contacted.",
+    "verified_on": "2026-12-18",
+    "source_urls": [
+      "https://www.akneurosurgery.com/specialties-services",
+      "https://www.akneurosurgery.com/_files/ugd/4d7fd5_2a559c1659c74f09b36d699dad6a8487.pdf"
+    ]
+  },
+  {
+    "id": "providence-alaska-outpatient-hand-balance-rehabilitation",
+    "name": "Providence Alaska Medical Center: Hand, Motor Skills and Balance Therapy",
+    "kind": "Care program",
+    "location": "Anchorage, Alaska, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg",
+      "Eye"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Outpatient hand therapy, fine/gross motor skills, balance and cognitive rehabilitation.",
+    "why_relevant": "The official program page explicitly serves adults and children. Occupational therapy includes hand therapy, fine/gross motor skills, visual-motor/perception skills and daily activities. Physical therapy includes vestibular/balance rehabilitation; speech therapy includes cognitive rehabilitation. The program publishes a phone and email and offers help obtaining a doctor's referral.",
+    "url": "https://www.providence.org/locations/ak/alaska-medical-center/physical-occupational-and-speech-therapy",
+    "phone": "907-212-6300",
+    "email": "AlaskaTherapy@providence.org",
+    "search_terms": "Providence Alaska Anchorage brain tumor hand arm dexterity fine motor weakness coordination visual perception balance gait vestibular cognitive occupational therapy rehabilitation accident",
+    "caution": "General functional assessment/therapy route. Brain tumor acceptance, post-accident diagnosis acceptance, spasticity/dystonia treatment and specific neurological expertise are not confirmed by this page. Adult/child service is explicit, but exact age limits and individual eligibility require confirmation. Visual-motor therapy is not a verified neuro-ophthalmology service. Brain, spinal cord and peripheral nerve injuries require different assessment; brachial plexus surgery and amputation services are not verified here. Confirm diagnosis, referral, insurance and availability. Published phone/email not tested; nobody contacted.",
+    "verified_on": "2026-12-18",
+    "source_urls": [
+      "https://www.providence.org/locations/ak/alaska-medical-center/physical-occupational-and-speech-therapy"
+    ]
   }
 ]
