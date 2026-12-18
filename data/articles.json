@@ -7964,5 +7964,141 @@
     "limitation": "Reuses clinical-care and observational-study questionnaire records. Only questionnaire completers were included; some cutoffs were unvalidated. Abstract and main results assign different AUC values to energy versus emotions, so category-specific AUC claims are withheld. No hand-recovery treatment or pediatric benefit was tested.",
     "date_note": "Published December 9, 2026. Publisher date and accepted manuscript checked December 17.",
     "verified_on": "2026-12-17"
+  },
+  {
+    "id": "uc-vr-cognitive-training-low-grade-glioma-nct07313709-2026",
+    "title": "Recruiting trial: home virtual reality brain training for adult low-grade glioma survivors",
+    "source": "University of Cincinnati (ClinicalTrials.gov)",
+    "url": "https://clinicaltrials.gov/study/NCT07313709",
+    "date_published": "2026-12-07",
+    "date_added": "2026-12-18",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "The University of Cincinnati is recruiting 40 adults who survived a low-grade glioma to test a home-based virtual reality brain-training game against paper word-search puzzles. Participants use the preloaded VR headset or complete puzzles once a day, six days a week, for four weeks at home. Researchers are checking whether people can comfortably stick with the VR program and whether it helps memory, attention, processing speed, and planning. Because it is completely non-surgical and done at home, it could point to an accessible way for brain tumor survivors to work on lingering thinking problems after treatment.",
+    "summary": "This randomized pilot trial (NCT07313709) at the University of Cincinnati Medical Center compares Virtual Reality-Cognitive Rehab Training (VR-CRT) on a preloaded headset against an active control of daily paper word-search puzzles over four weeks (six days per week at home). Primary outcomes are feasibility (more than 80% of the 20 VR participants completing the four-week program), acceptability on the Senior Technology Acceptance Model, and changes from baseline to four weeks on three cognitive tests: the Hopkins Verbal Learning Test, Controlled Oral Word Association, and Trail Making A-B. The trial is recruiting adults aged 18 and older with low-grade glioma and mild cognitive impairment (MoCA score 18 to 25) who finished all tumor treatments between 30 days and 24 months ago.",
+    "why_it_matters": "Tests a non-surgical, home-based virtual reality rehabilitation program specifically designed for adult low-grade glioma survivors.",
+    "evidence_level": "Recruiting single-center randomized feasibility and pilot trial (estimated 40 participants); no results yet.",
+    "limitation": "Single site in Ohio; limited to adults within 30 days to 24 months of completing low-grade glioma treatment; excludes people with motion sickness, severe vision loss, or implanted devices such as pacemakers or cochlear implants.",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07313709",
+    "trial_status": {
+      "status": "Recruiting",
+      "phase": "Not Applicable (behavioral/device pilot)",
+      "location": "University of Cincinnati Medical Center, Cincinnati, Ohio, USA",
+      "key_eligibility": "Adults 18+ who are low-grade glioma survivors (brain tumor damage specifically required), 30 days to 24 months past last tumor treatment, with mild cognitive impairment (MoCA 18-25). Excludes motion sickness, severe vision impairment, or certain medical devices."
+    },
+    "date_note": "First posted January 2, 2026; record last updated December 7, 2026.",
+    "verified_on": "2026-12-18",
+    "relevance_score": 9,
+    "relevance_reason": "Recruiting non-surgical VR rehabilitation trial specifically for adult low-grade glioma survivors."
+  },
+  {
+    "id": "ntms-motor-mapping-corticospinal-tract-brain-tumors-2026",
+    "title": "Painless magnetic brain mapping found weakened hand-nerve signals on both sides of the brain in people with motor-area brain tumors",
+    "source": "Brain Sciences",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604528/",
+    "doi": "10.3390/brainsci16090986",
+    "date_published": "2026-09-17",
+    "date_added": "2026-12-18",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Hand",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain",
+      "Arm"
+    ],
+    "quick_read": "Researchers used painless, noninvasive magnetic pulses on the scalp (navigated TMS) along with specialized MRI fiber tracking to measure the nerve pathway from the brain to a hand muscle in 18 adults with brain tumors near motor areas and 20 healthy volunteers. Compared with healthy adults, the tumor patients had weaker grip strength, smaller hand-muscle electrical responses, and smaller motor maps. Surprisingly, reduced grip strength, weaker hand-nerve output, and altered nerve-tract measurements also showed up on the side of the brain without the tumor. This suggests brain tumors can affect motor networks across both sides of the brain, which matters when doctors use noninvasive mapping to plan care and track hand recovery.",
+    "summary": "Eighteen patients with motor-eloquent brain tumors and 20 healthy volunteers underwent navigated transcranial magnetic stimulation (nTMS) mapping of the first dorsal interosseous hand muscle at 110% of resting motor threshold, with nTMS-seeded diffusion tensor imaging (DTI) tractography of the corticospinal tract available in 13 patients and 13 controls. Patients showed lower grip strength, lower maximum hand motor-evoked potential (MEP) amplitude, smaller motor map volume, and greater dispersion of the amplitude-weighted motor map center than healthy controls, even though resting motor threshold did not differ significantly. Notably, the hemisphere contralateral to the tumor also differed from healthy controls in grip strength, maximum MEP amplitude, reconstructed corticospinal tract fiber length, and mean axial diffusivity, with no significant difference between the two patient hemispheres. The authors conclude that comparing against healthy controls reveals bilateral motor-network effects missed by side-to-side comparisons alone.",
+    "why_it_matters": "Shows how noninvasive magnetic stimulation and MRI tractography can reveal hidden bilateral hand-pathway weakness in brain tumor patients without surgery.",
+    "evidence_level": "Cross-sectional human observational study (18 brain tumor patients and 20 healthy controls; DTI in 13 per group).",
+    "limitation": "Small sample size and cross-sectional design; it assessed mapping and pathway function rather than testing a rehabilitation treatment, and bilateral changes may partly reflect general patient factors rather than direct tract injury.",
+    "date_note": "Published September 17, 2026; older than a few weeks but not yet on the site.",
+    "verified_on": "2026-12-18",
+    "relevance_score": 8,
+    "relevance_reason": "Noninvasive nTMS and corticospinal tract study of hand motor function in brain tumor patients."
+  },
+  {
+    "id": "vr-guided-balance-rehab-pontine-cerebellar-ataxia-case-2026",
+    "title": "Two weeks of virtual reality balance training further improved severe ataxia after a brainstem and cerebellar stroke",
+    "source": "Archives of Rehabilitation Research and Clinical Translation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874685/",
+    "doi": "10.1016/j.arrct.2026.100697",
+    "date_published": "2026-08-22",
+    "date_added": "2026-12-18",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Leg",
+      "cause": "Stroke",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Damage to the pons in the brainstem and the cerebellum can leave people with severe ataxia, causing unsteady balance and trunk swaying when sitting, standing, or walking. In this case report, a man in his 70s improved during eight weeks of standard physical therapy after a pontine and cerebellar stroke, but he still had significant trunk sway. Adding two weeks of daily 20-minute virtual reality-guided balance training led to further gains on standard ataxia and balance tests as well as objective force-plate sway measurements. Although this is a single stroke case rather than a brain tumor study, it shows how short, non-surgical VR balance training can build on standard physical therapy for brainstem-and-cerebellar coordination problems.",
+    "summary": "A man in his 70s developed severe ataxia and balance impairment after a right pontine and cerebellar infarction, with admission scores of 81 on the Functional Independence Measure (FIM), 25.5 on the Scale for the Assessment and Rating of Ataxia (SARA), and 9 on the Berg Balance Scale (BBS). After eight weeks of conventional physiotherapy, scores improved to FIM 102, SARA 19, and BBS 23, but trunk sway persisted during sitting, standing, and walking. Adding two weeks of virtual reality-guided rehabilitation (one 20-minute session per day) further improved SARA from 19 to 16 and BBS from 23 to 28. Stabilometry before and after VR training showed reduced total path length and outer peripheral sway area with both eyes open and eyes closed.",
+    "why_it_matters": "Demonstrates measurable extra balance gains from non-surgical VR-guided therapy added after standard physiotherapy in brainstem-and-cerebellar lesional ataxia.",
+    "evidence_level": "Single-patient case report with standardized clinical scales (SARA, BBS) and objective stabilometry.",
+    "limitation": "One patient whose ataxia followed a stroke rather than a tumor; no control group, so natural late recovery or continued therapy time could also have contributed.",
+    "date_note": "Published online August 22, 2026 (December 2026 issue); cause is stroke, included as a non-surgical lesional brainstem/cerebellar ataxia rehab case.",
+    "verified_on": "2026-12-18",
+    "relevance_score": 8,
+    "relevance_reason": "Non-surgical VR-guided balance rehab improving objective sway and SARA/BBS in pontine and cerebellar lesional ataxia."
+  },
+  {
+    "id": "brain-tumor-neurocognitive-complications-review-2026",
+    "title": "2026 review of brain tumor thinking and memory problems highlights cognitive rehab, lifestyle care, and gentler targeted drugs",
+    "source": "Current Neurology and Neuroscience Reports",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203373/",
+    "doi": "10.1007/s11910-026-01554-7",
+    "date_published": "2026-12-17",
+    "date_added": "2026-12-18",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "A new December 2026 review examines why adults with brain tumors often face lasting problems with memory, attention, and thinking, and what non-surgical steps can help. The authors explain that tumor location, inflammation, blood-vessel changes, myelin damage, seizures, and treatments all interact to injure brain networks. They emphasize testing thinking skills early and tracking them over time, while using cognitive rehabilitation, lifestyle steps, medication adjustments, and brain-sparing radiation to protect function. They also note that in an exploratory analysis of the INDIGO trial for IDH-mutant glioma, the targeted drug vorasidenib showed cognitive outcomes comparable to placebo, whereas multimodal radiation-based treatment was linked with cognitive decline within one year.",
+    "summary": "This narrative review covers clinical features, mechanisms, assessment, and management of neurocognitive dysfunction in adults with diffuse glioma, primary CNS lymphoma, and brain metastases. Mechanisms of treatment-related brain injury include neuroinflammation, vascular and blood-brain barrier dysfunction, impaired neurogenesis, myelin damage, synaptic injury, and cellular senescence. The authors recommend baseline neuropsychological assessment when feasible and serial testing at treatment milestones. Management options highlighted include cognitive-sparing radiation, medication optimization, cognitive rehabilitation, and lifestyle interventions, while pharmacologic, immune, and regenerative therapies remain investigational. The review contrasts cognitive decline seen within one year of multimodal radiation-based treatment in IDH-mutant glioma with comparable cognitive outcomes between vorasidenib and placebo in an exploratory INDIGO trial analysis.",
+    "why_it_matters": "Provides an up-to-date clinical roadmap of non-surgical supportive care, cognitive rehabilitation, and neuroprotective strategies for adults living with brain tumors.",
+    "evidence_level": "Peer-reviewed narrative clinical review.",
+    "limitation": "Narrative review without a meta-analysis; focuses on adults and notes that dedicated regenerative and drug therapies for brain-tumor cognitive recovery remain investigational.",
+    "verified_on": "2026-12-18",
+    "relevance_score": 7,
+    "relevance_reason": "Brand-new December 2026 review of brain tumor neurological complications and non-surgical rehabilitation/supportive strategies."
+  },
+  {
+    "id": "sodium-thiosulfate-cisplatin-hearing-medulloblastoma-2026",
+    "title": "Low-cost nerve-protecting drug sodium thiosulfate linked with less chemotherapy hearing loss in children with medulloblastoma",
+    "source": "Neuro-Oncology Advances",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862987/",
+    "doi": "10.1093/noajnl/vdag281",
+    "date_published": "2026-11-30",
+    "date_added": "2026-12-18",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "quick_read": "Cisplatin chemotherapy helps treat medulloblastoma, a brain tumor, but it frequently damages the inner ear and hearing nerve in children. Researchers at Aga Khan University Hospital reviewed records of 33 children treated between 2014 and 2024, comparing 16 who got cisplatin alone with 17 who also received sodium thiosulfate, an inexpensive protective drug. Recorded hearing loss was 5.9% (1 of 17) with sodium thiosulfate versus 31.3% (5 of 16) without it, and tumor progression-free survival did not differ significantly between groups. Because the study was small and the difference did not reach statistical significance, larger prospective studies with full hearing tests are still needed, but the results are encouraging.",
+    "summary": "This retrospective cohort study evaluated sodium thiosulfate (STS) for preventing cisplatin-associated ototoxicity in 33 children aged 0 to 18 years with medulloblastoma treated between 2014 and 2024 (16 pre-STS controls receiving cisplatin alone; 17 receiving cisplatin plus STS). Cisplatin-associated hearing loss occurred in 5 of 16 (31.25%) pre-STS patients compared with 1 of 17 (5.88%) STS patients, a lower observed rate that did not reach statistical significance (Fisher's exact p = 0.085). Tumor progression or relapse occurred in 5 pre-STS patients and 2 STS patients, with no statistically significant difference in progression-free survival (log-rank p = 0.675; unadjusted HR 0.70, 95% CI 0.13 to 3.72). STS was generally well tolerated.",
+    "why_it_matters": "Adds real-world brain tumor evidence for an affordable, non-surgical drug aimed at preventing permanent chemotherapy-related hearing nerve damage.",
+    "evidence_level": "Single-center retrospective cohort study with historical controls (33 pediatric patients).",
+    "limitation": "Small retrospective sample; hearing-loss difference was not statistically significant (p = 0.085), audiometric testing was incomplete, and follow-up was limited.",
+    "verified_on": "2026-12-18",
+    "relevance_score": 7,
+    "relevance_reason": "Recent brain tumor study of a non-surgical drug protecting against cisplatin-related hearing/nerve injury."
   }
 ]
