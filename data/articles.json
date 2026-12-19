@@ -7074,13 +7074,13 @@
   },
   {
     "id": "pmr-spinal-ependymoma-paraplegia-rehab-case-2026",
-    "title": "Case report: six months of rehab helped a young woman with paralysis from an aggressive spinal tumor gain independence",
+    "title": "Adult spinal-tumor case: independence scores improved during rehabilitation despite complete paraplegia",
     "source": "Cureus",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13840077/",
     "doi": "10.7759/cureus.119164",
     "date_published": "2026-11-05",
     "date_added": "2026-12-08",
-    "category": "Brain Tumor Recovery",
+    "category": "Spinal Cord & Nerve Roots",
     "tags": {
       "body_area": "Spine",
       "cause": "Spine tumor",
@@ -7090,17 +7090,19 @@
     "related_body_areas": [
       "Leg"
     ],
-    "quick_read": "This report describes a 23-year-old woman with an aggressive spinal cord tumor (ependymoma) who was left with complete leg paralysis, stiff legs, and bladder and bowel problems after surgery and radiation. A rehab team treated her stiffness with medicine, gave her physiotherapy, and fitted her with assistive equipment. After six months her scores for independence in daily life and her own rating of her health had improved. It is one person, so it cannot prove what rehab will do for others, but it shows that rehab can still add real function even when the tumor itself is serious.",
-    "summary": "Single case of a 23-year-old woman with multifocal MYCN-amplified high-grade (CNS WHO grade 3) spinal ependymoma at the cervicomedullary junction and T10 to T12. After partial resection and craniospinal radiotherapy she had complete paraplegia (AIS A), lower-limb spasticity and neurogenic bladder and bowel. A multimodal PM&R program included pharmacological spasticity management, physiotherapy and assistive devices. At six months SCIM III rose from 18 to 32, FIM from 54 to 66 and EQ VAS from 30 to 50, without documented secondary complications.",
-    "why_it_matters": "Supports offering structured rehab and spasticity care to people with tumor-related paralysis, not only to those with a good prognosis.",
+    "quick_read": "One adult with spinal ependymoma had complete leg paralysis when rehabilitation was assessed six days after surgery. Rehabilitation continued alongside cancer care. At six months, independence and self-rated health scores were higher. This does not establish restored walking or prove which part of care caused the gains.",
+    "summary": "After partial tumor removal, the patient received craniospinal radiation, completed about two months later. At six months after surgery, SCIM III increased from 18 to 32, FIM from 54 to 66, and self-rated health from 30 to 50. Assistive devices, therapy and symptom management formed a combined program.",
+    "why_it_matters": "Illustrates rehabilitation goals involving daily activities and symptom relief alongside tumor treatment.",
     "relevance_score": 6,
     "relevance_reason": "Spine tumor, non-surgical rehab and spasticity care; single case report.",
-    "evidence_level": "Case report (n = 1)",
-    "verified_on": "2026-12-08"
+    "evidence_level": "Single adult spinal ependymoma case report; six-month follow-up",
+    "verified_on": "2026-12-19",
+    "limitation": "One uncontrolled case cannot establish effectiveness, optimal treatment or lasting safety. No documented secondary complications over six months does not exclude future harms. Independence gains do not establish reversal of spinal-cord injury. This adult spinal-tumor case is not pediatric, brain-tumor or stroke recovery evidence.",
+    "date_note": "Published November 5, 2026; complete publisher PDF checked December 19. Baseline assessment preceded completion of radiation."
   },
   {
     "id": "stereotactic-radiation-glioma-function-qol-meta-analysis-2026",
-    "title": "Review of 19 studies: most people with glioma kept their day-to-day function after focused stereotactic radiation",
+    "title": "Glioma radiation review: functional outcomes do not establish superiority or freedom from harm",
     "source": "Neurosurgical Review",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812152/",
     "doi": "10.1007/s10143-026-04615-0",
@@ -7113,13 +7115,15 @@
       "approach": "Review",
       "stage": "Review"
     },
-    "quick_read": "Stereotactic radiation aims many precise beams at a brain tumor from outside the head, with no cut. This review pooled 19 studies to see whether people with glioma kept their ability to manage daily life afterward. Most did, especially after single-session radiosurgery, while people treated for a returning tumor more often declined. The authors say few studies measured quality of life carefully, so the picture is incomplete, but it suggests this non-incision treatment usually does not take away function.",
-    "summary": "Systematic review and meta-analysis (PRISMA) of 19 studies (21 arms) reporting standardized functional or HRQoL outcomes after stereotactic radiosurgery (SRS) or stereotactic radiotherapy (SRT) for newly diagnosed or recurrent glioma. Karnofsky Performance Status was the main outcome; multidimensional HRQoL tools were rarely and inconsistently used. Pooled preserved functional status was 86.4% (95% CI 71.4 to 94.2%) after SRS and 57.7% (95% CI 32.3 to 79.6%) after SRT. Functional decline was more common in recurrent than newly diagnosed cohorts (29.0% vs 15.8%). The authors caution that patient selection differs between groups and call for standardized long-term HRQoL measurement.",
-    "why_it_matters": "Helps people weigh focused radiation, a non-incision option, by its effect on everyday function, not only tumor control.",
+    "quick_read": "This review describes function after focused radiation for glioma. Most studies used a broad independence rating, rather than detailed patient-reported quality of life. Differences between patient groups prevent a reliable conclusion that one radiation approach better preserves function.",
+    "summary": "Nineteen studies contributed 21 arms, but pooled binary preservation estimates used seven radiosurgery arms and two fractionated-radiotherapy arms: 86.4% and 57.7%, respectively. The latter groups more often had recurrent disease and larger targets. Detailed quality-of-life outcomes could not be pooled.",
+    "why_it_matters": "Helps frame questions about function and quality of life when discussing radiation options.",
     "relevance_score": 5,
     "relevance_reason": "Brain tumor, non-surgical radiation, function outcomes; mostly KPS and heterogeneous studies.",
-    "evidence_level": "Peer-reviewed systematic review and meta-analysis (19 studies)",
-    "verified_on": "2026-12-08"
+    "evidence_level": "Systematic review/meta-analysis of 19 studies; predominantly retrospective evidence",
+    "verified_on": "2026-12-19",
+    "limitation": "Mostly retrospective evidence with moderate/serious bias and substantial heterogeneity. These associations cannot show treatment superiority, individual chances or absence of radiation harm. A broad performance score does not establish nerve repair. Exclusively pediatric studies were excluded; mixed-age reports do not establish separate pediatric benefit.",
+    "date_note": "Published November 26, 2026; publisher full text checked December 19. Abstract and results use conflicting p-value inequality signs; superiority was not inferred."
   },
   {
     "id": "communication-disorder-children-brain-tumour-predictors-2026",
