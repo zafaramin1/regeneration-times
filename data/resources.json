@@ -3071,5 +3071,52 @@
     "source_urls": [
       "https://www.providence.org/locations/ak/alaska-medical-center/physical-occupational-and-speech-therapy"
     ]
+  },
+  {
+    "id": "renown-reno-neurorehabilitation-spasticity-assessment",
+    "name": "Renown Reno: Neuro-Rehabilitation and Spasticity Assessment",
+    "kind": "Care program",
+    "location": "Reno, Nevada, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease"
+    ],
+    "focus": "Spasticity, neuropathic symptoms and neurological functional assessment, with separate amputee care.",
+    "why_relevant": "Renown's physiatry page lists brain injury, spinal cord injury, stroke and amputees, and discusses spasticity affecting walking and daily activities. The clinic page confirms medical spasticity management, neuropathic pain, traumatic/non-traumatic brain and spinal cord injury follow-up, and prosthetic/orthotic equipment management. Ask a primary care clinician for a referral to the neuro-rehabilitation clinic.",
+    "url": "https://www.renown.org/Health-Services/Neurosciences/Physiatry",
+    "phone": "775-982-3608",
+    "contacts": [
+      {
+        "name": "Renown Physiatry Neuro-Rehabilitation information",
+        "phone": "775-982-3608",
+        "role": "Program information number published on physiatry page",
+        "source_url": "https://www.renown.org/Health-Services/Neurosciences/Physiatry"
+      },
+      {
+        "name": "Renown Medical Group Physical Medicine and Rehabilitation",
+        "phone": "775-982-3500",
+        "role": "Clinic phone; 1495 Mill Street, Reno",
+        "source_url": "https://www.renown.org/locations/renown-medical-group-physical-medicine-and-rehabilitation"
+      }
+    ],
+    "search_terms": "Renown Reno Nevada hand arm weakness clenching spasticity sensory tingling numbness neuropathic pain gait brain tumor brain injury spinal cord accident trauma amputee limb loss prosthetics rehabilitation assessment",
+    "caution": "General neurological assessment route, not confirmed acceptance of brain tumors or tumor-related hand dysfunction. Age eligibility is unstated; confirm age, diagnosis, referral, insurance and availability. Hand-specific therapy, dystonia expertise, brachial plexus/peripheral nerve reconstruction and neuro-ophthalmology are not verified. After an accident, distinguish brain, spinal cord and peripheral nerve injury from actual limb loss; this program lists a separate amputee route. Published contacts were not tested; nobody contacted.",
+    "verified_on": "2026-12-19",
+    "source_urls": [
+      "https://www.renown.org/Health-Services/Neurosciences/Physiatry",
+      "https://www.renown.org/locations/renown-medical-group-physical-medicine-and-rehabilitation"
+    ]
   }
 ]

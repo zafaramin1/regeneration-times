@@ -8262,5 +8262,33 @@
     "verified_on": "2026-12-19",
     "relevance_score": 7,
     "relevance_reason": "2026 scoping review of non-surgical patient-and-caregiver exercise rehabilitation in primary brain tumors."
+  },
+  {
+    "id": "keio-stepwise-hand-rehabilitation-childhood-germinoma-case-2020",
+    "title": "Hand use increased with staged rehabilitation years after childhood germinoma: one long-term case",
+    "source": "The Japanese Journal of Rehabilitation Medicine (Keio University)",
+    "url": "https://www.jstage.jst.go.jp/article/jjrmc/57/11/57_19023/_article/-char/en",
+    "doi": "10.2490/jjrmc.19023",
+    "date_published": "2020-09-04",
+    "date_added": "2026-12-19",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm"
+    ],
+    "quick_read": "One childhood germinoma survivor received assisted electrical stimulation with occupational therapy at 14, then modified constraint-induced therapy at 20. Hand use and some two-handed typing improved. Later gains persisted at three months. This background case cannot establish treatment efficacy.",
+    "summary": "The case history describes chemotherapy/radiotherapy after diagnosis at 10. Fugl-Meyer upper-limb scores rose from 41 to 53 after the adolescent intervention. Six years later, the adult intervention changed scores only from 56 to 58; SIAS motor ratings were unchanged. Self-reported hand-use scores rose from 1.6 to 2.9, reaching 3.0 at follow-up.",
+    "why_it_matters": "Skilled daily hand use and impairment scores can change differently.",
+    "evidence_level": "Single case followed from adolescence into adulthood; uncontrolled observations",
+    "relevance_score": 8,
+    "limitation": "Repeated assessments concern one person. Growth, natural recovery and intervening experiences could contribute. Does not establish which component helped, general effectiveness or complete recovery.",
+    "date_note": "Background research: online September 4, 2020; issue November 18, 2020; final J-STAGE release December 19, 2020.",
+    "verified_on": "2026-12-19"
   }
 ]
