@@ -8132,5 +8132,135 @@
     "limitation": "Apraxia persisted; restored callosal function was not demonstrated. Natural recovery from postoperative swelling or inflammation could contribute. No controlled efficacy or pediatric evidence. Expands a 2017 conference presentation, not an independent cohort.",
     "date_note": "Background research: published June 30, 2021; J-STAGE release June 30, 2022. Publisher lists a July 5, 2024 correction.",
     "verified_on": "2026-12-18"
+  },
+  {
+    "id": "utsw-foot-orthoses-gait-cerebellar-ataxia-nct07720700-2026",
+    "title": "Recruiting trial in Dallas: custom and off-the-shelf foot orthoses for walking and balance in adults with cerebellar ataxia",
+    "source": "ClinicalTrials.gov (UT Southwestern Medical Center)",
+    "url": "https://clinicaltrials.gov/study/NCT07720700",
+    "date_published": "2026-07-22",
+    "date_added": "2026-12-19",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Leg",
+      "cause": "Any cause",
+      "approach": "Device",
+      "stage": "Recruiting trial"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "UT Southwestern Medical Center in Dallas is recruiting 20 adults with cerebellar ataxia to test whether wearable foot and ankle supports improve walking and balance. Participants try either a custom ankle-foot brace (supramalleolar orthosis) or an off-the-shelf carbon fiber shoe insert at home and have their walking measured on a pressure-sensing walkway. Both devices are non-surgical and aim to add ankle stability and sensory feedback from the foot. For people with balance and walking trouble from cerebellar damage, including tumor-related ataxia, this study may help clarify which type of brace is worth prescribing.",
+    "summary": "This interventional trial (NCT07720700) at UT Southwestern Medical Center plans to enroll 20 adults aged 18 and older with physician-diagnosed cerebellar ataxia. Participants are assigned to wear either custom supramalleolar orthoses or off-the-shelf carbon fiber shoe inserts at home on a tracked wearing schedule, with gait and balance evaluated on a Zeno Walkway. The study started November 21, 2025, and was last updated on ClinicalTrials.gov on July 22, 2026.",
+    "why_it_matters": "Tests practical, non-surgical wearable braces specifically for cerebellar ataxia walking and balance, with eligibility criteria that do not exclude tumor-related cerebellar ataxia.",
+    "evidence_level": "Recruiting single-center interventional device trial (estimated enrollment: 20 adults).",
+    "limitation": "Small single-center trial with no published results yet; requires ability to walk 16 feet with assistance and without assistive devices, and excludes faster unassisted walkers (100 cm/sec or higher).",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07720700",
+    "trial_status": {
+      "status": "Recruiting",
+      "phase": "Not Applicable (Device)",
+      "location": "UT Southwestern Medical Center, Dallas, Texas, USA",
+      "key_eligibility": "Adults 18 years and older with physician-diagnosed cerebellar ataxia who can walk 16 feet with assistance and without assistive devices (unassisted gait velocity under 100 cm/sec). Tumor-related cerebellar ataxia is not excluded; excludes orthopedic conditions affecting walking or unhealed foot wounds."
+    },
+    "verified_on": "2026-12-19",
+    "relevance_score": 9,
+    "relevance_reason": "Recruiting US non-surgical wearable orthosis trial for adult cerebellar ataxia gait and balance, open to acquired/tumor-related cerebellar ataxia."
+  },
+  {
+    "id": "brain-tumor-dysphagia-multimodal-rehab-rct-2026",
+    "title": "Randomized trial of 120 brain tumor patients: personalized swallowing therapy and family-assisted rehab outperformed standard care",
+    "source": "Supportive Care in Cancer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42720801/",
+    "doi": "10.1007/s00520-026-11203-x",
+    "date_published": "2026-09-10",
+    "date_added": "2026-12-19",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "Swallowing trouble (dysphagia) is a common nerve-related complication of brain tumors that can affect nutrition, safety, and daily comfort. In a randomized controlled trial of 120 hospitalized brain tumor patients with swallowing difficulty, half received standard nursing care and half received a structured nurse-led multimodal rehabilitation program. The program combined personalized swallowing exercises, nutrition support, psychological care, and family-assisted practice adjusted by nurses, therapists, and dietitians. Both groups improved over time, but patients in the multimodal rehab group had significantly better swallowing scores and quality-of-life gains than those receiving standard care.",
+    "summary": "This randomized controlled trial enrolled 120 patients with brain tumors and dysphagia between January and May 2024, assigning 60 to conventional nursing care and 60 to a nurse-led multimodal rehabilitation program combining individualized swallowing training, nutritional support, psychological care, and family-participatory rehabilitation. While both groups improved over time, the intervention group achieved significantly greater gains on the Kubota drinking test, Saito's swallowing function grading, and quality-of-life scores compared with controls (p < 0.05).",
+    "why_it_matters": "Provides randomized trial evidence that structured, non-surgical, family-involved swallowing rehabilitation improves functional recovery and quality of life in people with brain tumors.",
+    "evidence_level": "Single-center randomized controlled trial (120 brain tumor patients with dysphagia).",
+    "limitation": "Single-center study; long-term durability after discharge and specific tumor-location subgroup results are not detailed in the abstract.",
+    "verified_on": "2026-12-19",
+    "relevance_score": 8,
+    "relevance_reason": "Recent 2026 randomized controlled trial of non-surgical multimodal rehabilitation in 120 brain tumor patients."
+  },
+  {
+    "id": "tele-cognitive-rehab-adult-lower-grade-glioma-pilot-2026",
+    "title": "Remote Goal Management Training was feasible and linked with working-memory gains in adults with lower-grade glioma",
+    "source": "Neuro-Oncology Practice",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965652/",
+    "doi": "10.1093/nop/npaf073",
+    "date_published": "2026-02-01",
+    "date_added": "2026-12-19",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "date_note": "Published electronically July 29, 2025; February 2026 journal issue.",
+    "quick_read": "Adults living with lower-grade gliomas (grades 1 to 3) often face lasting memory and thinking difficulties long after treatment. Researchers ran a prospective pilot study enrolling 33 adults with stable lower-grade glioma to test three remote cognitive rehab options over three months: one-on-one Goal Management Training (GMT), an app called ReMind, or text-message prompts. Eighty-two percent of the GMT group completed at least 80% of the program with high satisfaction, and 26% showed measurable working-memory improvement after treatment, while the app and texting arms had lower adherence or satisfaction. The findings support further testing of coached, remote cognitive rehab for people living with lower-grade brain tumors.",
+    "summary": "This interim prospective pilot study enrolled 33 adults (median age 46.8 years, median 64.8 months from diagnosis; 55% astrocytoma) with stable grade 1 to 3 lower-grade glioma and objective cognitive impairment. Participants received 3 months of individual tele-delivered Goal Management Training (n = 17), app-based ReMind (n = 8), or texting (n = 8). Adequate protocol completion (at least 80% completed) was reached by 82% in GMT and 100% in texting, versus 33% (retraining) and 50% (compensation) in ReMind; satisfaction met criteria for GMT (mean 6.75/7) and ReMind (4.5/5) but not texting (4.5/7). Working memory improved from baseline to post-intervention in 26% of the GMT group (p = 0.02).",
+    "why_it_matters": "Shows that coached remote rehabilitation is practical and well-liked for adults living years after lower-grade glioma diagnosis, including grade 1 to 3 astrocytomas.",
+    "evidence_level": "Prospective interim pilot feasibility study (33 adults with lower-grade glioma).",
+    "limitation": "Small interim pilot sample without a no-treatment control group; 76% of participants had prior radiotherapy, and larger randomized trials are needed to confirm efficacy.",
+    "verified_on": "2026-12-19",
+    "relevance_score": 8,
+    "relevance_reason": "Non-surgical remote rehabilitation pilot specifically in adults with grade 1-3 lower-grade gliomas (including astrocytoma)."
+  },
+  {
+    "id": "exercise-sleep-fatigue-primary-brain-tumors-systematic-review-2026",
+    "title": "Systematic review of 15 brain tumor exercise studies: combined aerobic and strength training eased fatigue and aerobic exercise improved sleep",
+    "source": "NeuroSci",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821631/",
+    "doi": "10.3390/neurosci7010014",
+    "date_published": "2026-01-15",
+    "date_added": "2026-12-19",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Fatigue and poor sleep are among the hardest daily symptoms for people with primary brain tumors, yet exercise guidance has lagged behind other cancers. This 2026 systematic review pooled 15 intervention studies covering 448 participants, mostly with glioma, to compare different types of physical exercise. While results across all exercise types mixed together were uneven, pooling trials of combined aerobic and resistance training showed a statistically significant reduction in fatigue, and aerobic exercise significantly improved sleep quality. Yoga and Pilates also showed encouraging signs, though larger controlled trials are still needed to tailor programs to each person's abilities.",
+    "summary": "This systematic review and meta-analysis evaluated 15 randomized and non-randomized exercise intervention studies involving 448 participants with primary CNS tumors (predominantly glioma, plus single reports in meningioma and pituitary adenoma). Overall pooled effects of mixed exercise modalities on glioma fatigue were not statistically significant, but meta-analysis of combined aerobic and resistance training showed a significant reduction in fatigue (SMD = 0.866, p = 0.03), and aerobic exercise improved sleep in glioma patients (SMD = 1.14, p = 0.02). Yoga and Pilates were also linked with fatigue and sleep improvements in smaller studies.",
+    "why_it_matters": "Helps patients and rehab teams choose specific non-surgical exercise types (combined aerobic plus strength training for fatigue, aerobic exercise for sleep) backed by pooled brain tumor data.",
+    "evidence_level": "Systematic review and meta-analysis of 15 studies (448 primary brain tumor participants).",
+    "limitation": "Included studies were small and varied in exercise type, intensity, and study design; long-term outcomes and individualized dosing still need larger multi-arm trials.",
+    "verified_on": "2026-12-19",
+    "relevance_score": 8,
+    "relevance_reason": "2026 systematic review and meta-analysis of non-surgical physical exercise rehabilitation in 448 primary brain tumor patients."
+  },
+  {
+    "id": "exercise-oncology-primary-brain-tumor-patient-caregiver-dyad-review-2026",
+    "title": "Scoping review of 8 studies finds joint patient-and-caregiver exercise programs safe and feasible in primary brain tumors",
+    "source": "Current Oncology",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114407/",
+    "doi": "10.3390/curroncol33040193",
+    "date_published": "2026-03-30",
+    "date_added": "2026-12-19",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "People recovering from primary brain tumors often rely heavily on family caregivers, who face high fatigue and stress of their own. This 2026 scoping review screened 1,126 records and analyzed 8 studies of exercise programs designed for brain tumor patients and their caregivers to do together, including yoga, aerobic and resistance training, and videoconference-led sessions. Across studies ranging from 5 to 67 pairs, joint exercise programs were safe, practical, and had strong adherence, with early signs of better sleep, less fatigue, improved quality of life, and lower caregiver distress. Larger randomized trials are still needed to prove how well these programs work, but they point to a realistic home-friendly rehab model.",
+    "summary": "This scoping review searched five major databases through December 2025, screening 1,126 records and identifying 8 studies (5 to 67 patient-caregiver dyads each) evaluating exercise interventions for adults with primary malignant brain tumors and their caregivers. Interventions included four yoga-based studies, three aerobic and resistance training studies, and one pilot ski-based program, with videoconference delivery proving effective. Programs were safe and feasible with high adherence and retention, and preliminary outcomes suggested improvements in fatigue, sleep, quality of life, and caregiver distress.",
+    "why_it_matters": "Highlights safe, practical, non-surgical home and video-based exercise models that include family caregivers alongside brain tumor patients.",
+    "evidence_level": "Scoping review of 8 clinical studies (mostly small feasibility and pilot studies, plus ongoing trials).",
+    "limitation": "Evidence is mainly from small single-arm feasibility and pilot studies with limited statistical power; larger randomized trials with objective functional outcomes are still needed.",
+    "verified_on": "2026-12-19",
+    "relevance_score": 7,
+    "relevance_reason": "2026 scoping review of non-surgical patient-and-caregiver exercise rehabilitation in primary brain tumors."
   }
 ]
