@@ -8294,5 +8294,142 @@
     "limitation": "Repeated assessments concern one person. Growth, natural recovery and intervening experiences could contribute. Does not establish which component helped, general effectiveness or complete recovery.",
     "date_note": "Background research: online September 4, 2020; issue November 18, 2020; final J-STAGE release December 19, 2020.",
     "verified_on": "2026-12-19"
+  },
+  {
+    "id": "lifus-neuromodulation-brain-tumor-movement-disorders-nct07417280",
+    "title": "Recruiting trial in Toronto: non-invasive low-intensity focused ultrasound (LIFUS) for movement disorders and brain tumors",
+    "source": "ClinicalTrials.gov (University Health Network, Toronto)",
+    "url": "https://clinicaltrials.gov/study/NCT07417280",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07417280",
+    "date_published": "2026-08-13",
+    "date_added": "2026-12-20",
+    "date_note": "First posted February 18, 2026; last updated August 13, 2026.",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "Researchers at Toronto Western Hospital are recruiting adults for a study of low-intensity focused ultrasound (LIFUS), a non-invasive stimulation method that temporarily adjusts brain activity without cutting or burning tissue. Unlike high-intensity focused ultrasound, which creates a permanent lesion, LIFUS gently nudges targeted brain circuits and is compared here against sham stimulation. The study tracks changes in brain excitability alongside clinical motor measures including tremor amplitude, stiffness, slowness, and fine motor control. Adults ages 18 to 85 with neurological conditions explicitly including brain tumors and movement disorders may qualify, offering an early look at non-surgical deep-brain neuromodulation.",
+    "summary": "This recruiting study at University Health Network (Toronto Western Hospital) plans to enroll an estimated 50 adults (ages 18 to 85) with neurological disorders (explicitly listing epilepsy, brain tumor, and movement disorders) or psychiatric disorders. Participants receive active or sham low-intensity focused ultrasound (LIFUS) to cortical or subcortical brain regions to transiently modulate neural excitability without ablating tissue. Primary outcomes compare Day 1 changes in TMS-evoked motor evoked potentials, local field potentials in participants who have DBS devices, and clinical motor measures including tremor amplitude, bradykinesia, rigidity, and fine motor control.",
+    "why_it_matters": "Tests non-invasive, non-ablative deep-brain neuromodulation in a recruiting trial that explicitly welcomes adults with brain tumors and movement disorders.",
+    "evidence_level": "Recruiting human neuromodulation trial (estimated 50 participants, active vs. sham LIFUS).",
+    "limitation": "Early physiological study measuring Day 1 changes rather than long-term symptom relief; excludes people with stroke history, dementia or MoCA below 22, cardiac pacemakers/ICDs, or metal implants contraindicated in TMS/MRI.",
+    "trial_status": {
+      "status": "Recruiting",
+      "phase": "Not applicable (device neuromodulation study)",
+      "location": "Toronto Western Hospital, University Health Network, Toronto, Canada",
+      "key_eligibility": "Ages 18 to 85; diagnosed with neurological disorders explicitly including brain tumor, movement disorders, or epilepsy. Excludes stroke history, dementia/MoCA < 22, pacemaker/ICD, metal implants contraindicated in TMS/MRI, and pregnancy."
+    },
+    "verified_on": "2026-12-20",
+    "relevance_score": 10,
+    "relevance_reason": "Recruiting 2026 non-surgical, non-ablative LIFUS neuromodulation trial explicitly open to adults with brain tumors and movement disorders, measuring tremor and fine motor control."
+  },
+  {
+    "id": "hype-hiit-exercise-young-adult-brain-tumor-survivors-rct-2026",
+    "title": "HYPE randomized trial protocol: virtually supervised high-intensity interval cycling for young adult brain tumor survivors",
+    "source": "JMIR Research Protocols",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671388/",
+    "doi": "10.2196/88718",
+    "date_published": "2026-10-15",
+    "date_added": "2026-12-20",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "Young adults who survived a childhood brain tumor or live with an IDH-mutant glioma often face lasting drops in physical fitness, daily function, and thinking skills. The HYPE pilot randomized trial is testing whether virtually supervised high-intensity interval training (HIIT) on an indoor bike three times a week for 16 weeks is practical and helpful, compared with a 16-week stretching program. After the supervised phase, participants continue 16 weeks of self-directed exercise so researchers can see whether gains last. While results are still being collected, this is the first trial to test remote HIIT specifically in young adult brain tumor survivors.",
+    "summary": "Published in October 2026, the HYPE pilot randomized controlled trial protocol plans to randomize 30 young adult survivors of pediatric brain tumors and young adults with IDH-mutant gliomas (ages 18 to 45) to virtually supervised HIIT indoor cycling (20 minutes of 60-second high- and low-intensity intervals plus warm-up and cool-down, three times weekly for 16 weeks, followed by 16 weeks self-directed) or a 16-week stretching control. Outcomes include adherence and feasibility, physical fitness and function, cognition, health-related quality of life, and exercise sustainability. Thirteen participants were enrolled as of June 2026, with analysis planned for January 2027.",
+    "why_it_matters": "Addresses a major gap in non-surgical rehabilitation for young adult survivors of childhood brain tumors and lower-grade gliomas using home-based, remotely supervised exercise.",
+    "evidence_level": "Published pilot randomized controlled trial protocol (target 30 participants; 13 enrolled as of June 2026).",
+    "limitation": "Protocol paper only; efficacy and safety results are not yet published (expected fall 2028).",
+    "verified_on": "2026-12-20",
+    "relevance_score": 9,
+    "relevance_reason": "Recent October 2026 randomized trial protocol of non-surgical, virtually supervised exercise rehabilitation specifically for young adult survivors of childhood brain tumors and IDH-mutant gliomas."
+  },
+  {
+    "id": "rtms-rehab-brain-tumor-patient-perceptions-survey-2025",
+    "title": "Brain tumor patient survey on repetitive TMS rehab: 9 of 11 treated patients reported arm and leg movement gains",
+    "source": "Neuro-Oncology Practice",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11798612/",
+    "doi": "10.1093/nop/npae092",
+    "date_published": "2025-02-01",
+    "date_added": "2026-12-20",
+    "date_note": "Sunday back-catalog item: February 2025 journal issue.",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Repetitive transcranial magnetic stimulation (rTMS) uses gentle magnetic pulses outside the skull to help retrain injured brain pathways, and researchers surveyed brain tumor patients and family carers to see how well it is tolerated in practice. Among 21 responses from people who received 7 days of rTMS for severe movement or speech deficits after tumor surgery and their next of kin, 15 reported a positive experience and 9 of 11 treated patients felt improvements in arm and leg strength and purposeful movement. A second group of 24 glioma patients and carers who had not tried rTMS were also supportive, prioritizing motor and cognitive recovery while flagging headaches and seizure risk as main concerns. Together, the findings suggest non-invasive brain stimulation is acceptable to brain tumor survivors and worth studying in larger rehabilitation trials.",
+    "summary": "This two-group survey study evaluated perceptions of repetitive transcranial magnetic stimulation (rTMS) for post-operative brain tumor rehabilitation. Group 1 (21 responses: 11 patients and 10 next of kin) received 7 days of rTMS for severe postoperative motor or language deficits; 15 of 21 reported a positive experience, and 9 of 11 patients reported subjective improvements in arm and leg weakness and purposeful movement, with adverse symptoms such as headaches significantly linked to lack of subjective motor gain (p = 0.01). Group 2 (24 responses: 16 glioma patients and 8 next of kin without rTMS) prioritized motor and cognitive rehabilitation and were willing to accept longer and more frequent sessions than Group 1, while noting concerns about headaches and seizures.",
+    "why_it_matters": "Shows real-world tolerability and patient-reported arm and leg movement benefits of non-invasive rTMS rehabilitation in people with brain tumors.",
+    "evidence_level": "Prospective and retrospective patient and carer survey study (45 total responses across two brain tumor groups).",
+    "limitation": "Small sample size with subjective, self-reported movement outcomes and no sham control group.",
+    "verified_on": "2026-12-20",
+    "relevance_score": 9,
+    "relevance_reason": "Non-surgical rTMS rehabilitation study directly in brain tumor patients reporting arm and leg motor recovery perceptions and tolerability."
+  },
+  {
+    "id": "rtms-postoperative-neurorehabilitation-neuro-oncology-review-2022",
+    "title": "Review of repetitive TMS after brain tumor surgery: safe with no documented seizures and early motor recovery signs",
+    "source": "Journal of Neuro-Oncology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35338454/",
+    "doi": "10.1007/s11060-022-03987-9",
+    "date_published": "2022-05-01",
+    "date_added": "2026-12-20",
+    "date_note": "Sunday back-catalog item: published online March 25, 2022 (May 2022 journal issue).",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Review"
+    },
+    "quick_read": "Non-invasive repetitive transcranial magnetic stimulation (rTMS) has been widely studied after stroke, but brain tumor survivors have historically been left out because of safety worries. This literature review examined the available studies using rTMS for neurorehabilitation in people with movement or language deficits after brain tumor surgery. Across the reviewed evidence, rTMS was safe in neuro-oncology patients, with minimal side effects and no documented seizures, while showing encouraging early signs of motor and language recovery. The authors call for larger randomized trials to compare stimulation protocols and tailor treatment to each patient.",
+    "summary": "This literature review evaluated the safety and effectiveness of repetitive transcranial magnetic stimulation (rTMS) for post-operative neurorehabilitation in neuro-oncology patients with motor or language deficits. Across existing studies, rTMS demonstrated a strong safety profile with minimal adverse effects and no documented seizures, along with preliminary evidence of benefit for motor and language recovery. The authors recommend randomized controlled trials comparing contralateral versus ipsilateral stimulation and individualized patient-specific protocols.",
+    "why_it_matters": "Addresses the common safety concern about seizures and supports non-invasive rTMS as a safe, promising rehabilitation tool after brain tumor injury.",
+    "evidence_level": "Narrative literature review of post-operative neuro-oncology rTMS studies.",
+    "limitation": "Overall clinical data in brain tumor patients remain limited, and optimal stimulation protocols are not yet established by large randomized trials.",
+    "verified_on": "2026-12-20",
+    "relevance_score": 8,
+    "relevance_reason": "Strong Sunday back-catalog review directly focused on safety and motor recovery with non-invasive rTMS in brain tumor rehabilitation."
+  },
+  {
+    "id": "holmes-tremor-understanding-and-treatment-review-2022",
+    "title": "Holmes tremor review: why midbrain and thalamic injuries cause slow, severe arm tremor and which medicines are tried first",
+    "source": "Tremor and Other Hyperkinetic Movements",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9138737/",
+    "doi": "10.5334/tohm.683",
+    "date_published": "2022-05-26",
+    "date_added": "2026-12-20",
+    "date_note": "Sunday back-catalog item: published May 26, 2022.",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Any cause",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Arm"
+    ],
+    "quick_read": "Holmes tremor is an irregular, slow shaking (under 4.5 Hz) that affects the arm at rest, while holding a posture, and during purposeful movement, often appearing weeks to years after a brain injury from stroke, trauma, or a tumor. This comprehensive review explains how damage to overlapping dopamine and cerebellar-thalamic brain pathways leads to abnormal nerve rewiring and tremor. Because causes vary, treatment starts with a personalized medication plan, most commonly carbidopa-levodopa, levetiracetam, or trihexyphenidyl, with second-line options including clonazepam, bromocriptine, amantadine, biperiden, or botulinum toxin injections. Understanding these pathways helps patients and neurologists work systematically through non-surgical options before ever considering surgery.",
+    "summary": "This clinical review covers the history, pathophysiology, neuroimaging, and management of Holmes tremor (HT), a slow (<4.5 Hz), irregular resting, postural, and action tremor predominantly affecting the upper extremities that typically develops 4 weeks to 2 years after brain injury from diverse causes including vascular lesions, trauma, and tumors. It details involvement of the dopaminergic nigrostriatal, cerebello-thalamo-cortical, and dentato-rubro-olivary pathways and outlines medical management, including first-line carbidopa-levodopa, levetiracetam, and trihexyphenidyl, and second-line options such as clonazepam, bromocriptine, amantadine, biperiden, or botulinum toxin injections (with deep brain stimulation reserved for selected medication-refractory cases).",
+    "why_it_matters": "Gives a clear, plain-language roadmap of the non-surgical medicines and botulinum toxin options used for Holmes (rubral/midbrain) tremor after brain lesions.",
+    "evidence_level": "Peer-reviewed clinical review of Holmes tremor pathophysiology and treatment.",
+    "limitation": "Narrative review; Holmes tremor is rare, so most medication and botulinum toxin evidence comes from case reports and small series rather than large randomized trials.",
+    "verified_on": "2026-12-20",
+    "relevance_score": 9,
+    "relevance_reason": "Strong Sunday back-catalog clinical review directly covering Holmes tremor mechanisms and non-surgical drug and botulinum toxin options."
   }
 ]
