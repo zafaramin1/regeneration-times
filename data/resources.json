@@ -3118,5 +3118,51 @@
       "https://www.renown.org/Health-Services/Neurosciences/Physiatry",
       "https://www.renown.org/locations/renown-medical-group-physical-medicine-and-rehabilitation"
     ]
+  },
+  {
+    "id": "nemours-delaware-pediatric-hand-inpatient-rehabilitation",
+    "name": "Nemours Delaware: Pediatric Hand Therapy and Inpatient Rehabilitation Routes",
+    "kind": "Care program",
+    "location": "Wilmington, Delaware, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Pediatric hand/upper-arm therapy and a separate intensive rehabilitation assessment route.",
+    "why_relevant": "The Delaware Valley Hand Therapy Program treats babies and children, including soft-tissue nerve injuries, stiffness and weakness. Services include custom splints, desensitization and positioning for neurological conditions. The separate Wilmington inpatient program lists constraint-induced therapy, cognitive strategies, daily-activity and walking training, and prosthetic training.",
+    "url": "https://www.nemours.org/services/hand-therapy.html",
+    "phone": "302-651-6010",
+    "contacts": [
+      {
+        "name": "Nemours Delaware Valley Hand Therapy Program",
+        "phone": "302-651-6010",
+        "role": "Published hand-therapy program contact",
+        "source_url": "https://www.nemours.org/services/hand-therapy.html"
+      },
+      {
+        "name": "Nemours Delaware inpatient rehabilitation case manager",
+        "phone": "302-651-5605",
+        "role": "Published Wilmington inpatient program information contact",
+        "source_url": "https://www.nemours.org/services/inpatient-rehabilitation.html"
+      }
+    ],
+    "search_terms": "Nemours Delaware Wilmington pediatric child hand arm grasp release weakness clenching sensory sensitivity desensitization splint nerve injury brain tumor neurological coordination walking gait rehabilitation constraint induced therapy accident prosthetic",
+    "caution": "General assessment routes; acceptance of brain tumors or tumor-related hand dysfunction is not confirmed. These are separate services, with different admission processes. Inpatient criteria include medical stability, need for at least two therapy disciplines and tolerance of three hours daily therapy; physician, PA or NP referral is accepted. Pediatric scope is explicit; confirm exact ages, diagnosis, location, insurance and availability. Spasticity/dystonia specialty care, neuro-ophthalmology and brachial plexus reconstruction are not verified here. After an accident, establish whether dysfunction involves brain, spinal cord or peripheral nerve; prosthetic training is a separate limb-loss route. Phones not tested; nobody contacted.",
+    "verified_on": "2026-12-20",
+    "source_urls": [
+      "https://www.nemours.org/services/hand-therapy.html",
+      "https://www.nemours.org/services/inpatient-rehabilitation.html"
+    ]
   }
 ]

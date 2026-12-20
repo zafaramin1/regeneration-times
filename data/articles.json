@@ -8431,5 +8431,33 @@
     "verified_on": "2026-12-20",
     "relevance_score": 9,
     "relevance_reason": "Strong Sunday back-catalog clinical review directly covering Holmes tremor mechanisms and non-surgical drug and botulinum toxin options."
+  },
+  {
+    "id": "kanazawa-finger-release-motor-initiation-tumor-case-2015",
+    "title": "Difficulty releasing objects despite returning strength after brain-tumor surgery: one adult's recovery",
+    "source": "Higher Brain Function Research (Kanazawa University)",
+    "url": "https://www.jstage.jst.go.jp/article/hbfr/35/4/35_363/_article/-char/en",
+    "doi": "10.2496/hbfr.35.363",
+    "date_published": "2015-12-31",
+    "date_added": "2026-12-20",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm"
+    ],
+    "quick_read": "After frontal-lobe tumor surgery and a supplementary-motor-area infarction, one adult had difficulty deliberately releasing objects from the left hand. Strength had largely recovered when this problem was recognized. Releasing onto a surface or handing an object to someone remained possible, while spoken cues did not help. The release problem disappeared by five weeks.",
+    "summary": "This background case involved astrocytoma surgery, with early weakness followed by impaired two-hand coordination and finger-movement initiation. The authors did not find typical pathological grasp reflexes or apraxia. Sensory-trigger explanations remain hypotheses, not demonstrated mechanisms.",
+    "why_it_matters": "Grasp/release assessment can reveal difficulties beyond weakness alone.",
+    "evidence_level": "Single adult case report; clinical observations, no controlled rehabilitation trial",
+    "relevance_score": 8,
+    "limitation": "No causal treatment comparison or pediatric evidence. Resolution of this symptom does not establish complete neurological recovery or a general recovery timetable.",
+    "date_note": "Background research. Date uses the PDF's December 31, 2015 issue date. Landing-page metadata instead says September 30, 2015; original online date is unresolved. J-STAGE release: January 3, 2017.",
+    "verified_on": "2026-12-20"
   }
 ]
