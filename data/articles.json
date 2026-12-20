@@ -7127,7 +7127,7 @@
   },
   {
     "id": "communication-disorder-children-brain-tumour-predictors-2026",
-    "title": "Australian study of 98 children treated for brain tumors: more than half developed speech or language problems, most often after posterior fossa tumors or radiation",
+    "title": "Communication problems identified in 55 of 98 children treated for brain tumors",
     "source": "Pediatric Blood & Cancer",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43111225/",
     "doi": "10.1002/1545-5017.70902",
@@ -7141,13 +7141,14 @@
       "approach": "Assessment",
       "stage": "Human study"
     },
-    "quick_read": "Researchers looked back at 98 children treated for malignant brain tumors at one hospital to see who later had trouble with speech, language or communication. More than half did. Children whose tumors were in the back of the brain near the brainstem and cerebellum, those who had radiation, and those with swallowing problems were more likely to be affected. The authors say speech therapists should be involved early and routinely, so problems are caught and treated sooner.",
-    "summary": "Retrospective single-centre case-control study of 98 children aged 16 or younger treated for primary malignant brain tumour from 2016 to 2021. 55 (56%) had a communication disorder identified by outpatient speech pathology. Posterior fossa location (OR 3.8) and radiotherapy exposure (OR 3.2) were significantly associated with communication disorders, as was dysphagia (OR 7.6). Tumour type, metastases and tumour size were not significantly associated. The authors support early routine speech pathology involvement and call for prospective studies.",
-    "why_it_matters": "Points to who most needs early speech therapy after a childhood brain tumor.",
+    "quick_read": "Researchers reviewed records of children treated for malignant brain tumors at one hospital. Speech services identified communication problems in 56%. Tumor location, radiation exposure and swallowing problems were associated with communication difficulties, but the study cannot show what caused them.",
+    "summary": "Children were aged 16 or younger, treated in 2016 to 2021. Associations were reported for posterior fossa location (odds ratio 3.8), radiotherapy (3.2) and dysphagia (7.6). Tumor type, metastases and size had no significant association.",
+    "why_it_matters": "Supports studying earlier speech-pathology involvement.",
     "relevance_score": 5,
     "relevance_reason": "Brain tumor survivorship and speech; assessment study, no intervention tested.",
-    "evidence_level": "Peer-reviewed retrospective single-centre case-control study (n = 98)",
-    "verified_on": "2026-12-08"
+    "evidence_level": "Peer-reviewed retrospective single-center pediatric case-control study; 98 children",
+    "verified_on": "2026-12-20",
+    "limitation": "One hospital's records and outpatient identification may miss problems. Associations do not predict an individual child's outcome, establish adult evidence or prove speech therapy works. Verified from the primary PubMed abstract only; full methods, confounding adjustments and longitudinal outcomes were not inspected."
   },
   {
     "id": "glioma-hand-strength-structural-brain-volume-study-2024",
@@ -7168,12 +7169,13 @@
       "Hand"
     ],
     "quick_read": "Researchers compared brain scans from 59 adults with glioma and 16 healthy adults. Twenty-one patients had hand weakness. Weaker hands were associated with larger volumes in some movement-related brain regions. This snapshot cannot show that these differences restore hand use or predict recovery.",
-    "summary": "Background research: this retrospective study selected right-handed adults with sensorimotor glioma and no prior neurosurgery, chemotherapy or radiotherapy. Hand strength was graded 0 to 5, not tested with a dexterity task. Lower strength correlated with larger supplementary motor and medial BA8 volumes. Two imaging analyses used the same participants and sometimes disagreed; the region-based analysis found no supplementary motor volume difference for right-sided tumors. Small samples, coarse strength grades and possible swelling-related measurement error limit interpretation. No treatment or longitudinal recovery was tested.",
+    "summary": "Right-handed adults with sensorimotor glioma had no prior neurosurgery, chemotherapy or radiotherapy. Hand strength was graded 0 to 5 within two days before surgery. Lower strength correlated with larger supplementary motor and medial BA8 volumes. Both imaging analyses used the same participants; the region-based analysis found no supplementary motor volume difference for right-sided tumors.",
     "why_it_matters": "Adds hand-specific assessment evidence, without establishing a recovery treatment or a clinical prediction test.",
     "relevance_score": 9,
     "evidence_level": "Peer-reviewed retrospective cross-sectional adult imaging study: 59 patients, 16 healthy controls; no pediatric evidence.",
-    "date_note": "Background research, first published June 12, 2024 according to the publisher; added December 8, 2026.",
-    "verified_on": "2026-12-08"
+    "date_note": "Background research: publisher first-publication date June 12, 2024 retained; PubMed lists June 1 for the journal issue. Added December 8, 2026.",
+    "verified_on": "2026-12-20",
+    "limitation": "Small, selected adult sample; no pediatric evidence. Strength grades do not measure everyday dexterity. Swelling may distort volume estimates. Imaging differences do not establish useful compensation, treatment benefit or recovery prediction; no longitudinal recovery was tested. Two analysis methods are not independent replication."
   },
   {
     "id": "crizotinib-kif5c-met-fusion-infant-glioma-hemiparesis-2026",
