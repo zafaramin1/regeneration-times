@@ -3164,5 +3164,49 @@
       "https://www.nemours.org/services/hand-therapy.html",
       "https://www.nemours.org/services/inpatient-rehabilitation.html"
     ]
+  },
+  {
+    "id": "wvu-childrens-spasticity-peripheral-nerve-assessment",
+    "name": "WVU Golisano Children's: Pediatric Spasticity and Peripheral Nerve Assessment Routes",
+    "kind": "Care program",
+    "location": "Morgantown, West Virginia, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Peripheral nerve",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease",
+      "Surgery"
+    ],
+    "focus": "Separate pediatric spasticity and brachial plexus/peripheral nerve clinics.",
+    "why_relevant": "The spasticity clinic explicitly lists brain tumors, spinal cord injury and traumatic brain injury, with multidisciplinary assessment, medicines, injections, therapy and surgical options. The separate nerve clinic evaluates infants and children with birth-related or traumatic brachial plexus/peripheral nerve injuries, including after falls or vehicle accidents; it lists therapy and reconstructive options.",
+    "url": "https://wvumedicine.org/our-care/institutes/childrens/our-care/center-of-excellence/neuroscience-center/specialized-clinics/",
+    "phone": "855-988-2273",
+    "contacts": [
+      {
+        "name": "WVU Medicine appointment assistance",
+        "phone": "855-988-2273",
+        "role": "General appointment assistance; request the appropriate pediatric clinic",
+        "source_url": "https://wvumedicine.org/our-care/book-appointment/"
+      }
+    ],
+    "search_terms": "WVU Morgantown West Virginia pediatric child brain tumor hand arm clenching spasticity weakness grasp release brachial plexus peripheral nerve accident trauma spinal cord brain injury assessment rehabilitation",
+    "caution": "Pediatric scope and listed diagnoses are verified, not individual acceptance or benefit. Confirm exact ages, hand-specific services, referral, clinic location, insurance and availability. Clenching needs assessment; dystonia and neuro-ophthalmology expertise are not verified here. Accident-related arm dysfunction does not establish whether injury is peripheral, spinal or cerebral, or whether there is anatomical limb loss. Phone not tested; nobody contacted.",
+    "verified_on": "2026-12-21",
+    "source_urls": [
+      "https://wvumedicine.org/our-care/institutes/childrens/our-care/center-of-excellence/neuroscience-center/specialized-clinics/",
+      "https://wvumedicine.org/our-care/book-appointment/",
+      "https://wvumedicine.org/healthcare-professionals/"
+    ]
   }
 ]

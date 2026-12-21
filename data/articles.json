@@ -8512,5 +8512,33 @@
     "evidence_level": "Narrative literature review",
     "date_note": "Published June 24, 2025; added as a recent non-surgical cranial nerve eye-movement review not yet on the site.",
     "verified_on": "2026-12-21"
+  },
+  {
+    "id": "sapporo-finger-dexterity-occupational-therapy-case-2021",
+    "title": "Finger dexterity after brain-tumor surgery: one adult's occupational therapy course",
+    "source": "Japanese Occupational Therapy Research, Sapporo Medical University",
+    "url": "https://www.jstage.jst.go.jp/article/jotr/40/3/40_385/_article/-char/en",
+    "doi": "10.32178/jotr.40.3_385",
+    "date_published": "2021-06-15",
+    "date_added": "2026-12-21",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "Background research describes one adult with finger-control problems after repeat tumor surgery. Occupational therapy targeted pinching and manipulating objects. Hand-test scores improved, while grip and pinch strength changed little. With no comparison group, the report cannot establish how much therapy contributed.",
+    "summary": "After awake resection of recurrent oligodendroglioma near right supplementary motor and premotor areas, left ring/little-finger coordination and pinching were impaired. Training began on postoperative day 4. Left-hand STEF dexterity scores rose from 54 to 96 by day 18, but manipulation difficulties persisted. Later practice included pages, coins and rotating balls within the hand. By one month, hand-use complaints were no longer reported and swelling had resolved.",
+    "why_it_matters": "A general independence score can miss fine hand-use difficulties.",
+    "evidence_level": "Single adult case report; uncontrolled",
+    "limitation": "Natural recovery and resolving swelling confound treatment effects. Recovery mechanisms were untested; no pediatric evidence.",
+    "care_question": "Would dexterity and everyday object manipulation need separate assessment?",
+    "date_note": "Background research. Publisher lists June 15, 2021 as publication date.",
+    "verified_on": "2026-12-21",
+    "relevance_score": 88
   }
 ]
