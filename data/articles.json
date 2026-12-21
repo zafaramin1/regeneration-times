@@ -7179,7 +7179,7 @@
   },
   {
     "id": "crizotinib-kif5c-met-fusion-infant-glioma-hemiparesis-2026",
-    "title": "Canadian case: the targeted pill crizotinib shrank a toddler's MET-fusion brain tumor and her one-sided weakness clearly improved",
+    "title": "Single-child glioma report describes tumor response and improved weakness during crizotinib",
     "source": "Pediatric Blood & Cancer",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43111227/",
     "doi": "10.1002/1545-5017.70888",
@@ -7197,17 +7197,18 @@
       "Arm",
       "Leg"
     ],
-    "quick_read": "Some brain tumors in very young children are driven by a gene fusion involving MET, a growth signal that certain targeted pills can block. This report describes a 22-month-old girl with a large, deep glioma on the right side of her brain whose tumor kept growing after two rounds of chemotherapy. Her doctors obtained crizotinib, a MET-blocking pill, on a compassionate basis, and the tumor began shrinking within six months and kept improving at 15 months. Her weakness on one side of the body (hemiparesis) improved significantly and the tumor has not grown back while on the drug. It is a single case, but it shows that testing a tumor's genes can point to a non-surgical pill that may also help movement recover.",
-    "summary": "Case report of a 22-month-old girl with a large deep-seated right hemispheric infiltrating glioma harboring a KIF5C::MET fusion. After progression on two lines of chemotherapy, crizotinib was accessed on a compassionate basis. Radiological response was seen within 6 months and continued to improve by 15 months. The patient showed significant improvement of her hemiparesis and remains progression free on therapy. Authors note MET-involving RTK fusions are reported in up to 10% of infant high-grade gliomas.",
-    "why_it_matters": "A gene-matched pill both controlled a deep, inoperable-type tumor and was followed by better movement on the weak side, without more surgery.",
+    "quick_read": "A report followed a toddler with a brain tumor carrying a KIF5C::MET gene fusion. After two chemotherapy regimens failed to stop progression, she received crizotinib through compassionate access. Scans and one-sided weakness improved during treatment, but one case cannot establish how reliably this works.",
+    "summary": "The child was 22 months old with a deep right-hemisphere infiltrating glioma. Imaging response appeared within six months and improved by 15 months. The authors reported improved hemiparesis and no progression while on therapy.",
+    "why_it_matters": "Documents a molecularly selected pediatric case, not a general movement-recovery treatment.",
     "relevance_score": 8,
     "relevance_reason": "Non-surgical targeted drug in a deep pediatric glioma with reported improvement in hemiparesis; single case.",
-    "evidence_level": "Peer-reviewed single case report",
-    "verified_on": "2026-12-09"
+    "evidence_level": "Peer-reviewed uncontrolled pediatric case report; one child",
+    "verified_on": "2026-12-21",
+    "limitation": "No comparison group or adult evidence. Tumor response is not proof of nerve repair. Primary PubMed abstract checked only; detailed movement measures, adverse events and longer follow-up were not verified. Compassionate access does not establish routine availability or eligibility."
   },
   {
     "id": "pcnsl-five-year-survivor-sustained-rehabilitation-case-2026",
-    "title": "Pakistani case: after a brain lymphoma, bleeding and strokes, steady rehab helped a woman recover and stay stable at five years",
+    "title": "Brain lymphoma case reports five-year recovery with residual weakness after cancer treatment and rehabilitation",
     "source": "Cureus",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13789360/",
     "doi": "10.7759/cureus.118462",
@@ -7220,13 +7221,15 @@
       "approach": "Rehab",
       "stage": "Human study"
     },
-    "quick_read": "Primary central nervous system lymphoma is a fast-growing cancer that starts inside the brain. Doctors in Lahore describe a 51-year-old woman whose slurred speech and facial weakness were first mistaken for Bell's palsy before scans found a tumor. Her treatment was complicated by bleeding in the brain and several small strokes, but after chemotherapy and radiation she slowly improved over the following months with rehabilitation. Five years later she is in remission with stable neurological status. One case cannot prove what helped most, but it is a hopeful reminder that meaningful recovery can continue for months after severe tumor-related brain injury.",
-    "summary": "Case report of a 51-year-old immunocompetent woman presenting with two weeks of slurred speech and right facial weakness, initially managed as Bell's palsy. Imaging showed a solitary left parietal lesion; craniotomy and histopathology confirmed high-grade B-cell lymphoma. Within 24 hours after surgery she had an intracranial haemorrhage requiring re-exploration, followed by multifocal ischaemic infarcts. She then received high-dose methotrexate-based chemotherapy with rituximab and whole-brain radiotherapy. Over the following months she showed gradual neurological improvement with rehabilitation, and at five-year follow-up she remains in remission with stable neurological status.",
-    "why_it_matters": "Shows that sustained rehabilitation can go along with real neurological recovery even after a brain tumor plus serious treatment complications.",
+    "quick_read": "A woman treated for brain lymphoma also had serious bleeding and strokes after surgery. She improved during cancer treatment and continuing rehabilitation. At five years, the report describes walking under supervision and independence in most daily activities, with remaining arm weakness and occasional speech difficulty. This single case cannot show how much rehabilitation contributed.",
+    "summary": "The 51-year-old received chemotherapy with rituximab, whole-brain radiotherapy and maintenance temozolomide. Reported right-arm strength rose from 0/5 after surgery to 3/5 at five years; right-leg strength rose from 1/5 to 4/5. Karnofsky performance status rose from 20 to 80. These measures describe the same patient. The latest reported MRI was March 2026, without residual disease.",
+    "why_it_matters": "Documents functional gains alongside persistent disability after combined tumor-related and vascular brain injury.",
     "relevance_score": 5,
     "relevance_reason": "Brain tumor survivorship with rehab-associated recovery; single case with limited detail on the rehab program.",
-    "evidence_level": "Peer-reviewed single case report",
-    "verified_on": "2026-12-09"
+    "evidence_level": "Peer-reviewed uncontrolled adult case report; one patient, not pediatric or isolated-stroke evidence",
+    "verified_on": "2026-12-21",
+    "limitation": "Rehabilitation effects cannot be separated from cancer treatment or natural recovery. No year-by-year quantitative speech or rehabilitation measures; archival imaging was lost to server corruption. Cumulative chemotherapy exposure and specific toxicities were not documented. Remission and improved strength do not establish complete neurological recovery or treatment effectiveness for others.",
+    "date_note": "Published October 23, 2026; describes treatment beginning in 2021 and five-year follow-up, not five years since publication."
   },
   {
     "id": "upper-limb-amputation-nerve-reconstruction-rehab-cohort-2026",

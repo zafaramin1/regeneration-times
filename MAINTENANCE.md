@@ -21,6 +21,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 21, 2026
+
+- Continued the recorded pair: `crizotinib-kif5c-met-fusion-infant-glioma-hemiparesis-2026` and `pcnsl-five-year-survivor-sustained-rehabilitation-case-2026`. Added dedicated limitations and December 21 source checks. Preserved IDs, URLs, DOI, publication/addition dates, sections and tags.
+- Infant glioma: checked primary PubMed https://pubmed.ncbi.nlm.nih.gov/43111227/; November 30 publication confirmed. Removed generalized movement-recovery and inoperability implications. Kept compassionate access distinct from routine availability. Detailed outcomes and safety remain unverified: publisher web retrieval failed and direct request returned HTTP 403; abstract-only verification is visible.
+- Lymphoma: read full primary publisher PDF through web retrieval https://assets.cureus.com/uploads/case_report/pdf/529020/20261122-1906669-h721g1.pdf and primary PubMed https://pubmed.ncbi.nlm.nih.gov/43069957/. Confirmed October 23 publication. Added residual disability, same-patient strength/function measures, dated follow-up and limitations on causal attribution, missing longitudinal measures, lost imaging and toxicity records. Adult combined oncologic/vascular injury is explicit; no isolated-stroke or pediatric extrapolation.
+- Access: PMC challenged and direct PMC returned HTTP 203 challenge content; direct publisher PDF returned HTTP 403 despite readable primary PDF in web retrieval. None establishes a dead source. No secondary medical summaries used.
+- Checked source URL/DOI/PMID/PMC and distinctive case identity across articles/resources: no duplicate coverage found for this pair. Serial measurements and background references were not counted as independent patients or confirmation. Neither is a recruitment listing; no contacts added, used or contacted.
+- Read current README, backlog, tree, relevant app/data files and recent commits; no applicable AGENTS.md found. Collector additions preserved. Valid JSON: 313 unique article IDs and 85 unique resource IDs; exactly two article objects changed. app.js syntax and full-app DOM checks passed filtered search, quick/full reading, limitations/check dates/evidence/date notes/source links, saving and Escape/focus return. No script/layout edits or new rendered-mobile/screen-reader-audio checks.
+- Publication: pending verified Pages result. Remaining gaps: 12 dedicated limitations and two source-check dates. Next pair: `upper-limb-amputation-nerve-reconstruction-rehab-cohort-2026` and `holmes-tremor-brain-metastases-osimertinib-case-2026`. Retain duplicate-coverage reconciliation, Houston/pooled overlap, PBTC full text, BMJ history/access, Wuhan evidence and phone/screen-reader work. Collector, resources, private helpers, forms, access and billing untouched. No owner decision required.
+
 ### December 20, 2026
 
 - Continued the recorded pair: `communication-disorder-children-brain-tumour-predictors-2026` and `glioma-hand-strength-structural-brain-volume-study-2024`. Added dedicated limitations and refreshed source checks; stable IDs, source URLs, DOI, publication/addition dates and topic tags retained.
