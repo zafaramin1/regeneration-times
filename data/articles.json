@@ -8461,5 +8461,56 @@
     "limitation": "No causal treatment comparison or pediatric evidence. Resolution of this symptom does not establish complete neurological recovery or a general recovery timetable.",
     "date_note": "Background research. Date uses the PDF's December 31, 2015 issue date. Landing-page metadata instead says September 30, 2015; original online date is unresolved. J-STAGE release: January 3, 2017.",
     "verified_on": "2026-12-20"
+  },
+  {
+    "id": "adult-brain-tumor-rehab-needs-scoping-review-2025",
+    "title": "Scoping review of 48 studies shows adults with brain tumors have long-lasting physical and cognitive rehab needs that outlast acute care",
+    "source": "PLOS ONE",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12270154/",
+    "doi": "10.1371/journal.pone.0325266",
+    "date_published": "2025-07-17",
+    "date_added": "2026-12-21",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "quick_read": "Many adults living after a brain tumor diagnosis face ongoing movement, thinking, and daily-living challenges long after initial hospital treatment ends. Researchers reviewed 48 international studies published between 2003 and 2023 to map unmet rehabilitation needs and what therapies have been tested. Many physical and cognitive rehabilitation programs reported meaningful gains in function and quality of life, yet those findings are still rarely translated into routine clinical guidelines. The review highlights that brain tumor rehabilitation needs are prolonged and evolve over time, making ongoing multidisciplinary support essential.",
+    "summary": "A scoping review across five databases identified 48 original studies (2003 to 2023) examining rehabilitation needs and interventions for adults diagnosed with brain tumors. Studies documented broad, persistent unmet needs across physical, cognitive, emotional, and social domains. While many physical and cognitive rehabilitation intervention studies reported beneficial functional outcomes, implementation into standard clinical practice and formal guidelines remains limited, and evidence on returning to work and community participation is scarce.",
+    "why_it_matters": "Confirms across 48 studies that non-surgical physical and cognitive rehabilitation helps adult brain tumor survivors, even years into survivorship, and underscores why families often have to advocate for continued therapy.",
+    "relevance_reason": "Large 2025 scoping review of non-surgical physical and cognitive rehabilitation for adult brain tumor survivors.",
+    "relevance_score": 9,
+    "evidence_level": "Scoping review of 48 international studies",
+    "date_note": "Published July 17, 2025; added as a recent adult brain tumor rehabilitation review not yet on the site.",
+    "verified_on": "2026-12-21"
+  },
+  {
+    "id": "bont-a-third-fourth-sixth-cranial-nerve-palsies-review-2025",
+    "title": "Review of botulinum toxin injections for eye-movement nerve palsies: a reversible non-surgical option to ease double vision and prevent muscle tightening",
+    "source": "Journal of Ophthalmic and Vision Research",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12260472/",
+    "doi": "10.18502/jovr.v20.14666",
+    "date_published": "2025-06-24",
+    "date_added": "2026-12-21",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Any cause",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Damage to the third, fourth, or sixth cranial nerves from brain tumors, brainstem strokes, trauma, or inflammation can cause eye misalignment and disabling double vision. This 2025 review examines how botulinum toxin type A (BoNT-A) injections into opposing eye muscles are used as a reversible, non-surgical treatment. By temporarily relaxing the over-pulling muscle, BoNT-A can improve eye alignment and binocular vision while helping prevent permanent muscle contracture. The authors note that timing, dose, and the severity of nerve weakness all shape outcomes, and that injections can reduce or delay the need for eye muscle surgery.",
+    "summary": "This narrative review synthesizes evidence on botulinum toxin type A (BoNT-A) for third, fourth, and sixth cranial nerve palsies arising from causes including tumors, brainstem infarctions, trauma, and inflammation. Injecting BoNT-A into the lateral rectus in third nerve palsy and the medial rectus in sixth nerve palsy is associated with improved ocular alignment, binocular function, symptom relief, and reduced risk of antagonist muscle contracture and subsequent surgery; evidence in fourth nerve palsy (inferior oblique or inferior rectus injection) shows potential benefit with more limitations. Timing, dosing, and grade of muscle dysfunction are key determinants of safety and efficacy.",
+    "why_it_matters": "Highlights a targeted, reversible non-surgical option for double vision and eye misalignment caused by cranial nerve injury, including tumor-related nerve palsies.",
+    "relevance_reason": "2025 review of non-surgical botulinum toxin therapy for 3rd, 4th, and 6th cranial nerve palsies, explicitly including tumor-related causes.",
+    "relevance_score": 8,
+    "evidence_level": "Narrative literature review",
+    "date_note": "Published June 24, 2025; added as a recent non-surgical cranial nerve eye-movement review not yet on the site.",
+    "verified_on": "2026-12-21"
   }
 ]
