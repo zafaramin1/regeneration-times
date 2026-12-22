@@ -8970,5 +8970,35 @@
     "evidence_level": "Single adult case report; uncontrolled",
     "verified_on": "2026-12-22",
     "plain_meaning": "Holmes tremor from brainstem or midbrain lesions is notoriously hard to treat with medication; this report adds clinical evidence that levetiracetam can reduce tremor amplitude enough to support rehabilitation even when other drugs fail."
+  },
+  {
+    "id": "kagoshima-glioblastoma-age-hand-rehabilitation-cohort-2024",
+    "title": "Hand and daily-function outcomes during glioblastoma rehabilitation in older and younger adults",
+    "source": "Journal of Neuro-Oncology, Kagoshima University",
+    "url": "https://link.springer.com/article/10.1007/s11060-024-04785-1",
+    "doi": "10.1007/s11060-024-04785-1",
+    "date_published": "2024-07-30",
+    "date_added": "2026-12-22",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Background research followed 75 adults receiving rehabilitation during glioblastoma treatment. Both age groups improved on movement and daily-function measures. The comparison was between ages, with everyone receiving rehabilitation. It cannot prove therapy caused recovery or longer survival.",
+    "plain_meaning": "Older adults in this selected group also showed functional gains; this does not predict an individual's recovery.",
+    "summary": "Among 45 adults aged 65 or older and 30 younger adults, median Barthel independence scores rose from 30 and 35 to 75. Median finger recovery stage stayed at 5 in older adults, though its distribution improved significantly; younger adults rose from 5 to 6. Primary outcome survival did not differ significantly by age (p=0.87). Older adults had more severe leukopenia and cognitive adverse events during chemoradiotherapy.",
+    "why_it_matters": "Hand movement was measured separately from general independence.",
+    "evidence_level": "Retrospective adult cohort; no untreated control",
+    "limitation": "Likely cohort overlap with the team's 2022 study (DOI: 10.3390/jcm11020417): shared center and recruitment years, exact overlap unreported. No pediatric evidence or proven survival benefit.",
+    "date_note": "Background research; published online July 30, 2024.",
+    "verified_on": "2026-12-22",
+    "relevance_score": 82
   }
 ]
