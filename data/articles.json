@@ -8543,5 +8543,105 @@
     "date_note": "Background research. Publisher lists June 15, 2021 as publication date.",
     "verified_on": "2026-12-21",
     "relevance_score": 88
+  },
+  {
+    "id": "brain-tumor-balance-sensorimotor-foot-mobilization-rct-2025",
+    "title": "Sensorimotor foot mobilization and balance training improved postural stability after brain tumor surgery in a 20-patient randomized study",
+    "source": "Life (Basel), University Medical Centre Ljubljana",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028605/",
+    "doi": "10.3390/life15040579",
+    "date_published": "2025-04-01",
+    "date_added": "2026-12-22",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "This small randomized clinical study tested two non-surgical physical therapy programs for balance problems in 20 adults recovering from brain tumor surgery. Ten patients did standard multicomponent balance exercises, while ten received sensorimotor foot mobilization paired with foot muscle strengthening during a 10-day hospital stay. Both groups improved significantly on the Balance Error Scoring System, and all 10 patients in the foot mobilization group achieved a clinically meaningful 10-point stability gain compared with 8 of 10 in the standard balance group. For people dealing with unsteadiness after a brain tumor, adding targeted sensory and foot-strengthening rehab may offer a practical, non-invasive way to improve balance and reduce fall risk.",
+    "summary": "Twenty adults (ages 20 to 46) who had surgical removal of a WHO grade 1 parasagittal meningioma and postoperative balance deficits were randomized to either multicomponent balance exercises (MBE, n=10) or sensorimotor foot mobilization with foot muscle strengthening (SMFE, n=10) over a 10-day inpatient stay. Postural stability was measured with the Balance Error Scoring System (BESS) on postoperative day 3 and before discharge. Both groups showed statistically significant improvement (p < 0.05), with 100% of the SMFE group and 80% of the MBE group reaching the 10-point minimal clinically important change. The SMFE group also achieved statistically greater improvement on specific hard-surface and soft-surface standing balance tasks.",
+    "why_it_matters": "Targeted non-surgical sensory input and foot muscle strengthening may boost early balance recovery after brain tumor treatment beyond standard balance exercises alone, though larger and longer follow-up studies are still needed.",
+    "relevance_reason": "Randomized human non-surgical balance rehabilitation trial directly in brain tumor patients.",
+    "relevance_score": 9,
+    "evidence_level": "Small randomized clinical study (n=20); short 10-day inpatient follow-up",
+    "date_note": "Published April 1, 2025.",
+    "verified_on": "2026-12-22"
+  },
+  {
+    "id": "trametinib-mek-inhibition-adult-pilocytic-astrocytoma-2026",
+    "title": "Oral MEK inhibitor trametinib shrank or stabilized tumors and improved neurological symptoms in adults with pilocytic astrocytomas",
+    "source": "npj Precision Oncology",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022286/",
+    "doi": "10.1038/s41698-026-01334-z",
+    "date_published": "2026-03-16",
+    "date_added": "2026-12-22",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "quick_read": "This retrospective study looked at five adults ages 30 to 79 with pilocytic astrocytomas who were treated off-label with trametinib, an oral targeted medicine that blocks the MAPK/MEK signaling pathway. The tumors sat in hard-to-treat regions including the cerebellum, midbrain, and thalamus, and all five carried NF-1 gene mutations. Three patients had partial tumor shrinkage, two had stable disease, and two showed neurological improvement in symptoms such as balance trouble or speech difficulty, with a median progression-free survival of 16.65 months. While this was a small five-patient series and grade 3 skin rash was a common side effect, it adds real-world evidence that non-surgical targeted pills can help control adult pilocytic astrocytomas and sometimes ease neurological deficits.",
+    "summary": "Researchers retrospectively reviewed five adult patients (ages 30 to 79, median age 36) with pilocytic astrocytomas (four WHO grade 1 and one with anaplastic transformation) harboring somatic NF-1 mutations who received oral trametinib (starting at 2 mg daily) either as salvage therapy or to avoid or delay radiation. Tumor locations included the right cerebellar middle peduncle, right cerebellar hemisphere, midbrain (mesencephalon), left thalamus, and supratentorial regions. By RANO 2.0 criteria, three patients achieved partial responses (50%, 55%, and 74% lesion reduction) and two had stable disease, with median progression-free survival of 16.65 months. Neurological benefit was documented in two patients (one with cerebellar balance impairment and one with thalamic tumor-related aphasia and balance impairment). Grade 3 rash occurred across patients as a notable toxicity.",
+    "why_it_matters": "Adult data on oral MEK inhibitors for pilocytic astrocytoma are scarce; this series shows non-surgical targeted therapy can stabilize or shrink deep brain tumors and relieve neurological symptoms in some adults, though results apply to NF-1-mutated tumors and require larger prospective trials.",
+    "relevance_reason": "Non-surgical oral targeted therapy in adult pilocytic astrocytoma including midbrain, thalamic, and cerebellar tumors with neurological outcomes.",
+    "relevance_score": 9,
+    "evidence_level": "Retrospective adult case series (n=5); single center, off-label use",
+    "verified_on": "2026-12-22"
+  },
+  {
+    "id": "cancer-related-movement-disorders-scoping-review-2025",
+    "title": "Scoping review maps how brain tumors and cancer treatments cause tremor, ataxia, and dystonia and outlines a diagnostic framework",
+    "source": "Neuro-Oncology Practice",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12741840/",
+    "doi": "10.1093/nop/npaf062",
+    "date_published": "2025-06-16",
+    "date_added": "2026-12-22",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "This scoping review examines movement disorders linked to cancer, including tremors, ataxia, dystonia, and parkinsonism caused by brain tumors or by cancer treatments. The authors explain how tumors pressing on or invading deep movement centers such as the thalamus, midbrain, basal ganglia, brainstem, and cerebellum can trigger cerebellar or Holmes tremor and coordination loss. Because these tumor-related movement problems are often overlooked and harder to treat than primary movement disorders, the review lays out a step-by-step framework to help clinicians identify the exact cause early. For patients and families living with movement problems after a brain tumor, clearer diagnosis is the first step toward matching the right non-surgical medicines and rehabilitation.",
+    "summary": "Published in Neuro-Oncology Practice, this scoping review categorizes cancer-related movement disorders (CRMDs) into two main groups: disorders caused directly by cancer processes (such as CNS tumor infiltration or compression of the basal ganglia, thalamus, subthalamic region, midbrain, brainstem, or cerebellum, plus paraneoplastic syndromes) and disorders induced by cancer therapies (chemotherapy, radiation, immunotherapy, CAR T-cell therapy, and supportive drugs). The review highlights that cerebellar and brainstem tumors frequently present with ataxia and tremor, including cerebellar, Holmes, and palatal tremor from disrupted cerebello-thalamo-cortical circuits or the Guillain-Mollaret triangle. It proposes a structured diagnostic and management framework to support earlier recognition and multidisciplinary care.",
+    "why_it_matters": "Movement disorders caused by deep brain tumors are frequently misdiagnosed or undertreated; a structured clinical framework helps care teams pinpoint the cause and tailor symptom treatment and rehab.",
+    "relevance_reason": "Directly covers brain tumor-induced tremor (including Holmes tremor), ataxia, and movement disorders in deep brain, thalamic, midbrain, and cerebellar pathways.",
+    "relevance_score": 9,
+    "evidence_level": "Scoping review and clinical diagnostic framework",
+    "date_note": "Published June 16, 2025.",
+    "verified_on": "2026-12-22"
+  },
+  {
+    "id": "levetiracetam-brainstem-holmes-tremor-case-2026",
+    "title": "Levetiracetam partially eased a severe brainstem Holmes tremor enough to allow active arm rehabilitation",
+    "source": "Cureus, Dorset County Hospital",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13023753/",
+    "doi": "10.7759/cureus.104226",
+    "date_published": "2026-02-25",
+    "date_added": "2026-12-22",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Stroke",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm"
+    ],
+    "quick_read": "This 2026 case report describes an adult man in his 30s who developed a severe, slow 3 Hz Holmes tremor in his left arm about one month after a brainstem bleed near the middle cerebellar peduncle. Gabapentin helped his nerve pain but did not reduce the tremor, and a later trial of co-beneldopa also gave no added tremor relief. Starting and titrating the oral anti-seizure medicine levetiracetam reduced the tremor's amplitude and improved his endurance, allowing him to take part in months of intensive inpatient neurorehabilitation. Although the tremor did not disappear completely, the case illustrates how non-surgical medicines like levetiracetam can sometimes calm lesional Holmes tremor enough to unlock meaningful physical therapy.",
+    "summary": "A previously healthy man in his 30s suffered a right pontine brainstem hemorrhage adjacent to the middle cerebellar peduncle and developed a delayed-onset, high-amplitude, ~3 Hz left proximal arm tremor at rest, posture, and intention about four to six weeks later. Follow-up MRI at six months confirmed bilateral hypertrophic olivary degeneration, supporting the diagnosis of Holmes tremor. Gabapentin (up to 300 mg three times daily, later 700 mg three times daily) eased neuropathic pain without improving tremor, and co-beneldopa did not add benefit. Oral levetiracetam (started at 500 mg twice daily, then increased to 750 mg morning / 500 mg evening, and later 750 mg twice daily) produced partial but clinically meaningful reductions in tremor amplitude and improved endurance, enabling five months of specialist inpatient neurorehabilitation, though functionally intrusive tremor persisted.",
+    "why_it_matters": "Holmes tremor from brainstem or midbrain lesions is notoriously hard to treat with medication; this report adds clinical evidence that levetiracetam can reduce tremor amplitude enough to support rehabilitation even when other drugs fail.",
+    "relevance_reason": "Recent 2026 non-surgical oral medication report directly addressing lesional brainstem Holmes tremor and arm rehabilitation.",
+    "relevance_score": 8,
+    "evidence_level": "Single adult case report; uncontrolled",
+    "verified_on": "2026-12-22"
   }
 ]
