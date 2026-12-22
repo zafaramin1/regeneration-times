@@ -506,7 +506,7 @@
   }
   var launchers = [];
   function labelAll() { launchers.forEach(function (f) { f(); }); }
-  var TILE_W = 165, TILE_H = 180, TILE_MIN = 52, TILE_BODY = 36, DOCK_BODY = 16;
+  var TILE_W = 165, TILE_H = 180, TILE_MIN = 52, TILE_BODY = 46, DOCK_BODY = 21;
 
   /* ---------- Story sharing and the received candle ---------- */
   function escapeHtml(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -566,6 +566,6 @@
 
   window.RTCandle = { storyShareHtml: storyShareHtml, receivedHtml: receivedHtml, shareUrl: shareUrl };
 
-  function init() { initMasthead(); initDock(); initContent(); syncKeepButtons(); }
+  function init() { initMasthead(); initDock(); initContent(); lightAll(false); syncKeepButtons(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();

@@ -21,6 +21,14 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: Candle of Hope tiles always lit, fuller, top tile hidden on phones
+
+- Owner feedback on the live tiles: the candle must always show its flame, there was too much black space, and on his phone the top tile looked very large and the page seemed cut off at the right.
+- Both candles (and every candle on the page) now start lit with the flame and warm glow on first view, with no click needed. Clicking a tile still opens or closes the Candle of Hope panel.
+- The candle with its flame now fills about 85% of each tile's height, centered with a small even margin, and the warm glow inside the tile is wider. The black rounded tiles are kept.
+- Phones under 600 px wide no longer show the top tile; the bottom left tile is the launcher there. Checked 390 and 375 wide (mobile viewport, touch): page width equals the window width, so there is no sideways overflow. The navigation strip under the masthead still scrolls sideways on its own, as before; that is not a page overflow.
+- Files: candle-of-hope.js, candle-of-hope.css, index.html (cache version 20261222-candle3 on the candle CSS and JS only).
+
 ### December 22, 2026: larger Candle of Hope tiles (top and bottom)
 
 - Owner request: the masthead Candle of Hope was too small. It is now a real button on a solid black square tile with rounded corners, about 165 x 180 px on wide screens, the lit candle centered with a warm glow. Script places it beside the end of the title (or in the top right corner above the title on narrow screens) and shrinks it until it clears every line of masthead text and stays inside the window. Measured sizes: about 147 x 160 at 1440 wide with a title as wide as the live font, 165 x 180 where there is room, about 57 x 62 to 81 x 88 on 390 px phones. No horizontal page scroll at 1440, 1024, 390 or 360.

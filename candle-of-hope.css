@@ -39,19 +39,22 @@
 .coh-tile::before { content: none; }
 .coh-tile::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .6s ease-out;
-  background: radial-gradient(circle at 50% 34%, rgba(255, 186, 90, .30) 0%, rgba(255, 160, 60, .10) 38%, rgba(255, 150, 50, 0) 68%);
+  background: radial-gradient(ellipse 70% 62% at 50% 34%, rgba(255, 186, 90, .38) 0%, rgba(255, 160, 60, .14) 45%, rgba(255, 150, 50, 0) 78%);
 }
 .coh-tile:has(.is-lit)::after { opacity: 1; }
-.coh-tile .coh-glow { width: 110px; height: 110px; margin: -55px 0 0 -55px; }
+.coh-tile .coh-glow { width: 150px; height: 150px; margin: -75px 0 0 -75px; }
 .coh-tile:focus-visible { outline: 3px solid #702c3a; outline-offset: 3px; }
 .coh-tile--top { width: 165px; height: 180px; }
-.coh-tile--top .coh-candle { flex: none; transform: scale(var(--coh-k, 1)); }
+.coh-tile--top .coh-candle { flex: none; transform: scale(var(--coh-k, 1)) translateY(-11px); }
 .coh-tile--dock {
   position: fixed; top: auto; z-index: 21; width: 72px; height: 80px;
   left: max(1rem, calc(env(safe-area-inset-left, 0px) + .75rem));
   bottom: max(1rem, calc(env(safe-area-inset-bottom, 0px) + .75rem));
 }
-.coh-tile--dock .coh-glow { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+.coh-tile--dock .coh-candle { flex: none; transform: translateY(-4px); }
+.coh-tile--dock .coh-glow { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+/* Phones: the top tile is hidden; the bottom left tile is the launcher there. */
+@media (max-width: 599px) { .coh-tile--top { display: none !important; } }
 .coh-panel.coh-panel--dock {
   transform: none;
   position: fixed; z-index: 31;
