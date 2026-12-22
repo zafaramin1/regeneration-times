@@ -7526,10 +7526,12 @@
     "summary": "The single-center retrospective cohort covered 2020–2025, with median follow-up of two years. Surgery included targeted muscle reinnervation and/or regenerative peripheral nerve interfaces, alongside a multidisciplinary rehabilitation protocol emphasizing certified hand therapists. Active prosthesis users reported median wear of 4.5 hours daily. QuickDASH change was not significant (p=0.875); median OPUS scores rose from 49 to 61.5 (p=0.007). All outcomes come from this same cohort. The accessible primary abstract does not specify ages, amputation causes, paired-score denominators or overlap with earlier cohorts; full-text access failed. No pediatric-specific, brain-tumor hand-recovery or biological limb-regrowth benefit is established.",
     "why_it_matters": "Adds prosthetic rehabilitation evidence while keeping retention distinct from reduced disability.",
     "evidence_level": "Peer-reviewed retrospective single-center cohort, 24 patients; uncontrolled; abstract-verified, age breakdown unconfirmed.",
-    "date_note": "PubMed dates online publication November 11, 2026; the publisher lists availability November 12, 2026. Full text was inaccessible.",
+    "date_note": "PubMed dates online publication November 11, 2026. The previous check noted publisher availability November 12; that publisher date could not be reverified on December 22. Primary abstract reviewed; publisher full text could not be retrieved.",
     "relevance_score": 6,
-    "verified_on": "2026-12-09",
-    "plain_meaning": "Adds prosthetic rehabilitation evidence while keeping retention distinct from reduced disability."
+    "verified_on": "2026-12-22",
+    "plain_meaning": "Adds prosthetic rehabilitation evidence while keeping retention distinct from reduced disability.",
+    "limitation": "This small retrospective study has no comparison group, so it cannot separate the effects of surgery, prosthetic technology and rehabilitation. Keeping a prosthesis is not the same as using it all day or reducing disability; QuickDASH did not improve significantly. Ages, amputation causes, paired-score denominators and overlap with earlier cohorts are not specified in the accessible abstract. It does not establish pediatric benefit, biological limb regrowth or recovery of a hand weakened by a brain tumor. Full text could not be retrieved on this check.",
+    "care_question": "Which rehabilitation goals and daily-function measures would help assess prosthesis use after amputation, and how does this evidence differ from rehabilitation for an intact but weak hand?"
   },
   {
     "id": "holmes-tremor-brain-metastases-osimertinib-case-2026",
@@ -7546,14 +7548,16 @@
       "stage": "Human study"
     },
     "quick_read": "Doctors in Buenos Aires describe a 35-year-old woman whose lung cancer, which carried an EGFR gene change, had spread to her brain. She developed a slow, coarse shaking of her arms and head that fit Holmes tremor, a type of tremor that comes from damage to deep brain movement circuits. She was treated with steroids and whole-brain radiation, and after she started the targeted pill osimertinib her tremor improved markedly within 4 weeks, with the brain tumors partly shrinking on a scan 90 days later. This is a single case, so it cannot prove the pill caused the improvement, but it suggests that when tremor is caused by a tumor, treating the tumor itself with an effective non-surgical drug may also ease the tremor.",
-    "summary": "Spanish-language case report of a nonsmoking 35-year-old woman with stage IVB non-small cell lung cancer harboring an EGFR exon 19 mutation, with brain and bone metastases. During her illness she developed a progressive upper-extremity and head tremor consistent with Holmes tremor. She received dexamethasone and whole-brain radiotherapy. After osimertinib was started, marked clinical improvement was observed within 4 weeks, and brain MRI at 90 days showed partial remission of the lesions. The authors note Holmes tremor from brain metastases is rare, that its treatment usually relies on nonspecific medicines with variable effect, and that this is to their knowledge the first report of Holmes tremor with EGFR-mutated lung cancer responding to osimertinib.",
+    "summary": "This Spanish-language report describes one 35-year-old woman with EGFR-mutated lung cancer and brain metastases, treated with dexamethasone, whole-brain radiation and osimertinib. The abstract reports tremor improvement within four weeks and partial lesion remission at 90 days. The full case describes improvement after three weeks, while its MRI figure is labeled two months; these timings are not fully consistent. Selected tremor ratings improved but did not normalize. Follow-up lasted eight months, ending with death from a pulmonary infection. This is one patient's course, not separate confirmations of treatment effect.",
     "why_it_matters": "Shows a non-surgical route where controlling the tumor with a targeted drug coincided with tremor relief, though steroids and radiation were also given.",
     "relevance_reason": "Tumor-caused Holmes tremor improving with non-surgical tumor-directed drug therapy; single case, confounded by steroids and radiation.",
     "relevance_score": 8,
-    "evidence_level": "Single case report (abstract-verified on PubMed; article in Spanish). Steroids and radiation given before the drug, so cause of improvement is uncertain.",
-    "date_note": "PubMed record dated August 2026 (Medicina (B Aires) 2026, volume 86, issue 4). Full text not reviewed.",
-    "verified_on": "2026-12-10",
-    "plain_meaning": "Shows a non-surgical route where controlling the tumor with a targeted drug coincided with tremor relief, though steroids and radiation were also given."
+    "evidence_level": "Single adult case report; primary Spanish full text and PubMed abstract reviewed. Steroids and radiation preceded the drug; cause of improvement remains uncertain.",
+    "date_note": "Publisher issue: July-August 2026, volume 86(4), pages 1044-1049. PubMed's visible citation gives 2026 without an exact publication day. Existing August 17 sorting date retained but not independently confirmed as publication. Accepted March 19, 2026; acceptance is not publication. Full text checked December 22: https://www.medicinabuenosaires.com/revistas/vol86-26/n4/1044.pdf",
+    "verified_on": "2026-12-22",
+    "plain_meaning": "Shows a non-surgical route where controlling the tumor with a targeted drug coincided with tremor relief, though steroids and radiation were also given.",
+    "limitation": "One adult case cannot isolate the drug's effect from preceding steroids and radiation, or establish lasting recovery, safety or survival benefit. The authors lacked pretreatment MRI for detailed anatomical comparison. Selected rating items are not a complete measure of everyday independence. This concerns lung cancer spreading to the brain, not evidence for primary brain-tumor surgical injury, stroke, spinal-cord injury or children. Scan and symptom timings differ across the abstract, case narrative and figure.",
+    "care_question": "How would my team distinguish active tumor effects from lasting injury when assessing tremor, and which daily-function measures would help track change?"
   },
   {
     "id": "pediatric-brain-tumour-exercise-timing-sickkids-2023",
