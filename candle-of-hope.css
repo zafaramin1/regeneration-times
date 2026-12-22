@@ -30,6 +30,41 @@
 .coh-candle--no-gl.is-lit .coh-fallback-flame { opacity: 1; }
 .coh-candle--no-gl .coh-flame { display: none; }
 
+/* Black square tiles: the masthead one (sized and placed by script, about 165 x 180)
+   and the smaller fixed one at the bottom left. */
+.coh-tile {
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  background: #000; border-radius: 10px; box-shadow: 0 4px 14px rgba(18, 18, 18, .22);
+}
+.coh-tile::before { content: none; }
+.coh-tile::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .6s ease-out;
+  background: radial-gradient(circle at 50% 34%, rgba(255, 186, 90, .30) 0%, rgba(255, 160, 60, .10) 38%, rgba(255, 150, 50, 0) 68%);
+}
+.coh-tile:has(.is-lit)::after { opacity: 1; }
+.coh-tile .coh-glow { width: 110px; height: 110px; margin: -55px 0 0 -55px; }
+.coh-tile:focus-visible { outline: 3px solid #702c3a; outline-offset: 3px; }
+.coh-tile--top { width: 165px; height: 180px; }
+.coh-tile--top .coh-candle { flex: none; transform: scale(var(--coh-k, 1)); }
+.coh-tile--dock {
+  position: fixed; top: auto; z-index: 21; width: 72px; height: 80px;
+  left: max(1rem, calc(env(safe-area-inset-left, 0px) + .75rem));
+  bottom: max(1rem, calc(env(safe-area-inset-bottom, 0px) + .75rem));
+}
+.coh-tile--dock .coh-glow { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+.coh-panel.coh-panel--dock {
+  transform: none;
+  position: fixed; z-index: 31;
+  left: max(1rem, calc(env(safe-area-inset-left, 0px) + .75rem));
+  bottom: calc(max(1rem, calc(env(safe-area-inset-bottom, 0px) + .75rem)) + 88px);
+  width: min(22rem, calc(100vw - 2rem)); max-height: calc(100dvh - 8rem); overflow-y: auto;
+  box-shadow: 0 6px 18px rgba(18, 18, 18, .18);
+}
+@media (max-width: 540px) {
+  .coh-tile--dock { left: max(.75rem, calc(env(safe-area-inset-left, 0px) + .5rem)); bottom: max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .5rem)); }
+  .coh-panel.coh-panel--dock { left: max(.75rem, calc(env(safe-area-inset-left, 0px) + .5rem)); width: calc(100vw - 1.5rem); }
+}
+
 .coh-panel {
   font: .78rem/1.5 var(--sans); color: var(--ink); text-align: left;
   background: var(--paper); border: 1px solid var(--ink); border-top: 3px double var(--ink);
@@ -77,4 +112,4 @@
 .coh-received-evidence span { font-weight: 600; }
 .coh-received-actions { margin-top: .1rem !important; }
 
-@media print { .coh-masthead, .coh-story-share, .coh-received, .coh-panel { display: none !important; } }
+@media print { .coh-tile--dock, .coh-masthead, .coh-story-share, .coh-received, .coh-panel { display: none !important; } }

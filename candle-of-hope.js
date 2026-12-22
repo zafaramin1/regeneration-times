@@ -263,6 +263,7 @@
     state.lit = true;
     candles = candles.filter(function (c) { return c.wrap.isConnected; });
     candles.forEach(function (c) { if (!c.wrap.isConnected) return; var was = c.flame && c.flame.isLit(); c.light(); if (burst && was && c.flame) c.flame.burst(0.9); });
+    labelAll();
   }
 
   /* ---------- Keep (this browser only) ---------- */
@@ -386,16 +387,17 @@
     var h1 = document.querySelector(".masthead h1");
     if (!h1) return;
     var anchor = el("div", "coh-masthead");
-    var btn = el("button", "coh-candle-button"); btn.type = "button"; btn.id = "candle-of-hope";
+    var btn = el("button", "coh-candle-button coh-tile coh-tile--top"); btn.type = "button"; btn.id = "candle-of-hope";
     btn.setAttribute("aria-expanded", "false");
     var sr = el("span", "sr-only"); btn.appendChild(sr);
     anchor.appendChild(btn);
     h1.parentNode.insertBefore(anchor, h1);
-    var candle = mountCandle(btn, 15);
+    mountCandle(btn, TILE_BODY);
     var panel = null;
     var ctx = { kind: "masthead", received: state.receivedArticle === "", close: close };
     btn.title = "Candle of Hope";
-    function label() { sr.textContent = state.lit ? "Candle of Hope, lit. Keep or share it" : "Light a Candle of Hope"; }
+    function label() { var t = state.lit ? "Candle of Hope, lit. Keep or share it" : "Light a Candle of Hope"; sr.textContent = t; btn.setAttribute("aria-label", t); }
+    launchers.push(label);
     function open() {
       if (!panel) { panel = buildPanel(ctx); anchor.appendChild(panel); }
       panel.hidden = false; btn.setAttribute("aria-expanded", "true"); btn.setAttribute("aria-controls", panel.id);
@@ -408,7 +410,7 @@
     }
     btn.addEventListener("click", function () {
       var wasLit = state.lit;
-      lightAll(true); label();
+      lightAll(true); labelAll();
       if (!wasLit) { open(); return; }
       if (panel && !panel.hidden) close(false); else open();
     });
@@ -416,23 +418,45 @@
     anchor.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { ev.stopPropagation(); close(true); } });
     document.addEventListener("pointerdown", function (ev) { if (panel && !panel.hidden && !anchor.contains(ev.target)) close(false); });
 
+    // Black square tile, about 165 x 180 at full size. It sits beside the title
+    // (or above it on narrow screens), shrinking until it clears every line of
+    // masthead text and stays inside the window.
+    function textRects(node) {
+      if (!node) return [];
+      var r = document.createRange(); r.selectNodeContents(node);
+      return Array.prototype.filter.call(r.getClientRects(), function (x) { return x.width > 1; });
+    }
     function place() {
-      var range = document.createRange(); range.selectNodeContents(h1);
-      var rects = Array.prototype.filter.call(range.getClientRects(), function (r) { return r.width > 1; });
-      if (!rects.length) return;
-      var a = anchor.getBoundingClientRect();
-      var w = candle.wrap.offsetWidth, h = candle.wrap.offsetHeight;
-      var fs = parseFloat(getComputedStyle(h1).fontSize) || 40;
-      var first = rects[0], left, top;
-      // One line: beside the title, resting on its baseline. Two lines: just above the end of the first line.
-      if (rects.length === 1 && first.right + 10 + w <= a.right) {
-        left = first.right - a.left + Math.max(8, fs * 0.16);
-        top = first.bottom - a.top - h - fs * 0.16;
-      } else {
-        left = Math.min(first.right - a.left - w * 0.6, a.width - w);
-        top = first.top - a.top - h + fs * 0.12;
+      var lines = textRects(h1);
+      if (!lines.length) return;
+      var mast = h1.parentNode, m = mast.getBoundingClientRect(), a = anchor.getBoundingClientRect();
+      var vw = document.documentElement.clientWidth;
+      var gutter = vw < 600 ? 10 : 16, gap = vw < 600 ? 8 : 16;
+      var blocks = [];
+      Array.prototype.forEach.call(mast.querySelectorAll(".edition, .dateline, h1, .tagline"), function (n) { blocks = blocks.concat(textRects(n)); });
+      Array.prototype.forEach.call(mast.querySelectorAll(":scope > button, .jump-nav"), function (n) { var r = n.getBoundingClientRect(); if (r.width) blocks.push(r); });
+      var limitTop = m.top + 6;
+      function clear(x, y, w, h) {
+        if (x < gutter || x + w > vw - gutter || y < limitTop) return false;
+        return blocks.every(function (r) { return x + w + 4 <= r.left || x >= r.right + 4 || y + h + 4 <= r.top || y >= r.bottom + 4; });
       }
-      btn.style.left = Math.round(left) + "px"; btn.style.top = Math.round(top) + "px";
+      var best = null;
+      function consider(fn) {
+        for (var w = TILE_W; w >= TILE_MIN; w -= 3) {
+          var h = Math.round(w * TILE_H / TILE_W), p = fn(w, h);
+          if (clear(p.x, p.y, w, h)) { if (!best || w > best.w) best = { x: p.x, y: p.y, w: w, h: h }; return; }
+        }
+      }
+      // Beside the end of each title line, centered on it.
+      lines.forEach(function (ln) {
+        consider(function (w, h) { return { x: ln.right + gap, y: Math.max(limitTop, (ln.top + ln.bottom) / 2 - h / 2) }; });
+      });
+      // Top right corner of the masthead, above the title.
+      consider(function (w, h) { return { x: Math.min(m.right, vw - gutter) - w, y: limitTop }; });
+      if (!best) { var fw = TILE_MIN, fh = Math.round(fw * TILE_H / TILE_W); best = { x: Math.min(m.right, vw - gutter) - fw, y: limitTop, w: fw, h: fh }; }
+      btn.style.width = best.w + "px"; btn.style.height = best.h + "px";
+      btn.style.setProperty("--coh-k", (best.w / TILE_W).toFixed(3));
+      btn.style.left = Math.round(best.x - a.left) + "px"; btn.style.top = Math.round(best.y - a.top) + "px";
       btn.classList.add("is-placed");
       placePanel();
     }
@@ -447,6 +471,42 @@
     window.addEventListener("load", place);
     if (ctx.received) { lightAll(false); label(); open(); }
   }
+
+  /* ---------- Bottom corner launcher ---------- */
+  // A smaller fixed tile at the bottom left (the care desk bar is bottom right).
+  // Same behavior as the masthead tile; its panel opens just above it.
+  function initDock() {
+    var btn = el("button", "coh-candle-button coh-tile coh-tile--dock is-placed"); btn.type = "button"; btn.id = "candle-of-hope-dock";
+    btn.setAttribute("aria-expanded", "false"); btn.title = "Candle of Hope";
+    var sr = el("span", "sr-only"); btn.appendChild(sr);
+    document.body.appendChild(btn);
+    mountCandle(btn, DOCK_BODY);
+    var panel = null, ctx = { kind: "masthead", received: false, close: close };
+    function label() { var t = state.lit ? "Candle of Hope, lit. Keep or share it" : "Light a Candle of Hope"; sr.textContent = t; btn.setAttribute("aria-label", t); }
+    launchers.push(label);
+    function open() {
+      if (!panel) { panel = buildPanel(ctx); panel.classList.add("coh-panel--dock"); document.body.appendChild(panel); }
+      panel.hidden = false; btn.setAttribute("aria-expanded", "true"); btn.setAttribute("aria-controls", panel.id);
+    }
+    function close(focus) {
+      if (!panel || panel.hidden) return;
+      panel.hidden = true; btn.setAttribute("aria-expanded", "false");
+      if (focus) btn.focus();
+    }
+    btn.addEventListener("click", function () {
+      var wasLit = state.lit;
+      lightAll(true); labelAll();
+      if (!wasLit) { open(); return; }
+      if (panel && !panel.hidden) close(false); else open();
+    });
+    btn.addEventListener("keydown", function (ev) { if (ev.key === "Escape") close(true); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && panel && !panel.hidden && panel.contains(ev.target)) { ev.stopPropagation(); close(true); } });
+    document.addEventListener("pointerdown", function (ev) { if (panel && !panel.hidden && !panel.contains(ev.target) && !btn.contains(ev.target)) close(false); });
+    label();
+  }
+  var launchers = [];
+  function labelAll() { launchers.forEach(function (f) { f(); }); }
+  var TILE_W = 165, TILE_H = 180, TILE_MIN = 52, TILE_BODY = 36, DOCK_BODY = 16;
 
   /* ---------- Story sharing and the received candle ---------- */
   function escapeHtml(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -506,6 +566,6 @@
 
   window.RTCandle = { storyShareHtml: storyShareHtml, receivedHtml: receivedHtml, shareUrl: shareUrl };
 
-  function init() { initMasthead(); initContent(); syncKeepButtons(); }
+  function init() { initMasthead(); initDock(); initContent(); syncKeepButtons(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();

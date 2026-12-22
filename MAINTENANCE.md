@@ -21,6 +21,13 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: larger Candle of Hope tiles (top and bottom)
+
+- Owner request: the masthead Candle of Hope was too small. It is now a real button on a solid black square tile with rounded corners, about 165 x 180 px on wide screens, the lit candle centered with a warm glow. Script places it beside the end of the title (or in the top right corner above the title on narrow screens) and shrinks it until it clears every line of masthead text and stays inside the window. Measured sizes: about 147 x 160 at 1440 wide with a title as wide as the live font, 165 x 180 where there is room, about 57 x 62 to 81 x 88 on 390 px phones. No horizontal page scroll at 1440, 1024, 390 or 360.
+- Added a second launcher: a fixed 72 x 80 black tile at the bottom left (the My care desk bar stays bottom right), respecting phone safe areas. Same click behavior: first click lights every candle and opens the Candle of Hope panel, later clicks toggle it; its panel opens just above the tile. Escape and clicking outside close it. Both buttons carry an aria-label that updates when the candle is lit. Hidden in print.
+- Files: candle-of-hope.js, candle-of-hope.css, index.html (cache version 20261222-candle2 on the candle CSS and JS only). Nothing else changed.
+- Checks: JS syntax; Playwright Chromium screenshots at 1440 and 390 (plus 1024 and 360), top, top with panel open, bottom, bottom with panel open, with both the fallback font and a widened title simulating the live web font (Google Fonts is blocked in the test environment). No overlaps with the title, tagline, buttons or care desk bar.
+
 ### December 22, 2026: amputation cohort and tumor-related Holmes tremor recheck
 
 - Continued the recorded pair: `upper-limb-amputation-nerve-reconstruction-rehab-cohort-2026` and `holmes-tremor-brain-metastases-osimertinib-case-2026`. Added dedicated limitations, care-team questions and December 22 source checks. Retained stable IDs, original source links, DOI, publication/addition dates, tags and all other entries.
