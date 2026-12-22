@@ -21,6 +21,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: Candle of Hope moved to the top right, captioned, and live
+
+- Owner feedback: the tile did not look good centered on the right edge; take it up to the top right beside the masthead at the larger size he saw (about 206 x 225 on a 1920 window); it seemed to need a caption; it was only a photo, not live.
+- Placement: top of the tile lines up with the top of the masthead (36 px from the top), right side. 1640 px and wider: 200 x 220, fixed in the empty right margin, so it stays while scrolling and never covers the page column (measured at 1920x976: x 1692 to 1892, y 36, same after scrolling). 1400 to 1639: 176 x 194; 1280 to 1399: 160 x 176; 1060 to 1279: 120 x 132. Below 1640 the margin is too narrow for a fixed tile, so it sits at the top right of the page and scrolls away with it. Under 1060 (tablets, phones): 56 x 63 just under the top rule and inside the page edge, above the title, no caption, scrolls with the page. Checked with text boxes: no overlap with the title at 1920, 1440, 1366, 1024, 768 and 390; no sideways page scroll.
+- Caption "Light a Candle of Hope" under the tile in the page serif, italic, dark ink, centered; clicking it opens the panel like the tile. Hidden under 1060 px. The tile's accessible name is now "Light a Candle of Hope. Keep or share it".
+- Live flame: the photo is split into assets/candle-of-hope-body.webp (the same photo with everything above the wick base made black) and assets/candle-of-hope-flame.webp (the photo's own flame and halo, 172 x 104). The flame is laid over the body with screen blending at exactly the same spot and flickers (height and width) and sways (skew from the wick) on two CSS rhythms, with the warm breathing glow. So it is the same real candle, moving. No libraries, no canvas, about 4 KB of extra images. With reduced motion the original still photo (assets/candle-of-hope.webp) shows and the glow is steady.
+- The panel now opens to the left of the tile at the top (fixed with a fixed tile, scrolling with a scrolling tile); under 1060 px it is the bottom sheet.
+- Files: candle-of-hope.js, candle-of-hope.css, index.html (cache version 20261222-candle5 on the candle CSS and JS), assets/candle-of-hope-body.webp and assets/candle-of-hope-flame.webp added.
+- Checks: JS syntax; Playwright Chromium at 1920x976 (top and scrolled), 1440x900, 1366x768, 1024x768, 768 and iPhone 13 (390): positions above, panel opens with the send buttons, reduced motion shows the still photo, no page errors. Three frames 0.7 s apart show the flame moving.
+
 ### December 22, 2026: one Candle of Hope tile with the real CandleMe candle, and WhatsApp/Text/Email sending
 
 - Owner feedback: the drawn candle looked like a cartoon and was not his candle; one candle only; the black square is fine but the placement was not; he could not find WhatsApp or other ways to send.

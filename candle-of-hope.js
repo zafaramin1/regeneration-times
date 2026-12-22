@@ -1,9 +1,12 @@
 /*
  * Candle of Hope for The Regeneration Times.
  *
- * One fixed Candle tile on the right edge of the window, vertically centered,
- * on every screen size (owner, 2026-12-22: one candle only, the real candle,
- * placed in the center and always there). The picture is the real CandleMe
+ * One Candle tile at the top right beside the masthead, captioned "Light a
+ * Candle of Hope" (owner, 2026-12-22: one candle only, the real candle, up
+ * at the top, and live). See candle-of-hope.css for sizes per screen width.
+ * The live flame is the photo's own flame (assets/candle-of-hope-flame.webp)
+ * over the photo's candle body (assets/candle-of-hope-body.webp), animated
+ * with CSS only; reduced motion shows the still photo. The picture is the real CandleMe
  * lit Candle: assets/candle-of-hope.webp is a reduced crop of
  * iddas-platform frontend/public/candle-still.webp (the still shown while a
  * Candle opens), on its own black backdrop. No drawn candle and no WebGL.
@@ -19,7 +22,9 @@
   "use strict";
 
   var STORE_KEY = "rt-candle-of-hope";
-  var CANDLE_SRC = "assets/candle-of-hope.webp?v=20261222-candle4";
+  var CANDLE_SRC = "assets/candle-of-hope.webp?v=20261222-candle5";
+  var BODY_SRC = "assets/candle-of-hope-body.webp?v=20261222-candle5";
+  var FLAME_SRC = "assets/candle-of-hope-flame.webp?v=20261222-candle5";
 
   /* ---------- Keep (this browser only) ---------- */
   function readKept() {
@@ -158,15 +163,28 @@
     return panel;
   }
 
-  /* ---------- The one Candle tile (fixed, right edge, vertically centered) ---------- */
+  /* ---------- The one Candle tile (top right, with its caption and live flame) ---------- */
   function initTile() {
+    var dock = el("div", "coh-dock");
     var btn = el("button", "coh-tile"); btn.type = "button"; btn.id = "candle-of-hope";
-    btn.setAttribute("aria-expanded", "false"); btn.title = "Candle of Hope";
-    btn.setAttribute("aria-label", "Candle of Hope. Keep or share it");
-    var img = el("img", "coh-tile-img"); img.src = CANDLE_SRC; img.alt = ""; img.decoding = "async"; img.setAttribute("aria-hidden", "true");
-    btn.appendChild(img);
+    btn.setAttribute("aria-expanded", "false"); btn.title = "Light a Candle of Hope";
+    btn.setAttribute("aria-label", "Light a Candle of Hope. Keep or share it");
+    // The still photo (shown with reduced motion) and the live candle: the same photo's body
+    // with its own flame laid over it, flickering and swaying from the wick.
+    var stage = el("span", "coh-stage");
+    var still = el("img", "coh-still"); still.src = CANDLE_SRC; still.alt = ""; still.decoding = "async";
+    var live = el("span", "coh-live");
+    var body = el("img", "coh-body"); body.src = BODY_SRC; body.alt = ""; body.decoding = "async";
+    var sway = el("span", "coh-sway-wrap");
+    var flame = el("img", "coh-flame"); flame.src = FLAME_SRC; flame.alt = ""; flame.decoding = "async";
+    sway.appendChild(flame); live.appendChild(body); live.appendChild(sway);
+    stage.appendChild(still); stage.appendChild(live); stage.setAttribute("aria-hidden", "true");
+    btn.appendChild(stage);
     btn.appendChild(el("span", "coh-tile-glow"));
-    document.body.appendChild(btn);
+    var caption = el("p", "coh-caption"); caption.textContent = "Light a Candle of Hope"; caption.setAttribute("aria-hidden", "true");
+    caption.addEventListener("click", function () { btn.click(); });
+    dock.appendChild(btn); dock.appendChild(caption);
+    document.body.appendChild(dock);
     var panel = null;
     var ctx = { kind: "tile", received: state.receivedArticle === "", close: close };
     function open() {
@@ -181,7 +199,7 @@
     btn.addEventListener("click", function () { if (panel && !panel.hidden) close(false); else open(); });
     btn.addEventListener("keydown", function (ev) { if (ev.key === "Escape") close(true); });
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && panel && !panel.hidden && panel.contains(ev.target)) { ev.stopPropagation(); close(true); } });
-    document.addEventListener("pointerdown", function (ev) { if (panel && !panel.hidden && !panel.contains(ev.target) && !btn.contains(ev.target)) close(false); });
+    document.addEventListener("pointerdown", function (ev) { if (panel && !panel.hidden && !panel.contains(ev.target) && !dock.contains(ev.target)) close(false); });
     if (ctx.received) open();
   }
 
