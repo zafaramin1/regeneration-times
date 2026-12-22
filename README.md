@@ -69,6 +69,10 @@ The headline button and the "Read full details" button carry `aria-expanded`. Th
 
 When you change `styles.css`, `share.js` or `app.js`, bump the `?v=` version string on all asset links in `index.html` so phones load the new files.
 
+## Candle of Hope
+
+`candle-of-hope.js` and `candle-of-hope.css` add one small interactive candle beside the masthead title (placed by script over a zero-height anchor, so nothing below moves) and the quiet "Share with a Candle of Hope" action above Close the scroll in every open story. The flame is a standalone port of the CandleMe WebGL flame from iddas-platform (`FlameShaders.ts` copied unchanged, the `FlamePixi3.tsx` loop and `flame-motion.ts`); `candle/` holds reduced copies of the CandleMe body and wick images. One keep/share implementation serves both places. Keep is stored only in this browser (`rt-candle-of-hope`, no sign-in, profile or notification permission). Shared links are `?candle=hope` or `?article=STABLE_ID&candle=hope`; the receiver sees a lit candle and the story's real `evidence_level` above its headline. An optional sender note goes only into the sender's own text message or share sheet, never into the link. Under reduced motion the flame is drawn as a still frame. Monthly digests, notifications and Watch this study are not built.
+
 ## Reader guide, subscriptions, ideas and stories
 
 A visible reading guide sits before the articles. The side rail has three fully collapsible panels: Share Your Story, Have an idea?, and Stay connected. Founder credit is in the footer.

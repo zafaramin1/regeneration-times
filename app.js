@@ -431,6 +431,7 @@
     if (article.url) {
       detail += '<p class="source-link"><a href="' + escapeHtml(article.url) + '" target="_blank" rel="noopener noreferrer">Read the original article<span class="sr-only"> (opens in a new tab)</span></a></p>';
     }
+    if (window.RTCandle) { detail += window.RTCandle.storyShareHtml(article); }
     detail += CLOSE_HTML;
 
     return (
@@ -438,6 +439,7 @@
         '<div class="scroll-rod scroll-rod--top" aria-hidden="true"></div>' +
         '<div class="scroll-sheet">' +
           '<button type="button" class="scroll-close-top" aria-label="Close story"><span aria-hidden="true">×</span> Close</button>' +
+          (window.RTCandle ? window.RTCandle.receivedHtml(article) : "") +
           '<div class="entry-row" data-advance>' +
             '<h3 class="entry-head">' +
               '<button type="button" class="entry-headbtn" id="' + escapeHtml(headId) + '" aria-expanded="' + (level > 0 ? "true" : "false") + '" aria-controls="' + escapeHtml(qrId) + '">' +
