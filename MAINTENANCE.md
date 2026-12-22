@@ -21,6 +21,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: one Candle of Hope tile with the real CandleMe candle, and WhatsApp/Text/Email sending
+
+- Owner feedback: the drawn candle looked like a cartoon and was not his candle; one candle only; the black square is fine but the placement was not; he could not find WhatsApp or other ways to send.
+- One tile only. The masthead tile and the bottom left tile are removed, and so is the small candle in the received-link note (the note text, evidence level and Keep button stay). The single black rounded tile is fixed on the right edge of the window, vertically centered, and stays put while scrolling: 165 x 180 at 1400 px and wider, 120 x 131 from 900 to 1399, 76 x 84 on phones (right edge, 6 px in). Measured at 1920x976: x 1739, y 398, unchanged after scrolling. At 390 wide: page width equals window width (no sideways scroll).
+- The picture is the real CandleMe lit Candle: assets/candle-of-hope.webp is a crop of iddas-platform frontend/public/candle-still.webp (the still shown while a Candle opens, CandleStill.tsx), cut to the candle with its own pure black backdrop and reduced to 172 x 460 (about 4 KB). A soft warm light over the flame breathes slowly (off with reduced motion). The WebGL flame port and the candle/candle-body.webp and candle/candle-wick.webp files are removed.
+- Sending (tile panel and every story's "Share with a Candle of Hope" panel): a "Share..." button opens the phone's own share sheet where the browser has one (iPhone Safari, Android Chrome); always shown under it are WhatsApp (https://wa.me/?text=...), Text message (sms:?&body=...), Email (mailto: with subject and body) and Copy link, plus the link itself as selectable text. The optional note goes only into that message, never into the link. If the share sheet fails, the status line points to the direct buttons.
+- Tapping the tile opens or closes the panel (to the left of the tile on wide screens, a bottom sheet on phones); Escape and tapping outside close it. A ?candle=hope link with no story opens the panel on arrival, as before.
+- Files: candle-of-hope.js (rewritten, much smaller), candle-of-hope.css, index.html (cache version 20261222-candle4 on the candle CSS and JS only), assets/candle-of-hope.webp added, candle/ removed.
+- Checks: JS syntax; Playwright Chromium at 1920x976 and iPhone 13 (390 wide): one tile, fixed while scrolling, panel open with the four send buttons and link text, received story link shows the note above the headline, story share panel has the send buttons, no page errors. Native share sheet is not testable in headless Chromium (no navigator.share there, so the button correctly hides); a real phone check remains.
+
 ### December 22, 2026: Candle of Hope tiles always lit, fuller, top tile hidden on phones
 
 - Owner feedback on the live tiles: the candle must always show its flame, there was too much black space, and on his phone the top tile looked very large and the page seemed cut off at the right.

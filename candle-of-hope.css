@@ -1,81 +1,44 @@
-/* Candle of Hope. Positioned over the existing masthead without changing its layout. */
-.coh-masthead { position: relative; height: 0; margin: 0; padding: 0; text-align: left; }
-.coh-candle-button {
-  position: absolute; left: 0; top: 0; z-index: 4;
-  display: inline-block; margin: 0; padding: 0;
-  background: transparent; border: 0; border-radius: 3px;
-  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
-  visibility: hidden;
-}
-.coh-candle-button.is-placed, .coh-candle-button--received { visibility: visible; }
-/* Larger touch target than the small candle itself. */
-.coh-candle-button::before { content: ""; position: absolute; inset: -10px -12px -6px; }
-.coh-candle-button:focus-visible { outline: 2px solid #702c3a; outline-offset: 4px; }
-.coh-candle { position: relative; display: block; pointer-events: none; }
-.coh-body, .coh-wick, .coh-flame, .coh-glow, .coh-fallback-flame { position: absolute; display: block; }
-.coh-body { z-index: 1; }
-.coh-wick { z-index: 2; transform: translateX(-50%); object-fit: cover; object-position: top; }
-.coh-flame { z-index: 3; opacity: 0; transition: opacity .3s ease-out; }
-.coh-glow {
-  z-index: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 190, 90, .45) 0%, rgba(255, 170, 60, .16) 45%, rgba(255, 160, 60, 0) 72%);
-  opacity: 0; transition: opacity .6s ease-out;
-}
-.coh-fallback-flame {
-  z-index: 3; width: 7px; margin-left: -3.5px; opacity: 0;
-  border-radius: 50% 50% 45% 45% / 70% 70% 30% 30%;
-  background: radial-gradient(ellipse at 50% 75%, #fff6d8 0%, #ffd27a 35%, #f08a2a 70%, rgba(220, 90, 20, 0) 100%);
-}
-.is-lit .coh-flame, .is-lit .coh-glow { opacity: 1; }
-.coh-candle--no-gl.is-lit .coh-fallback-flame { opacity: 1; }
-.coh-candle--no-gl .coh-flame { display: none; }
-
-/* Black square tiles: the masthead one (sized and placed by script, about 165 x 180)
-   and the smaller fixed one at the bottom left. */
+/* Candle of Hope: one fixed tile with the real CandleMe candle picture,
+   on the right edge of the window, vertically centered, on every screen. */
 .coh-tile {
+  position: fixed; z-index: 21; top: 50%; right: max(16px, calc(env(safe-area-inset-right, 0px) + 12px));
+  width: 165px; height: 180px; margin: 0; padding: 0; transform: translateY(-50%);
   display: flex; align-items: center; justify-content: center; overflow: hidden;
-  background: #000; border-radius: 10px; box-shadow: 0 4px 14px rgba(18, 18, 18, .22);
+  background: #000; border: 0; border-radius: 10px; box-shadow: 0 4px 14px rgba(18, 18, 18, .22);
+  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
 }
-.coh-tile::before { content: none; }
-.coh-tile::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .6s ease-out;
-  background: radial-gradient(ellipse 70% 62% at 50% 34%, rgba(255, 186, 90, .38) 0%, rgba(255, 160, 60, .14) 45%, rgba(255, 150, 50, 0) 78%);
-}
-.coh-tile:has(.is-lit)::after { opacity: 1; }
-.coh-tile .coh-glow { width: 150px; height: 150px; margin: -75px 0 0 -75px; }
 .coh-tile:focus-visible { outline: 3px solid #702c3a; outline-offset: 3px; }
-.coh-tile--top { width: 165px; height: 180px; }
-.coh-tile--top .coh-candle { flex: none; transform: scale(var(--coh-k, 1)) translateY(-11px); }
-.coh-tile--dock {
-  position: fixed; top: auto; z-index: 21; width: 72px; height: 80px;
-  left: max(1rem, calc(env(safe-area-inset-left, 0px) + .75rem));
-  bottom: max(1rem, calc(env(safe-area-inset-bottom, 0px) + .75rem));
+.coh-tile-img { display: block; height: 90%; width: auto; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+/* A soft warm light around the flame of the picture, breathing gently. */
+.coh-tile-glow {
+  position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(ellipse 38% 22% at 50% 17%, rgba(255, 190, 100, .30) 0%, rgba(255, 160, 60, .10) 55%, rgba(255, 150, 50, 0) 100%);
+  animation: coh-breathe 3.2s ease-in-out infinite;
 }
-.coh-tile--dock .coh-candle { flex: none; transform: translateY(-4px); }
-.coh-tile--dock .coh-glow { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
-/* Phones: the top tile is hidden; the bottom left tile is the launcher there. */
-@media (max-width: 599px) { .coh-tile--top { display: none !important; } }
-.coh-panel.coh-panel--dock {
-  transform: none;
-  position: fixed; z-index: 31;
-  left: max(1rem, calc(env(safe-area-inset-left, 0px) + .75rem));
-  bottom: calc(max(1rem, calc(env(safe-area-inset-bottom, 0px) + .75rem)) + 88px);
-  width: min(22rem, calc(100vw - 2rem)); max-height: calc(100dvh - 8rem); overflow-y: auto;
+@keyframes coh-breathe { 0%, 100% { opacity: .65; } 37% { opacity: 1; } 58% { opacity: .8; } 80% { opacity: .95; } }
+@media (prefers-reduced-motion: reduce) { .coh-tile-glow { animation: none; opacity: .85; } }
+@media (max-width: 1399px) { .coh-tile { width: 120px; height: 131px; } }
+@media (max-width: 899px) { .coh-tile { width: 76px; height: 84px; border-radius: 8px; right: max(6px, calc(env(safe-area-inset-right, 0px) + 4px)); } }
+
+/* The tile's panel opens to the left of it on wide screens, as a bottom sheet on phones. */
+.coh-panel.coh-panel--tile {
+  position: fixed; z-index: 31; top: 50%; transform: translateY(-50%);
+  right: calc(max(16px, calc(env(safe-area-inset-right, 0px) + 12px)) + 165px + 12px);
+  width: min(23rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow-y: auto;
   box-shadow: 0 6px 18px rgba(18, 18, 18, .18);
 }
-@media (max-width: 540px) {
-  .coh-tile--dock { left: max(.75rem, calc(env(safe-area-inset-left, 0px) + .5rem)); bottom: max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .5rem)); }
-  .coh-panel.coh-panel--dock { left: max(.75rem, calc(env(safe-area-inset-left, 0px) + .5rem)); width: calc(100vw - 1.5rem); }
+@media (max-width: 1399px) { .coh-panel.coh-panel--tile { right: calc(max(16px, calc(env(safe-area-inset-right, 0px) + 12px)) + 120px + 12px); } }
+@media (max-width: 899px) {
+  .coh-panel.coh-panel--tile {
+    top: auto; transform: none; left: .75rem; right: .75rem; width: auto;
+    bottom: max(.75rem, calc(env(safe-area-inset-bottom, 0px) + .5rem)); max-height: calc(100dvh - 5rem);
+  }
 }
 
 .coh-panel {
   font: .78rem/1.5 var(--sans); color: var(--ink); text-align: left;
   background: var(--paper); border: 1px solid var(--ink); border-top: 3px double var(--ink);
   padding: .75rem .9rem .8rem;
-}
-.coh-panel--masthead {
-  position: absolute; z-index: 30; left: 50%; transform: translateX(-50%);
-  width: min(22rem, calc(100vw - 2rem)); box-shadow: 0 6px 18px rgba(18, 18, 18, .14);
 }
 .coh-panel--story { margin: .6rem auto 0; max-width: 30rem; }
 .coh-panel[hidden] { display: none; }
@@ -95,6 +58,18 @@
 .coh-updates { margin: .35rem 0 0; padding-top: .45rem; border-top: 1px dotted rgba(90, 60, 20, .45); font-size: .74rem; }
 .coh-updates a { color: #702c3a; }
 .coh-updates-label { font-weight: 600; }
+/* Send buttons: the share sheet, then WhatsApp, Text, Email and Copy link, then the link itself. */
+.coh-send {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: .35rem .7rem;
+  font: 600 .78rem/1.2 var(--sans); color: #702c3a; background: #fffdf8; border: 1px solid #702c3a; border-radius: 3px;
+  text-decoration: none; cursor: pointer;
+}
+.coh-send:hover { background: #f6eee6; }
+.coh-send:focus-visible { outline: 2px solid #702c3a; outline-offset: 2px; }
+.coh-send--primary { width: 100%; margin: 0 0 .4rem; color: #fff; background: #702c3a; }
+.coh-send--primary:hover { background: #4f1d28; }
+.coh-sheet { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin: 0 0 .45rem; }
+.coh-linktext { display: block; width: 100%; margin: 0 0 .35rem; padding: .35rem .45rem; font: .74rem/1.3 var(--sans); color: var(--ink); background: #f7f3ea; border: 1px solid #b9b3a7; border-radius: 2px; }
 .coh-status { margin: .3rem 0 0; min-height: 0; font-size: .72rem; color: #3f3a33; }
 .coh-status:empty { display: none; }
 
@@ -106,13 +81,12 @@
 .coh-story-share-button:hover { color: #4f1d28; }
 
 .coh-received {
-  display: flex; align-items: flex-end; gap: .85rem; margin: 0 0 .7rem; padding: .55rem 0 .6rem;
+  margin: 0 0 .7rem; padding: .55rem 0 .6rem;
   border-bottom: 1px dotted rgba(90, 60, 20, .45); font: .78rem/1.45 var(--sans);
 }
-.coh-candle-button--received { position: relative; flex: none; }
 .coh-received-text p { margin: 0; }
 .coh-received-title { font: 700 .95rem/1.3 var(--serif); }
 .coh-received-evidence span { font-weight: 600; }
 .coh-received-actions { margin-top: .1rem !important; }
 
-@media print { .coh-tile--dock, .coh-masthead, .coh-story-share, .coh-received, .coh-panel { display: none !important; } }
+@media print { .coh-tile, .coh-story-share, .coh-received, .coh-panel { display: none !important; } }
