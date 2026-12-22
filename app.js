@@ -506,6 +506,16 @@
     return Number(entry.getAttribute("data-level")) || 0;
   }
 
+  // A blank inquiry can use the story the reader has explicitly opened.
+  window.addEventListener("rt-current-inquiry-request", function (event) {
+    var entry = contentEl.querySelector('.entry[data-level="1"], .entry[data-level="2"]');
+    var button = entry && entry.querySelector("[data-prepare-inquiry]");
+    var story = button && articles.find(function (a) { return a.id === button.getAttribute("data-prepare-inquiry"); });
+    if (!story) return;
+    var resource = careResources.find(function (r) { return r.url.replace(/\/$/, "") === (story.trial_url || story.url).replace(/\/$/, ""); });
+    event.detail.selection = {story: story, resource: resource || null};
+  });
+
   contentEl.addEventListener("click", function (event) {
     var target = event.target;
     var inquiry = target.closest("[data-prepare-inquiry]");
@@ -1048,4 +1058,5 @@
   }
   loadArticles();
 })();
+
 

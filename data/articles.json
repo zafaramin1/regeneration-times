@@ -5481,7 +5481,17 @@
     "evidence_level": "Conference abstract; single case report, no control",
     "limitation": "One patient. Dose, tremor scores and length of follow-up are not given in the abstract. Not a trial.",
     "date_note": "Background research: presented at the MDS Virtual Congress 2021 (September 2021); the abstract page does not give an exact posting date.",
-    "verified_on": "2026-11-24"
+    "verified_on": "2026-11-24",
+    "contacts": [
+      {
+        "name": "Dr. Fang Ba",
+        "email": "fb@ualberta.ca",
+        "role": "Study coauthor; public university research contact, not a confirmed patient intake or recruiting study contact",
+        "source_url": "https://apps.ualberta.ca/directory/person/fb",
+        "verified_on": "2026-12-22"
+      }
+    ],
+    "contact_note": "Dr. Fang Ba is a coauthor of this conference abstract. Her public University of Alberta email is filled in for a research inquiry. This is a published case report, not a recruiting trial. Patient intake, appointment availability and acceptance are unconfirmed."
   },
   {
     "id": "mixed-holmes-cerebellar-tremor-medulloblastoma-propranolol-topiramate-2026",

@@ -21,6 +21,13 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: inquiry recipient auto-fill
+
+- Fixed the recipient field to use published story contacts, resource contact arrays and legacy primary resource email fields. Contact buttons now show the actual email, role, official source link and contact-check date; exported/imported logs retain that provenance. Selecting another source clears old contact options. Existing manually selected recipients are preserved; a saved draft with an empty recipient can receive newly verified contact data when reopened from its source.
+- New inquiry uses the story explicitly open in the journal, matching the owner’s screenshot workflow. Without an open story it explains that a source or manual contact is required. Preparing an inquiry brings the selected source and recipient into view instead of scrolling past them to AI. Standard wording no longer assumes every research article is an active program or recruiting study. No email sent and AI processing is unchanged.
+- Added only a verified public research contact to `pramipexole-tremor-thalamic-midbrain-glioma-mds-2021`: Dr. Fang Ba, fb@ualberta.ca, https://apps.ualberta.ca/directory/person/fb, checked December 22. Read the official directory, which publishes both that address and the exact conference publication; checked the original MDS abstract author list. Clearly labeled a coauthor research route, not confirmed patient intake or recruitment. All research text, dates and 317 article records retained; no resource data changed.
+- Validation: app.js and inquiry.js syntax; full-app DOM regression for the screenshot flow, story/resource auto-fill, array-only and legacy resource fields, alternate selection, source isolation, saved empty-draft enrichment, provenance retention and changing recipients after Sent without overwriting history. General inquiries and missing public contacts stay blank with an explanation. Live Pages verification follows publication.
+
 ### December 21, 2026
 
 - Continued the recorded pair: `crizotinib-kif5c-met-fusion-infant-glioma-hemiparesis-2026` and `pcnsl-five-year-survivor-sustained-rehabilitation-case-2026`. Added dedicated limitations and December 21 source checks. Preserved IDs, URLs, DOI, publication/addition dates, sections and tags.
@@ -322,3 +329,4 @@ Continue from this backlog and the current README. The existing research task ad
 
 - After a firsthand walkthrough and feedback from a few families, choose the initial paid feature and pilot offer. No price or paid launch is agreed yet.
 - Confirm the complete signed-in owner AI-drafting and care-desk restoration experience when convenient. This does not block public editorial or usability improvements.
+
