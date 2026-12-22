@@ -173,7 +173,7 @@
   }
   function matches(article, needle) {
     var terms = searchTerms(needle);
-    var haystack = normalizeSearch([article.title, article.quick_read, article.summary, article.source, article.category, article.why_it_matters, article.evidence_level].concat(tagList(article)).join(" "));
+    var haystack = normalizeSearch([article.title, article.quick_read, article.summary, article.source, article.category, article.why_it_matters, article.plain_meaning, article.evidence_level].concat(tagList(article)).join(" "));
     return terms.every(function (term) { return haystack.indexOf(term) !== -1; });
   }
   function passesReadingOptions(article) {
@@ -363,6 +363,17 @@
     return values;
   }
 
+  function evidenceInPlainWords(article) {
+    var stage = article.tags && article.tags.stage;
+    if (stage === "Lab study") return "Studied in a laboratory. It has not shown a recovery benefit in people.";
+    if (stage === "Animal study") return "Tested in animals. The same effect or a useful treatment benefit in people has not been established by this study.";
+    if (stage === "Recruiting trial") return "A study listing describes research being offered, not proof that the treatment works or that a reader can join.";
+    if (stage === "Review") return "This brings together earlier research. It does not add a new group of patients or prove every approach works.";
+    if (stage === "Approved") return "Approval is for particular uses and patients. It does not mean the treatment suits every diagnosis.";
+    if (/single (patient|case)|one (patient|person|adult|child)|case report/i.test(article.evidence_level || "")) return "A report about one person can suggest a question to explore. It cannot tell us what will happen for someone else.";
+    return "Findings in a study group cannot predict one person's recovery. Check who was studied and what actually improved.";
+  }
+
   function entryHtml(article, section, index) {
     var key = section.id + "--" + (article.id || index);
     var level = openEntries[key] || 0;
@@ -387,12 +398,12 @@
       ? '<div class="quick-read" data-advance><p class="qr-label">Quick Read</p><p class="qr-text">' + escapeHtml(article.quick_read) + "</p></div>"
       : "";
 
+    var meaning = article.plain_meaning || article.why_it_matters || "Read the full details to see who was studied, what changed and what remains unknown.";
+    quick += '<div class="plain-meaning"><h4 class="qr-label">What this could mean</h4><p class="qr-text">' + escapeHtml(meaning) + '</p><p class="meaning-evidence">' + escapeHtml(evidenceInPlainWords(article)) + '</p></div>';
+    quick += '<div class="story-community-link"><button type="button" class="quiet-button" data-reader-form="story" data-story-topic="' + escapeHtml(article.id) + '">Share your experience</button><a href="#reader-stories">Read others’ experiences</a></div>';
     var detail = "";
     if (article.summary) {
       detail += '<h4 class="d-label">Summary</h4><p class="summary">' + escapeHtml(article.summary) + "</p>";
-    }
-    if (article.why_it_matters) {
-      detail += '<h4 class="d-label">Why it matters</h4><p class="why">' + escapeHtml(article.why_it_matters) + "</p>";
     }
     if (article.limitation) { detail += '<h4 class="d-label">What this does not show</h4><p class="study-limit">' + escapeHtml(article.limitation) + '</p>'; }
     detail += '<div class="care-team-note"><h4 class="d-label">A question for your care team</h4><p>' + escapeHtml(article.care_question || "Does this research apply to my diagnosis and recovery? What are its limitations, and what rehabilitation assessment or registered trial would be appropriate?") + '</p><button type="button" data-copy-note="' + escapeHtml(article.id) + '">Copy discussion note with source</button></div>';
@@ -505,6 +516,27 @@
   function levelOf(entry) {
     return Number(entry.getAttribute("data-level")) || 0;
   }
+
+  // Reopen the exact public source from a private email record.
+  window.addEventListener("rt-open-inquiry-source", function (event) {
+    var selected = event.detail, story = articles.find(function (a) { return a.id === selected.storyId; });
+    if (story) {
+      filters = emptyFilters(); publicationWindow = "all"; humanOnly = false; savedOnly = false;
+      query = story.title; searchInput.value = query; openEntries = {}; writeHash(); render();
+      var button = contentEl.querySelector('[data-prepare-inquiry="' + story.id + '"]'), entry = button && button.closest(".entry");
+      if (!entry) return;
+      var dialog = document.getElementById("care-desk-dialog"); if (dialog.open) dialog.close();
+      setLevel(entry, 1); entry.querySelector(".entry-headbtn").focus({preventScroll:true}); entry.scrollIntoView({block:"start",behavior:"auto"}); selected.opened = true; return;
+    }
+    var resource = careResources.find(function (r) { return r.id === selected.resourceId; });
+    if (resource) {
+      filters = emptyFilters(); query = ""; searchInput.value = ""; publicationWindow = "all"; humanOnly = false; savedOnly = false;
+      document.getElementById("care-age").value = "all"; document.getElementById("care-region").value = "all"; writeHash(); render();
+      var request = document.querySelector('[data-resource-inquiry="' + resource.id + '"]'), card = request && request.closest(".care-resource");
+      if (!card) return;
+      var desk = document.getElementById("care-desk-dialog"); if (desk.open) desk.close(); document.getElementById("care-directory-panel").open = true; card.open = true; card.querySelector("summary").focus(); card.scrollIntoView({block:"start",behavior:"auto"}); selected.opened = true;
+    }
+  });
 
   // A blank inquiry can use the story the reader has explicitly opened.
   window.addEventListener("rt-current-inquiry-request", function (event) {
@@ -863,7 +895,7 @@
         articles.length + " stories available. Results update as you type.";
     document.getElementById("search-view").hidden = !articlesReady || !activeSearch;
 
-    navEl.innerHTML = '<a href="#how-to">How to read</a><a href="#finder">Find research</a><a href="#care-directory" data-open-care>Find care</a>' +
+    navEl.innerHTML = '<a href="#how-to">How to read</a><a href="#finder">Find research</a><a href="#care-directory" data-open-care>Find care</a><a href="#reader-stories">Reader stories</a>' +
       view.sections.filter(function (section) { return ["top", "latest", "search", "trials"].indexOf(section.kind) !== -1 || section.id === "brain-tumor-recovery"; }).map(function (section) {
         return '<a href="#' + escapeHtml(section.id) + '">' + escapeHtml(section.title) + '</a>';
       }).join("");

@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261222-email">
+  <link rel="stylesheet" href="styles.css?v=20261222-readers">
 </head>
 <body>
   <a class="skip" href="#content">Skip to stories</a>
@@ -32,6 +32,7 @@
     <h1>The Regeneration Times</h1>
     <p class="tagline">Nerve repair and regeneration breakthroughs, every day.</p>
     <button type="button" class="quiet-button masthead-care-desk" data-open-care-desk="context">My care desk <span aria-hidden="true">＋</span></button>
+    <button type="button" class="quiet-button" data-open-email-history>My emails <span data-inquiry-count></span></button>
     <nav class="jump-nav" id="jump-nav" aria-label="Jump to section"></nav>
   </header>
 
@@ -50,9 +51,9 @@
     <aside class="community-rail" aria-label="Join the conversation">
       <details class="community-panel" id="share">
         <summary>Share Your Story</summary>
-        <p>A recovery experience, a helpful resource or an article of your own? Everyone is welcome. Submissions are reviewed before anything is published.</p>
+        <p>Share what daily life and recovery have been like, including setbacks and practical lessons. Choose private feedback or permission to publish. You can separately opt in to requests for an introduction through the editors. Nothing is published automatically.</p>
         <button type="button" class="reader-action" data-reader-form="story">Share with the editors</button>
-        <p class="community-note">Email required so we can reply. Your email stays private.</p><button type="button" class="quiet-button" data-open-records>Documents &amp; AI review</button>
+        <p class="community-note">Email required so editors can reply. It is never displayed with your story. <a href="#reader-stories">Read reader stories</a>.</p><button type="button" class="quiet-button" data-open-records>Documents &amp; AI review</button>
       </details>
       <details class="community-panel" id="ideas">
         <summary>Have an idea?</summary>
@@ -146,6 +147,15 @@
     <p class="loading" id="loading">Loading stories…</p>
   </main>
 
+  <section class="reader-stories-section" id="reader-stories" aria-labelledby="reader-stories-heading">
+    <p class="small-kicker">Learning from each other</p><h2 id="reader-stories-heading">Reader stories</h2>
+    <p>What has daily life been like? What made rehabilitation easier, what was difficult, and what questions did you wish you had asked? Experiences can help others feel less alone and prepare for conversations with their care team.</p>
+    <div class="guide-actions"><button type="button" class="reader-action" data-reader-form="story">Share your story</button><a href="#share">How sharing works</a></div>
+    <p class="community-note">Personal experiences are separate from research evidence. Stories are reviewed before publication. Sharing a story and being open to introductions are separate choices. An experience is not a treatment recommendation or a promise of the same result.</p>
+    <p id="reader-stories-status" role="status">Loading reader stories…</p><div id="reader-stories-list" class="reader-stories-grid"></div>
+    <button type="button" class="quiet-button" id="reader-stories-retry" hidden>Try loading reader stories again</button>
+  </section>
+
   <section class="editorial-note" aria-label="About our research coverage">
     <details><summary>How we choose and explain research</summary>
       <p>We link to original papers and trial registries, keep their publication dates, and identify the type of evidence. A laboratory finding, a single-person report and a controlled human trial answer different questions. A study being published does not mean a treatment is approved or available.</p>
@@ -170,13 +180,19 @@
       <p id="reader-form-description">Free research and recovery updates.</p>
       <label for="reader-email">Email <span>(required)</span></label>
       <input id="reader-email" name="emailAddress" type="email" autocomplete="email" required maxlength="254">
-      <label for="reader-name">Name <span>(optional)</span></label>
+      <label for="reader-name">Name for the editors <span>(optional)</span></label>
       <input id="reader-name" name="entry.1567179684" type="text" autocomplete="name" maxlength="100">
       <div id="reader-message-fields" hidden>
         <label for="reader-message">Your idea or story <span>(required)</span></label>
         <textarea id="reader-message" name="entry.881307721" rows="5" maxlength="6000"></textarea>
-        <label for="reader-permission">Permission to publish</label>
-        <select id="reader-permission" name="entry.1824596049"><option value="No, this is private feedback for the editors.">Private feedback only</option><option value="Yes, you may edit and publish it with credit; keep my email private.">You may edit and publish this with credit; keep my email private</option></select>
+        <div id="reader-publication-choice"><label for="reader-permission">May the editors publish your story?</label>
+        <select id="reader-permission" name="entry.1824596049"><option value="No, this is private feedback for the editors.">No. Keep this private for the editors.</option><option value="Yes, you may edit and publish it with credit; keep my email private.">Yes. You may edit and publish it; keep my email private.</option></select></div>
+        <div id="reader-story-choices" hidden>
+          <label for="reader-public-name">Name to show with a published story <span>(optional)</span></label><input id="reader-public-name" maxlength="80" placeholder="First name or nickname; leave blank for A reader">
+          <p class="community-note">Your name for the editors above stays private. Use a nickname here if you prefer.</p>
+          <label class="form-consent"><input type="checkbox" id="reader-contact-optin"> <span>If my story is published, the editors may ask me whether I want an introduction to another reader.</span></label>
+          <p class="community-note">Optional and off by default. This does not share your email or start a conversation. Both people must agree before contact details are exchanged. You can change your choice by sending private feedback.</p>
+        </div>
       </div>
       <input type="hidden" name="entry.25366126" id="reader-submission-type" value="Idea or feedback">
       <input type="hidden" name="fvv" value="1"><input type="hidden" name="pageHistory" value="0">
@@ -272,10 +288,23 @@
         <p id="inquiry-intro" class="community-note">Choose <strong>Email about this</strong> on a story or care resource. We fill the published recipient when one is available and prepare a message for you. No journal sign-in is needed.</p>
         <button type="button" class="quiet-button" id="inquiry-new">New email</button>
         <p id="inquiry-status" role="status"></p>
+        <section id="my-emails" class="email-history-panel" aria-labelledby="my-emails-heading">
+          <h4 id="my-emails-heading" tabindex="-1">My emails</h4><p id="inquiry-history-count" class="community-note"></p>
+          <label class="field-label" for="inquiry-history-search">Find an email</label><input id="inquiry-history-search" type="search" placeholder="Search a name, recipient or topic, such as dopamine">
+          <label class="field-label" for="inquiry-history-filter">Show</label><select id="inquiry-history-filter"><option value="all">All emails</option><option value="sent">Sent</option><option value="draft">Drafts / sending not confirmed</option></select>
+          <p class="community-note">Draft means the site has not recorded your sending confirmation. If you already sent a message, choose <strong>Mark as sent</strong> on its card.</p>
+          <div id="inquiry-list"></div>
+          <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember"> Keep my email history on this browser</label><p id="inquiry-storage-status" class="community-note">Optional storage on this browser profile. Anyone using it may be able to read these messages. It is not encrypted or shared between devices.</p>
+        <details class="inquiry-options" id="inquiry-log-options"><summary>Export, import or clear my email history</summary>
+
+          <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-export">Export inquiry log</button><label class="quiet-button" for="inquiry-import">Open inquiry log</label><input id="inquiry-import" type="file" accept=".json,application/json" hidden><button type="button" class="quiet-button" id="inquiry-clear">Clear inquiry log</button></div>
+          <div id="inquiry-clear-confirm" hidden><p>Clear all inquiries from this page and this browser? Export a copy first if needed.</p><button type="button" class="quiet-button" id="inquiry-clear-yes">Clear inquiries now</button><button type="button" class="quiet-button" id="inquiry-clear-no">Keep inquiries</button></div>
+        </details>
+        </section>
         <form id="inquiry-form" autocomplete="off" hidden>
           <div id="inquiry-start" tabindex="-1">
             <p class="small-kicker" id="inquiry-readiness">Review your email</p>
-            <h4 id="inquiry-source-title"></h4>
+            <h4 id="inquiry-source-title"></h4><button type="button" class="quiet-button" id="inquiry-open-story" hidden>Read article in this journal</button><p id="inquiry-current-status" class="inquiry-current-status" role="status"></p>
             <ol class="inquiry-steps" aria-label="How to send your email"><li>Check the recipient and message.</li><li>Choose <strong>Open email to send</strong>.</li><li>Click <strong>Send</strong> in your email app.</li></ol>
           </div>
           <label class="field-label" for="inquiry-recipient">To</label><input id="inquiry-recipient" type="email" maxlength="200" placeholder="Published research or program email" aria-describedby="inquiry-recipient-help">
@@ -285,7 +314,7 @@
           <label class="field-label" for="inquiry-body">Message (you can edit this)</label><textarea id="inquiry-body" rows="8" maxlength="6000" required aria-describedby="inquiry-body-help"></textarea><p id="inquiry-body-help" class="community-note">Review the wording and replace [Your name] at the end before sending.</p>
           <div class="inquiry-send-bar"><button type="button" class="reader-action" id="inquiry-email">Open email to send</button><button type="button" class="quiet-button" id="inquiry-copy">Copy email</button></div>
           <p class="inquiry-send-help">Your email app opens with the recipient, subject and message filled in. You click <strong>Send</strong> there.</p>
-          <p id="inquiry-send-status" role="status" class="community-note"></p>
+          <p id="inquiry-send-status" role="status" class="community-note"></p><div class="inquiry-sent-check"><p>Already clicked Send in your email app?</p><button type="button" class="quiet-button" id="inquiry-sent">Mark as sent</button><p class="community-note">This records your confirmation. The journal cannot see your email app’s Sent folder.</p></div>
           <p class="community-note">If no app opens, choose <strong>Copy email</strong> and paste it into a new message in Gmail, Outlook or your usual email service.</p>
           <details class="inquiry-options"><summary>Where did this contact come from?</summary>
             <p id="inquiry-contact-note" class="community-note"></p><div id="inquiry-contacts" aria-label="Published contacts"></div>
@@ -299,17 +328,13 @@
           <details class="inquiry-options"><summary>Save and track this email (optional)</summary>
             <button type="submit" class="quiet-button">Save draft</button>
             <label class="field-label" for="inquiry-due">Follow-up date</label><input id="inquiry-due" type="date">
-            <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-sent">I sent this email</button><button type="button" class="quiet-button" id="inquiry-replied">Record reply</button><button type="button" class="quiet-button" id="inquiry-close">Close inquiry</button><button type="button" class="quiet-button" id="inquiry-reminder">Download calendar reminder</button></div>
+            <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-replied">Record reply</button><button type="button" class="quiet-button" id="inquiry-close">Close inquiry</button><button type="button" class="quiet-button" id="inquiry-reminder">Download calendar reminder</button></div>
             <p class="community-note">Sent and reply status are your own records. This journal cannot check your inbox or confirm delivery.</p>
             <label class="field-label" for="inquiry-reply">Reply or next-step note</label><textarea id="inquiry-reply" rows="3" maxlength="3000" placeholder="Record a reply or next step. Use the provider’s secure portal for clinical documents."></textarea><button type="button" class="quiet-button" id="inquiry-add-note">Add to history</button>
             <h4>History</h4><ol id="inquiry-history"></ol>
           </details>
         </form>
-        <details class="inquiry-options" id="inquiry-log-options"><summary>My saved emails and history</summary>
-          <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember"> Remember inquiry history in this browser</label><p class="community-note">Optional storage on this browser profile. Anyone using it may be able to read these messages. History is not encrypted or shared between devices. Export a copy to keep or share privately.</p>
-          <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-export">Export inquiry log</button><label class="quiet-button" for="inquiry-import">Open inquiry log</label><input id="inquiry-import" type="file" accept=".json,application/json" hidden><button type="button" class="quiet-button" id="inquiry-clear">Clear inquiry log</button></div>
-          <div id="inquiry-clear-confirm" hidden><p>Clear all inquiries from this page and this browser? Export a copy first if needed.</p><button type="button" class="quiet-button" id="inquiry-clear-yes">Clear inquiries now</button><button type="button" class="quiet-button" id="inquiry-clear-no">Keep inquiries</button></div><div id="inquiry-list"></div>
-        </details>
+
       </section>
       <section id="desk-files-panel" data-desk-panel="files" hidden aria-labelledby="desk-files-heading">
         <h3 id="desk-files-heading">Your private place to return to</h3><p>Use <strong>Save or restore my care desk</strong> below. A small owner-only sign-in window connects account storage to this journal. No export is required. After connection, changes save automatically; the status confirms successful saves.</p><p>Next time, open this journal, connect your account and choose <strong>Restore my saved care desk</strong>. Keep the connection window open while editing. If it closes, the journal tells you to reconnect.</p><p>Your questionnaire answers, research interests, notes, timeline and saved-story IDs are stored in your private account’s encrypted database. This is separate from Microsoft OneDrive. Document uploads and AI review of records remain unconnected. AI inquiry drafting is available from Inquiries through its private window.</p><p class="guided-scope">This desk organizes questions and reading. It does not diagnose, interpret scan images, prescribe treatment or confirm trial eligibility. Use your clinical team’s secure portal for medical care.</p>
@@ -322,11 +347,12 @@
   </dialog>
 
   <script src="guided.js?v=20261127"></script>
-  <script src="share.js?v=20261127"></script>
+  <script src="share.js?v=20261222-readers"></script>
   <script src="care-desk.js?v=20261222-email"></script>
+  <script src="community.js?v=20261222-readers"></script>
   <script src="account-sync.js?v=20261127"></script>
-  <script src="inquiry.js?v=20261222-email"></script>
-  <script src="app.js?v=20261222-email"></script>
+  <script src="inquiry.js?v=20261222-readers"></script>
+  <script src="app.js?v=20261222-readers"></script>
 </body>
 </html>
 
