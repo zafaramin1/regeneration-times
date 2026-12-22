@@ -1901,3 +1901,24 @@ body.care-desk-open { overflow: hidden; }
 .story-tools button[data-prepare-inquiry] { color: #702c3a; }
 
 .inquiry-remember input[type="checkbox"] { width: auto; flex: 0 0 auto; margin-top: .25rem; }
+
+
+/* Keep the public email path first; extra tools remain available below it. */
+#inquiry-start { scroll-margin-top: 7rem; outline: none; }
+#inquiry-start:focus-visible { outline: 2px solid #702c3a; outline-offset: .4rem; }
+#inquiry-readiness { color: #702c3a; font: 600 .68rem/1.5 var(--sans); text-transform: uppercase; letter-spacing: .06em; }
+.inquiry-steps { padding-left: 1.25rem; font: .8rem/1.6 var(--sans); }
+.inquiry-steps li { margin: .3rem 0; }
+.inquiry-send-bar { position: sticky; bottom: -.1rem; z-index: 1; display: flex; flex-wrap: wrap; gap: .5rem; padding: .8rem 0; background: var(--paper); border-top: 1px solid var(--hairline); }
+.inquiry-send-bar .reader-action { flex: 1 1 13rem; min-height: 2.8rem; text-align: center; }
+.inquiry-send-help { font: .8rem/1.6 var(--sans); }
+.inquiry-options { border-top: 1px solid var(--hairline); padding: .8rem 0; margin-top: .6rem; }
+.inquiry-options > summary { cursor: pointer; font: 600 .8rem/1.5 var(--sans); padding: .3rem 0; }
+#inquiry-contacts > div { width: 100%; }
+#inquiry-contacts p { font: .75rem/1.5 var(--sans); margin: .4rem 0; }
+#inquiry-source-note { overflow-wrap: anywhere; }
+#inquiry-find-contact { display: block; margin: .6rem 0; font: .8rem/1.5 var(--sans); }
+#inquiry-find-contact[hidden] { display: none; }
+@media (max-width: 540px) { .inquiry-send-bar .reader-action { flex-basis: 100%; } .inquiry-send-bar .quiet-button { justify-content: center; width: 100%; } }
+
+.care-desk-dialog.inquiry-view .desk-account-controls { display: none; }

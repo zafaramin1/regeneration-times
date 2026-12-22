@@ -382,7 +382,7 @@
         }).join('<span class="dot" aria-hidden="true"> · </span>') + "</p>"
       : "";
     var saved = savedIds.indexOf(article.id) !== -1;
-    var readingActions = '<div class="story-tools"><span class="evidence-marker">' + escapeHtml(article.tags.stage) + '</span><button type="button" data-save-story="' + escapeHtml(article.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Unsave: ' : 'Save: ') + escapeHtml(article.title) + '">' + (saved ? 'Saved' : 'Save') + '</button><button type="button" data-prepare-inquiry="' + escapeHtml(article.id) + '">Prepare an inquiry</button></div>';
+    var readingActions = '<div class="story-tools"><span class="evidence-marker">' + escapeHtml(article.tags.stage) + '</span><button type="button" data-save-story="' + escapeHtml(article.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Unsave: ' : 'Save: ') + escapeHtml(article.title) + '">' + (saved ? 'Saved' : 'Save') + '</button><button type="button" data-prepare-inquiry="' + escapeHtml(article.id) + '">Email about this</button></div>';
     var quick = article.quick_read
       ? '<div class="quick-read" data-advance><p class="qr-label">Quick Read</p><p class="qr-text">' + escapeHtml(article.quick_read) + "</p></div>"
       : "";
@@ -957,7 +957,7 @@
         '<p class="resource-age">' + escapeHtml(age) + '</p><p><strong>Focus:</strong> ' + escapeHtml(resource.focus) + '</p><p>' + escapeHtml(resource.why_relevant) + '</p>' +
         '<p class="resource-caution">' + escapeHtml(resource.caution) + '</p>' + contact +
         '<p><a class="resource-official" href="' + escapeHtml(resource.url) + '" target="_blank" rel="noopener noreferrer">Official program / contact page ↗</a></p>' +
-        '<button type="button" class="quiet-button" data-resource-inquiry="' + escapeHtml(resource.id) + '">Prepare an inquiry</button><p class="resource-checked">Source checked ' + escapeHtml(formatDate(resource.verified_on)) + '. Not confirmation of appointment availability.</p></details>';
+        '<button type="button" class="quiet-button" data-resource-inquiry="' + escapeHtml(resource.id) + '">Email about this</button><p class="resource-checked">Source checked ' + escapeHtml(formatDate(resource.verified_on)) + '. Not confirmation of appointment availability.</p></details>';
     }).join("");
   }
   document.getElementById("care-age").addEventListener("change", renderCareResources);
@@ -1058,5 +1058,6 @@
   }
   loadArticles();
 })();
+
 
 

@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261127">
+  <link rel="stylesheet" href="styles.css?v=20261222-email">
 </head>
 <body>
   <a class="skip" href="#content">Skip to stories</a>
@@ -254,7 +254,7 @@
     <div class="care-desk-body">
       <p class="care-desk-intro">Your context, reading and questions, here on the same page.</p>
       <p class="community-note"><strong>Information organized for easier research, not medical advice.</strong> Read our <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms of Use</a> and <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Notice</a>. Account saving and AI processing have separate choices.</p><p class="care-desk-privacy"><strong>Keep your place.</strong> Use Save or restore to connect your private account. After connecting, questionnaire answers, interests, notes, timeline and saved reading save automatically while the connection window stays open. Wait for Saved before closing. Inquiries use their separate history. Nothing is sent to AI automatically.</p>
-      <div class="care-desk-tabs" role="group" aria-label="Care desk sections"><button type="button" data-desk-tab="context" aria-pressed="true">My context</button><button type="button" data-desk-tab="notes" aria-pressed="false">Notes &amp; reading</button><button type="button" data-desk-tab="inquiries" aria-pressed="false">Inquiries</button><button type="button" data-desk-tab="files" aria-pressed="false">Files &amp; AI</button></div>
+      <div class="care-desk-tabs" role="group" aria-label="Care desk sections"><button type="button" data-desk-tab="context" aria-pressed="true">My context</button><button type="button" data-desk-tab="notes" aria-pressed="false">Notes &amp; reading</button><button type="button" data-desk-tab="inquiries" aria-pressed="false">Email</button><button type="button" data-desk-tab="files" aria-pressed="false">Files &amp; AI</button></div>
       <section id="desk-context-panel" data-desk-panel="context" aria-labelledby="desk-context-heading">
         <h3 id="desk-context-heading">Start with what you know</h3><p>Use the journal’s short questionnaire. Unknowns are welcome. Changes before treatment stay distinct from changes after it.</p>
         <div id="desk-context-summary"><p class="community-note">No questionnaire answers entered yet.</p></div>
@@ -268,29 +268,48 @@
         <button type="button" class="reader-action" id="desk-download-note">Download appointment note</button><p class="community-note">Includes your entered context, questions, timeline and saved source links. Review personal details before sharing. Nothing is emailed or submitted.</p>
       </section>
       <section data-desk-panel="inquiries" hidden aria-labelledby="inquiry-heading">
-        <h3 id="inquiry-heading">Prepare your inquiry</h3><button type="button" class="reader-action" id="inquiry-ai">Draft with AI</button>
-        <p>Use Prepare an inquiry on a story or care resource to fill its published email when available. New inquiry uses the story you have open. Review the recipient and draft, open your email app, then record what you actually sent.</p>
-        <p class="guided-scope">Nothing is sent automatically. Replies and sent status are recorded by you. Email and Microsoft synchronization are not connected.</p>
-        <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember"> Remember inquiry history in this browser</label><p class="community-note">Optional device storage, separate from your visit-only care notes. Anyone using this browser profile may be able to read it. It is not encrypted or shared with your assistant. Export a copy to keep or share privately.</p>
-        <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-export">Export inquiry log</button><label class="quiet-button" for="inquiry-import">Open inquiry log</label><input id="inquiry-import" type="file" accept=".json,application/json" hidden><button type="button" class="quiet-button" id="inquiry-clear">Clear inquiry log</button><button type="button" class="quiet-button" id="inquiry-new">New inquiry</button></div>
-        <div id="inquiry-clear-confirm" hidden><p>Clear all inquiries from this page and this browser? Export a copy first if needed.</p><button type="button" class="quiet-button" id="inquiry-clear-yes">Clear inquiries now</button><button type="button" class="quiet-button" id="inquiry-clear-no">Keep inquiries</button></div><p id="inquiry-status" role="status"></p><div id="inquiry-list"></div>
+        <h3 id="inquiry-heading">Email the research team</h3>
+        <p id="inquiry-intro" class="community-note">Choose <strong>Email about this</strong> on a story or care resource. We fill the published recipient when one is available and prepare a message for you. No journal sign-in is needed.</p>
+        <button type="button" class="quiet-button" id="inquiry-new">New email</button>
+        <p id="inquiry-status" role="status"></p>
         <form id="inquiry-form" autocomplete="off" hidden>
-          <h4 id="inquiry-source-title"></h4><p id="inquiry-source-note" class="community-note"></p>
-          <a id="inquiry-source-link" target="_blank" rel="noopener noreferrer">Check original source ↗</a>
-          <label class="field-label" for="inquiry-recipient">Recipient email</label><input id="inquiry-recipient" type="email" maxlength="200" placeholder="Published research or program contact">
-          <p id="inquiry-contact-note" class="community-note"></p><div id="inquiry-contacts" aria-label="Published contacts"></div>
+          <div id="inquiry-start" tabindex="-1">
+            <p class="small-kicker" id="inquiry-readiness">Review your email</p>
+            <h4 id="inquiry-source-title"></h4>
+            <ol class="inquiry-steps" aria-label="How to send your email"><li>Check the recipient and message.</li><li>Choose <strong>Open email to send</strong>.</li><li>Click <strong>Send</strong> in your email app.</li></ol>
+          </div>
+          <label class="field-label" for="inquiry-recipient">To</label><input id="inquiry-recipient" type="email" maxlength="200" placeholder="Published research or program email" aria-describedby="inquiry-recipient-help">
+          <p id="inquiry-recipient-help" class="community-note"></p>
+          <a id="inquiry-find-contact" target="_blank" rel="noopener noreferrer" hidden>Find a contact on the official page ↗</a>
           <label class="field-label" for="inquiry-subject">Subject</label><input id="inquiry-subject" maxlength="250" required>
-          <label class="field-label" for="inquiry-question">What would you like to ask? (optional)</label><textarea id="inquiry-question" rows="3" maxlength="2000" placeholder="Ask about assessment, study criteria, availability or a secure referral route. Avoid names and identifying medical details."></textarea>
-          <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-template">Use standard draft</button></div>
-          <p class="community-note">AI opens a small private drafting window for sign-in and review. Only your selected source and question are shown for consent. No documents or other care-desk notes are attached. Currently available to the site owner only.</p>
-          <label class="field-label" for="inquiry-body">Email draft</label><textarea id="inquiry-body" rows="12" maxlength="6000" required></textarea>
-          <label class="field-label" for="inquiry-due">Follow-up date (optional)</label><input id="inquiry-due" type="date">
-          <div class="guide-actions"><button type="submit" class="reader-action">Save inquiry</button><button type="button" class="quiet-button" id="inquiry-email">Open in email app</button><button type="button" class="quiet-button" id="inquiry-copy">Copy email</button></div>
-          <p class="community-note">Opening your email app does not confirm sending. Check the recipient and text there, then return to record Sent.</p>
-          <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-sent">Record sent</button><button type="button" class="quiet-button" id="inquiry-replied">Record reply</button><button type="button" class="quiet-button" id="inquiry-close">Close inquiry</button><button type="button" class="quiet-button" id="inquiry-reminder">Download calendar reminder</button></div>
-          <label class="field-label" for="inquiry-reply">Reply or next-step note (optional)</label><textarea id="inquiry-reply" rows="3" maxlength="3000" placeholder="Record a reply or next step. Use the provider’s secure portal for clinical documents."></textarea><button type="button" class="quiet-button" id="inquiry-add-note">Add to history</button>
-          <h4>History</h4><ol id="inquiry-history"></ol>
+          <label class="field-label" for="inquiry-body">Message (you can edit this)</label><textarea id="inquiry-body" rows="8" maxlength="6000" required aria-describedby="inquiry-body-help"></textarea><p id="inquiry-body-help" class="community-note">Review the wording and replace [Your name] at the end before sending.</p>
+          <div class="inquiry-send-bar"><button type="button" class="reader-action" id="inquiry-email">Open email to send</button><button type="button" class="quiet-button" id="inquiry-copy">Copy email</button></div>
+          <p class="inquiry-send-help">Your email app opens with the recipient, subject and message filled in. You click <strong>Send</strong> there.</p>
+          <p id="inquiry-send-status" role="status" class="community-note"></p>
+          <p class="community-note">If no app opens, choose <strong>Copy email</strong> and paste it into a new message in Gmail, Outlook or your usual email service.</p>
+          <details class="inquiry-options"><summary>Where did this contact come from?</summary>
+            <p id="inquiry-contact-note" class="community-note"></p><div id="inquiry-contacts" aria-label="Published contacts"></div>
+            <a id="inquiry-source-link" target="_blank" rel="noopener noreferrer">Read the original source ↗</a><p id="inquiry-source-note" class="community-note"></p>
+          </details>
+          <details class="inquiry-options"><summary>Change the question or use AI (optional)</summary>
+            <label class="field-label" for="inquiry-question">What would you like to ask?</label><textarea id="inquiry-question" rows="3" maxlength="2000" placeholder="Ask about the research, assessment criteria, availability or a secure referral route. Avoid identifying medical details."></textarea>
+            <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-template">Update standard message</button><button type="button" class="quiet-button" id="inquiry-ai">Draft with AI</button></div>
+            <p class="community-note">The standard message works for everyone. AI drafting is currently for the site owner only and opens a private sign-in and consent window. Only the selected source and question are shared for review; care notes and documents are not attached.</p>
+          </details>
+          <details class="inquiry-options"><summary>Save and track this email (optional)</summary>
+            <button type="submit" class="quiet-button">Save draft</button>
+            <label class="field-label" for="inquiry-due">Follow-up date</label><input id="inquiry-due" type="date">
+            <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-sent">I sent this email</button><button type="button" class="quiet-button" id="inquiry-replied">Record reply</button><button type="button" class="quiet-button" id="inquiry-close">Close inquiry</button><button type="button" class="quiet-button" id="inquiry-reminder">Download calendar reminder</button></div>
+            <p class="community-note">Sent and reply status are your own records. This journal cannot check your inbox or confirm delivery.</p>
+            <label class="field-label" for="inquiry-reply">Reply or next-step note</label><textarea id="inquiry-reply" rows="3" maxlength="3000" placeholder="Record a reply or next step. Use the provider’s secure portal for clinical documents."></textarea><button type="button" class="quiet-button" id="inquiry-add-note">Add to history</button>
+            <h4>History</h4><ol id="inquiry-history"></ol>
+          </details>
         </form>
+        <details class="inquiry-options" id="inquiry-log-options"><summary>My saved emails and history</summary>
+          <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember"> Remember inquiry history in this browser</label><p class="community-note">Optional storage on this browser profile. Anyone using it may be able to read these messages. History is not encrypted or shared between devices. Export a copy to keep or share privately.</p>
+          <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-export">Export inquiry log</button><label class="quiet-button" for="inquiry-import">Open inquiry log</label><input id="inquiry-import" type="file" accept=".json,application/json" hidden><button type="button" class="quiet-button" id="inquiry-clear">Clear inquiry log</button></div>
+          <div id="inquiry-clear-confirm" hidden><p>Clear all inquiries from this page and this browser? Export a copy first if needed.</p><button type="button" class="quiet-button" id="inquiry-clear-yes">Clear inquiries now</button><button type="button" class="quiet-button" id="inquiry-clear-no">Keep inquiries</button></div><div id="inquiry-list"></div>
+        </details>
       </section>
       <section id="desk-files-panel" data-desk-panel="files" hidden aria-labelledby="desk-files-heading">
         <h3 id="desk-files-heading">Your private place to return to</h3><p>Use <strong>Save or restore my care desk</strong> below. A small owner-only sign-in window connects account storage to this journal. No export is required. After connection, changes save automatically; the status confirms successful saves.</p><p>Next time, open this journal, connect your account and choose <strong>Restore my saved care desk</strong>. Keep the connection window open while editing. If it closes, the journal tells you to reconnect.</p><p>Your questionnaire answers, research interests, notes, timeline and saved-story IDs are stored in your private account’s encrypted database. This is separate from Microsoft OneDrive. Document uploads and AI review of records remain unconnected. AI inquiry drafting is available from Inquiries through its private window.</p><p class="guided-scope">This desk organizes questions and reading. It does not diagnose, interpret scan images, prescribe treatment or confirm trial eligibility. Use your clinical team’s secure portal for medical care.</p>
@@ -304,11 +323,12 @@
 
   <script src="guided.js?v=20261127"></script>
   <script src="share.js?v=20261127"></script>
-  <script src="care-desk.js?v=20261127"></script>
+  <script src="care-desk.js?v=20261222-email"></script>
   <script src="account-sync.js?v=20261127"></script>
-  <script src="inquiry.js?v=20261222"></script>
-  <script src="app.js?v=20261222"></script>
+  <script src="inquiry.js?v=20261222-email"></script>
+  <script src="app.js?v=20261222-email"></script>
 </body>
 </html>
+
 
 

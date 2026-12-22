@@ -21,6 +21,12 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: clearer public email steps
+
+- Reorganized the public Email tab around reviewing the recipient and editable message, choosing Open email to send, then clicking Send in the reader's email service. Added persistent next-step and copy fallback instructions, a clear missing-email state and an official-source contact link. Renamed article/resource entry actions Email about this. Selected inquiries now focus the start of the review instructions.
+- Moved long source text, contact provenance, owner-only AI and history controls into optional disclosures. Kept the standard message available without journal sign-in. Account saving controls are hidden only while viewing Email; other care-desk tabs retain them. App opening records an unconfirmed handoff and never marks an email sent automatically. Copy instructions explain exactly what to do in Gmail, Outlook or another email service.
+- Validation: public standard-email flow exercised all 317 current articles and 85 current resources. Ten selections resolve to saved emails; 392 correctly expose a missing-contact explanation and official-source route. These are selection counts, not unique providers. Public contact coverage remains incomplete. Invalid recipients block opening, and encoded mailto recipient/subject/body match the reviewed fields. Regression checks passed existing-source drafts, alternate contacts, provenance, sent-history separation and current-story selection. HTML IDs remain unique; app.js, care-desk.js and inquiry.js syntax passed. Live browser and publication checks follow.
+
 ### December 22, 2026: inquiry recipient auto-fill
 
 - Fixed the recipient field to use published story contacts, resource contact arrays and legacy primary resource email fields. Contact buttons now show the actual email, role, official source link and contact-check date; exported/imported logs retain that provenance. Selecting another source clears old contact options. Existing manually selected recipients are preserved; a saved draft with an empty recipient can receive newly verified contact data when reopened from its source.
@@ -329,4 +335,5 @@ Continue from this backlog and the current README. The existing research task ad
 
 - After a firsthand walkthrough and feedback from a few families, choose the initial paid feature and pilot offer. No price or paid launch is agreed yet.
 - Confirm the complete signed-in owner AI-drafting and care-desk restoration experience when convenient. This does not block public editorial or usability improvements.
+
 

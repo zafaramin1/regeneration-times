@@ -17,6 +17,7 @@
   questions.addEventListener("input",changed);
   function switchPanel(name) {
     if (["context","notes","inquiries","files"].indexOf(name)===-1)name="context";
+    dialog.classList.toggle("inquiry-view", name === "inquiries");
     dialog.querySelectorAll("[data-desk-panel]").forEach(function(panel){panel.hidden=panel.getAttribute("data-desk-panel")!==name;});
     dialog.querySelectorAll("[data-desk-tab]").forEach(function(button){button.setAttribute("aria-pressed",String(button.getAttribute("data-desk-tab")===name));});
     document.getElementById("desk-clear-confirm").hidden=true;
@@ -74,3 +75,4 @@
   document.getElementById("desk-clear-yes").addEventListener("click",function(){questions.value="";timeline=[];document.getElementById("desk-timeline-form").reset();renderTimeline();emit("rt-care-clear-context");document.getElementById("desk-clear-confirm").hidden=true;notify("Personal entries cleared from this page. Saved reading and downloaded copies remain.");document.getElementById("desk-clear").focus();});
   window.addEventListener("beforeunload",function(event){if(context||questions.value||timeline.length)event.preventDefault();});
 })();
+
