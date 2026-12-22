@@ -526,7 +526,9 @@
       var button = contentEl.querySelector('[data-prepare-inquiry="' + story.id + '"]'), entry = button && button.closest(".entry");
       if (!entry) return;
       var dialog = document.getElementById("care-desk-dialog"); if (dialog.open) dialog.close();
-      setLevel(entry, 1); entry.querySelector(".entry-headbtn").focus({preventScroll:true}); entry.scrollIntoView({block:"start",behavior:"auto"}); selected.opened = true; return;
+      setLevel(entry, 1); entry.querySelector(".entry-headbtn").focus({preventScroll:true}); entry.scrollIntoView({block:"start",behavior:"auto"});
+      var readingURL = new URL(window.location.href); readingURL.searchParams.delete("inquiry"); readingURL.searchParams.set("article", story.id); window.history.replaceState(null, "", readingURL.pathname + readingURL.search + readingURL.hash);
+      selected.opened = true; return;
     }
     var resource = careResources.find(function (r) { return r.id === selected.resourceId; });
     if (resource) {
@@ -735,7 +737,9 @@
     if (publicationWindow !== "all") { parts.push("published=" + publicationWindow); }
     if (humanOnly) { parts.push("human=1"); }
     if (savedOnly) { parts.push("saved=1"); }
-    var url = window.location.pathname + window.location.search + (parts.length ? "#" + parts.join("&") : "");
+    var publicParams = new URLSearchParams(window.location.search); publicParams.delete("article");
+    var publicSearch = publicParams.toString();
+    var url = window.location.pathname + (publicSearch ? "?" + publicSearch : "") + (parts.length ? "#" + parts.join("&") : "");
     if (window.history && window.history.replaceState) {
       window.history.replaceState(null, "", url);
     } else if (parts.length) {
@@ -1026,6 +1030,15 @@
   });
   window.addEventListener("rt-guided-clear", function () { document.getElementById("care-age").value = "all"; document.getElementById("care-region").value = "all"; resetSearch(); });
 
+  var requestedArticleOpened = false;
+  function openRequestedArticle() {
+    if (requestedArticleOpened || !articlesReady || window.location.hash === "#my-emails") return;
+    var params = new URLSearchParams(window.location.search), id = params.get("article");
+    if (!id || params.has("inquiry")) return;
+    requestedArticleOpened = true;
+    window.dispatchEvent(new CustomEvent("rt-open-inquiry-source", {detail:{storyId:id,opened:false}}));
+  }
+
   var requestedInquiryOpened = false;
   function openRequestedInquiry() {
     if (requestedInquiryOpened || !articlesReady || !careResourcesLoaded) return;
@@ -1076,7 +1089,7 @@
       articles = data; articlesReady = true;
       readHash();
       render();
-      openRequestedInquiry();
+      openRequestedInquiry(); openRequestedArticle();
     })
     .catch(function () {
       contentEl.innerHTML = '<div class="empty" role="status"><p>We could not load the research stories. Check your connection and try again. Your care-desk notes stay in this page.</p><button type="button" class="reader-action" id="retry-stories">Try loading stories again</button></div>';
