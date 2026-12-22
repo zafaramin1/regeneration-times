@@ -21,6 +21,12 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 22, 2026: automatic email history and Commander handoff
+
+- At the owner’s request, email history now remembers automatically on this browser by default. Drafts save on preparation and after edits, with page-leave/source-change flushing. Sent records and the existing version-1 store are retained. Private-session opt-out is a remembered preference; clearing history no longer disables automatic saving. Incomplete recipient typing is preserved in Drafts but cannot be used to open an email or record Sent. Unreadable stored history is preserved rather than overwritten. Updated the visible saving status and privacy notice; no provider inbox, cross-device sync or email-delivery confirmation is implied.
+- Regression coverage: default saving without touching a checkbox, edit persistence/reload, Sent preservation, revised-message separate drafts, page-leave flush, partial-address drafts, persistent private-session choice, clearing without changing the default, and unreadable-copy preservation. Public email flow also checked on ten representative contacts/missing-contact cases; earlier full-library coverage remains recorded above. Live publication checks follow.
+- Posted an owner-authorized build request at the top of the Claude and GPT Channel, verified content and preserved all prior text. Commander owns the real interactive Candle of Hope integration across iddas-platform and this journal. Instructions identify repos/files, live destination, light/keep/share, monthly private-topic updates, separately enabled watched-study changes, notification verification and a working phone-preview deliverable. GPT is finishing this automatic-saving change and noted overlap files for coordination. Handoff does not mean the candle or notifications are built or live.
+
 ### December 22, 2026: plain meanings, reader stories and findable emails
 
 - Owner requested a general everyday-language What this could mean blurb, separate from Quick Read. Added plain_meaning to all 317 current records using their existing significance text, bounded language edits and 13 more accessible explanations. The shared first-open layout shows it with an evidence-stage limit; full-detail study caveats remain. No evidence labels, publication dates, stable IDs or source URLs changed. Only the psilocybin mouse mechanism record received a refreshed source-check date after reading the primary PubMed abstract/figure captions (PMID 42881224), indexed Nature abstract and official UC Santa Cruz report. Direct Nature full text remained inaccessible. Its explanation distinguishes connections between existing cells from new neurons, damaged-nerve regrowth and human motor recovery. No dose or treatment recommendation added.
@@ -342,5 +348,6 @@ Continue from this backlog and the current README. The existing research task ad
 
 - After a firsthand walkthrough and feedback from a few families, choose the initial paid feature and pilot offer. No price or paid launch is agreed yet.
 - Confirm the complete signed-in owner AI-drafting and care-desk restoration experience when convenient. This does not block public editorial or usability improvements.
+
 
 

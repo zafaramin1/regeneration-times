@@ -294,7 +294,7 @@
           <label class="field-label" for="inquiry-history-filter">Show</label><select id="inquiry-history-filter"><option value="all">All emails</option><option value="sent">Sent</option><option value="draft">Drafts / sending not confirmed</option></select>
           <p class="community-note">Draft means the site has not recorded your sending confirmation. If you already sent a message, choose <strong>Mark as sent</strong> on its card.</p>
           <div id="inquiry-list"></div>
-          <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember"> Keep my email history on this browser</label><p id="inquiry-storage-status" class="community-note">Optional storage on this browser profile. Anyone using it may be able to read these messages. It is not encrypted or shared between devices.</p>
+          <label class="inquiry-remember"><input type="checkbox" id="inquiry-remember" checked> Save my emails automatically on this browser</label><p id="inquiry-storage-status" class="community-note">Drafts and sent records are remembered automatically on this browser. Anyone using this browser profile may be able to read them. This storage is unencrypted and does not sync between devices. Turn automatic saving off for a private session.</p>
         <details class="inquiry-options" id="inquiry-log-options"><summary>Export, import or clear my email history</summary>
 
           <div class="guide-actions"><button type="button" class="quiet-button" id="inquiry-export">Export inquiry log</button><label class="quiet-button" for="inquiry-import">Open inquiry log</label><input id="inquiry-import" type="file" accept=".json,application/json" hidden><button type="button" class="quiet-button" id="inquiry-clear">Clear inquiry log</button></div>
@@ -304,7 +304,7 @@
         <form id="inquiry-form" autocomplete="off" hidden>
           <div id="inquiry-start" tabindex="-1">
             <p class="small-kicker" id="inquiry-readiness">Review your email</p>
-            <h4 id="inquiry-source-title"></h4><button type="button" class="quiet-button" id="inquiry-open-story" hidden>Read article in this journal</button><p id="inquiry-current-status" class="inquiry-current-status" role="status"></p>
+            <h4 id="inquiry-source-title"></h4><button type="button" class="quiet-button" id="inquiry-open-story" hidden>Read article in this journal</button><p id="inquiry-current-status" class="inquiry-current-status" role="status"></p><p id="inquiry-autosave-status" class="community-note" role="status" aria-live="polite"></p>
             <ol class="inquiry-steps" aria-label="How to send your email"><li>Check the recipient and message.</li><li>Choose <strong>Open email to send</strong>.</li><li>Click <strong>Send</strong> in your email app.</li></ol>
           </div>
           <label class="field-label" for="inquiry-recipient">To</label><input id="inquiry-recipient" type="email" maxlength="200" placeholder="Published research or program email" aria-describedby="inquiry-recipient-help">
@@ -351,10 +351,11 @@
   <script src="care-desk.js?v=20261222-email"></script>
   <script src="community.js?v=20261222-readers"></script>
   <script src="account-sync.js?v=20261127"></script>
-  <script src="inquiry.js?v=20261222-readers"></script>
+  <script src="inquiry.js?v=20261222-autosave"></script>
   <script src="app.js?v=20261222-readers2"></script>
 </body>
 </html>
+
 
 
 
