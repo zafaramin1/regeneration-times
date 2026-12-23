@@ -9006,32 +9006,6 @@
     "relevance_score": 82
   },
   {
-    "id": "ipsilateral-hf-rtms-safety-brain-tumor-2026",
-    "title": "Small brain-tumor study finds high-frequency magnetic brain stimulation on the tumor side appears safe and paired with early strength gains",
-    "source": "Frontiers in Neurology (PMC13290565)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290565/",
-    "date_published": "2026-06-10",
-    "date_added": "2026-12-23",
-    "category": "Devices & Stimulation",
-    "tags": {
-      "body_area": "Brain",
-      "cause": "Brain tumor",
-      "approach": "Stimulation",
-      "stage": "Human study"
-    },
-    "related_body_areas": [
-      "Arm",
-      "Leg"
-    ],
-    "quick_read": "Doctors have usually avoided aiming high-frequency magnetic brain stimulation directly at the tumor-affected side of the brain because of worries about seizures, healing wounds, or metal implants heating up. In this 10-patient study after surgery for brain tumors near movement areas, 4 patients received high-frequency repetitive transcranial magnetic stimulation on the tumor side and 6 received standard low-frequency stimulation on the opposite side. Both groups showed statistically significant gains in muscle strength, especially in the legs, along with better daily mobility and activity scores. No seizures or heating problems occurred, and one patient with two programmable ventriculoperitoneal shunts had no change in shunt settings, though one patient with a third-time operated wound needed a wound revision and had a brief fainting spell without seizure signs.",
-    "plain_meaning": "Noninvasive magnetic pulses aimed at the injured side of the brain may be feasible to test in larger brain-tumor rehab trials, even when shunts are present, though this 10-person study was too small and uncontrolled to prove how much recovery came from the stimulation itself.",
-    "summary": "Prospective safety study of 10 patients with motor deficits after resection of motor-eloquent intrinsic brain tumors: 4 received ipsilesional high-frequency rTMS (eligible when ipsilateral motor evoked potentials were preserved) and 6 received standard contralesional low-frequency rTMS. All patients showed significant MRC strength improvements (p < 0.05), with greater gains in lower-limb myotomes, and improved AMPAC 6-Click Daily Activity and Mobility scores. No seizures or implant heating occurred, and a patient with two programmable VP shunts showed no shunt setting changes; adverse events included one wound revision and a 30-second non-seizure syncopal episode in a third-time operated patient, plus one transient 24-hour foot paraesthesia.",
-    "why_it_matters": "Opens the door to studying noninvasive ipsilesional rTMS protocols for movement recovery after brain tumors, including practical safety observations for patients who also have programmable shunts.",
-    "relevance_reason": "Non-surgical noninvasive brain stimulation specifically in brain tumor patients with motor deficits, including VP shunt safety observation.",
-    "relevance_score": 10,
-    "evidence_level": "Small prospective human safety study (10 patients; non-randomized)"
-  },
-  {
     "id": "pediatric-low-grade-glioma-management-review-2026",
     "title": "2026 review outlines how BRAF and MEK targeted drugs are reshaping low-grade glioma care while highlighting long-term function and side-effect questions",
     "source": "Neurotherapeutics (PMC13320482)",
