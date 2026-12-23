@@ -9004,5 +9004,103 @@
     "date_note": "Background research; published online July 30, 2024.",
     "verified_on": "2026-12-22",
     "relevance_score": 82
+  },
+  {
+    "id": "ipsilateral-hf-rtms-safety-brain-tumor-2026",
+    "title": "Small brain-tumor study finds high-frequency magnetic brain stimulation on the tumor side appears safe and paired with early strength gains",
+    "source": "Frontiers in Neurology (PMC13290565)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290565/",
+    "date_published": "2026-06-10",
+    "date_added": "2026-12-23",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Doctors have usually avoided aiming high-frequency magnetic brain stimulation directly at the tumor-affected side of the brain because of worries about seizures, healing wounds, or metal implants heating up. In this 10-patient study after surgery for brain tumors near movement areas, 4 patients received high-frequency repetitive transcranial magnetic stimulation on the tumor side and 6 received standard low-frequency stimulation on the opposite side. Both groups showed statistically significant gains in muscle strength, especially in the legs, along with better daily mobility and activity scores. No seizures or heating problems occurred, and one patient with two programmable ventriculoperitoneal shunts had no change in shunt settings, though one patient with a third-time operated wound needed a wound revision and had a brief fainting spell without seizure signs.",
+    "plain_meaning": "Noninvasive magnetic pulses aimed at the injured side of the brain may be feasible to test in larger brain-tumor rehab trials, even when shunts are present, though this 10-person study was too small and uncontrolled to prove how much recovery came from the stimulation itself.",
+    "summary": "Prospective safety study of 10 patients with motor deficits after resection of motor-eloquent intrinsic brain tumors: 4 received ipsilesional high-frequency rTMS (eligible when ipsilateral motor evoked potentials were preserved) and 6 received standard contralesional low-frequency rTMS. All patients showed significant MRC strength improvements (p < 0.05), with greater gains in lower-limb myotomes, and improved AMPAC 6-Click Daily Activity and Mobility scores. No seizures or implant heating occurred, and a patient with two programmable VP shunts showed no shunt setting changes; adverse events included one wound revision and a 30-second non-seizure syncopal episode in a third-time operated patient, plus one transient 24-hour foot paraesthesia.",
+    "why_it_matters": "Opens the door to studying noninvasive ipsilesional rTMS protocols for movement recovery after brain tumors, including practical safety observations for patients who also have programmable shunts.",
+    "relevance_reason": "Non-surgical noninvasive brain stimulation specifically in brain tumor patients with motor deficits, including VP shunt safety observation.",
+    "relevance_score": 10,
+    "evidence_level": "Small prospective human safety study (10 patients; non-randomized)"
+  },
+  {
+    "id": "pediatric-low-grade-glioma-management-review-2026",
+    "title": "2026 review outlines how BRAF and MEK targeted drugs are reshaping low-grade glioma care while highlighting long-term function and side-effect questions",
+    "source": "Neurotherapeutics (PMC13320482)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13320482/",
+    "date_published": "2026-06-24",
+    "date_added": "2026-12-23",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "quick_read": "Most childhood-onset low-grade gliomas are driven by changes in the RAS/MAPK cell-signaling pathway, including BRAF alterations. This 2026 review explains how oral targeted medicines such as BRAF, MEK, and RAF inhibitors have reshaped non-surgical care for molecularly selected tumors alongside new tools like digital functional monitoring. It emphasizes that modern care must weigh tumor control against daily neurological function and survivorship rather than scan size alone. The authors also note key unanswered questions, including how long to stay on targeted drugs, when to stop them, and how to manage side effects from long-term treatment.",
+    "plain_meaning": "Oral pathway-blocking drugs are now a central non-surgical option for many low-grade gliomas, and specialists are increasingly tracking real-world neurological function and long-term side effects rather than only tumor scans.",
+    "summary": "Comprehensive 2026 review of pediatric low-grade glioma management covering integrated molecular classification, RAS/MAPK pathway drivers, and oral targeted therapies (BRAF, MEK, and RAF inhibitors). Highlights emerging diagnostic and surveillance approaches including CSF liquid biopsy, AI-assisted imaging, and digital functional monitoring, while emphasizing open challenges around optimal treatment duration, discontinuation, long-term pathway-inhibition toxicities, and survivorship care.",
+    "why_it_matters": "Connects non-surgical targeted drug management of low-grade gliomas directly to long-term neurological function, toxicity monitoring, and survivorship planning.",
+    "relevance_reason": "2026 peer-reviewed review of non-surgical BRAF/MEK/RAF targeted therapies and functional survivorship outcomes in low-grade glioma.",
+    "relevance_score": 9,
+    "evidence_level": "Peer-reviewed clinical review"
+  },
+  {
+    "id": "dabrafenib-trametinib-braf-v600-lgg-phase12-2022",
+    "title": "Phase 1/2 trial: adding dabrafenib to trametinib improved tumor response and lowered side-effect drop-outs in BRAF V600-mutant low-grade glioma",
+    "source": "Journal of Clinical Oncology (PMC9870224)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870224/",
+    "date_published": "2022-11-14",
+    "date_added": "2026-12-23",
+    "date_note": "Published November 2022; added as a foundational phase 1/2 human trial of oral dabrafenib plus trametinib in BRAF V600-mutant low-grade glioma.",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human trial"
+    },
+    "quick_read": "About one in five childhood low-grade gliomas carries a BRAF V600 mutation, which often responds poorly to standard chemotherapy. This four-part phase 1/2 trial tested the oral MEK inhibitor trametinib alone or paired with the BRAF inhibitor dabrafenib in 139 young patients, including 49 with BRAF V600-mutant glioma (47 with low-grade glioma). In the glioma group, independently reviewed tumor shrinkage rates were 25% with the two-drug combination compared with 15% for trametinib alone. Patients on the combination also stopped treatment due to side effects much less often (22% vs 54%), showing manageable safety with weight- and age-based daily dosing.",
+    "plain_meaning": "Pairing oral dabrafenib with trametinib shrank more BRAF V600-mutant low-grade gliomas and caused fewer side-effect stoppages than trametinib alone, though this early-phase trial measured tumor scans and safety rather than long-term nerve recovery.",
+    "summary": "Four-part phase I/II trial (NCT02124772) in 139 patients under age 18 receiving trametinib alone (n = 91) or dabrafenib plus trametinib (n = 48). Among 49 patients with BRAF V600-mutant glioma (47 low-grade glioma), independently assessed objective response rates were 15% (95% CI 1.9 to 45.4) with trametinib monotherapy (n = 13) and 25% (95% CI 12.1 to 42.2) with dabrafenib plus trametinib (n = 36). Treatment discontinuations due to adverse events were lower with the combination (22% vs 54%), and no dose-limiting toxicities occurred in the combination dose-finding cohort.",
+    "why_it_matters": "Documents the clinical dosing, tolerability, and response advantage of oral dual BRAF/MEK inhibition in BRAF V600-mutant low-grade glioma.",
+    "relevance_reason": "Human phase 1/2 trial of non-surgical oral dabrafenib and trametinib specifically in BRAF V600-mutant low-grade glioma.",
+    "relevance_score": 9,
+    "evidence_level": "Multi-part phase 1/2 human clinical trial (49 BRAF V600-mutant glioma patients)",
+    "trial_url": "https://clinicaltrials.gov/study/NCT02124772"
+  },
+  {
+    "id": "vr-exergames-ataxia-balance-dexterity-meta-analysis-2026",
+    "title": "Meta-analysis of 7 randomized trials finds virtual-reality exercise games improve balance, hand dexterity, and coordination in people with ataxia",
+    "source": "Sensors (PMC13074264)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13074264/",
+    "date_published": "2026-03-26",
+    "date_added": "2026-12-23",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Any cause",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Leg"
+    ],
+    "quick_read": "Ataxia happens when brain circuits linking the cerebellum, deep brain structures, and motor cortex are disrupted, causing unsteady walking, falls, and clumsy hand movements. This 2026 systematic review pooled 7 randomized controlled trials covering 171 people with ataxia who practiced non-immersive virtual-reality exercise games such as balance boards and motion sensors for 6 to 12 weeks. Compared with conventional exercises or usual care, virtual-reality training produced statistically significant improvements in overall ataxia severity, functional balance, and manual dexterity. Because all 7 trials measured results right at the end of training, it is not yet known how long the gains last without ongoing practice.",
+    "plain_meaning": "Structured screen-based balance and movement games may be a practical, non-surgical way to build steadier balance and hand coordination alongside standard therapy for cerebellar-type incoordination, though longer follow-up studies are still needed.",
+    "summary": "PRISMA systematic review and meta-analysis of 7 randomized controlled trials (2017 to 2025; 171 patients with ataxia, mean age 35.8 years; 87 VRBI, 84 control). Non-immersive VR exergames (including Wii Balance Board, Kinect, USE-IT, and Niurion Kit) delivered 2 to 5 times weekly for 20 to 60 minutes over 6 to 12 weeks significantly reduced ataxia severity (SMD = -0.43, 95% CI -0.84 to -0.03, p = 0.04) and improved functional balance (SMD = 0.97, 95% CI 0.16 to 1.78, p = 0.02) and manual dexterity (SMD = -0.63, 95% CI -1.16 to -0.11, p = 0.018) immediately post-intervention.",
+    "why_it_matters": "Shows pooled randomized-trial evidence that accessible, non-surgical motion-game rehabilitation can improve both balance and fine hand dexterity in people with ataxia.",
+    "relevance_reason": "2026 meta-analysis of 7 RCTs on non-surgical VR rehabilitation for ataxia, balance, and manual dexterity.",
+    "relevance_score": 8,
+    "evidence_level": "Systematic review and meta-analysis of 7 randomized controlled trials (171 patients)"
   }
 ]
