@@ -7561,7 +7561,7 @@
   },
   {
     "id": "pediatric-brain-tumour-exercise-timing-sickkids-2023",
-    "title": "Exercise program after childhood brain tumors: motor skills improved whether started early or years after radiation, Toronto study",
+    "title": "Exercise after childhood brain tumors: small timing analysis finds selected motor gains years after radiation",
     "source": "Neuro-Oncology Practice (Hospital for Sick Children, Toronto)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10785595/",
     "doi": "10.1093/nop/npad055",
@@ -7578,15 +7578,17 @@
       "Arm",
       "Leg"
     ],
-    "quick_read": "Researchers in Toronto looked back at 32 children and teens, aged 7 to 18, who had been treated with radiation for a brain tumor and then joined a group exercise program. They compared those who started less than 2 years, 2 to 5 years, and more than 5 years after radiation. Movement skills improved in all three groups, with bigger gains in coordinating both sides of the body when exercise started earlier and bigger gains in running when it started later. The authors recommend offering exercise routinely in the first 1 to 2 years after radiation and strongly encouraging it in the first 5 years, which suggests it is never too late to gain from exercise, even if earlier may help more for some skills.",
-    "summary": "Retrospective analysis of pediatric brain tumor survivors who took part in an exercise training trial (NCT01944761), grouped by time since radiotherapy: under 2 years (n = 9), 2 to 5 years (n = 10) and over 5 years (n = 13). Participants were 7 to 18 years old, in remission, and treated with focal radiotherapy or craniospinal irradiation. The program aimed to keep heart rate at 80% of each child's baseline maximum for at least 30 minutes per session. The 2 to 5 year group had the best adherence (88.5%), retention (100%) and satisfaction. Motor function improved in all groups, with greater improvement in bilateral coordination earlier after radiotherapy and in running later; the largest gain in work rate was in the under 2 year group. Benefits for memory recognition and accuracy decreased with longer time since radiotherapy.",
+    "quick_read": "A Toronto team reanalyzed exercise-trial data from 32 children and teens after brain-tumor radiation. Some coordination and running measures improved, including years after treatment, but not every motor or fitness measure improved significantly. The small timing groups differed in age. This cannot establish the best time to begin exercise or promise recovery for an individual.",
+    "summary": "This retrospective timing analysis reuses NCT01944761, comparing exercise less than two years (9 participants), two to five years (10) and over five years (13) after radiation. Coordination, running and cycling work-rate outcomes improved overall; strength, balance and six-minute walking did not reach overall statistical significance. Adherence did not differ significantly between groups. The separately covered 2026 exercise-video paper also derives from NCT01944761, not an independent treatment trial.",
     "why_it_matters": "Supports structured, non-surgical exercise as part of recovery after childhood brain tumors, with motor gains seen even years after treatment.",
     "relevance_reason": "Tumor-specific non-surgical rehab with motor outcomes, including survivors many years out; small retrospective sample.",
     "relevance_score": 7,
-    "evidence_level": "Peer-reviewed retrospective analysis of a crossover exercise trial, 32 participants; small groups, no separate control for this timing comparison.",
-    "date_note": "Published online September 9, 2023 (issue dated February 2024). Older study added because it is not yet on the site.",
-    "verified_on": "2026-12-10",
-    "plain_meaning": "Supports structured, non-surgical exercise as part of recovery after childhood brain tumors, with motor gains seen even years after treatment."
+    "evidence_level": "Retrospective pediatric subgroup reanalysis of a controlled crossover exercise trial, 32 participants; exploratory timing comparison, not an independent replication.",
+    "date_note": "Online September 9, 2023; February 2024 issue. Linked registry NCT01944761 lists Completed, last updated September 24, 2026; it is not a current recruitment offer. Registry inclusion was ages 7-17 and excluded severe neurological/motor dysfunction preventing safe exercise. Paper and indexed primary passages checked December 23; PMC/Oxford direct access was challenged.",
+    "verified_on": "2026-12-23",
+    "plain_meaning": "Supports structured, non-surgical exercise as part of recovery after childhood brain tumors, with motor gains seen even years after treatment.",
+    "limitation": "Timing was not randomized. Small groups differed in age and could not adequately account for tumor type, treatment and other confounders. No participant started within six months of radiation. These selected pediatric survivors do not establish benefit for adults, severe motor impairment, stroke or spinal-cord injury, or a universal exercise schedule. Direct full-text access was challenged; primary abstract and indexed methods, results and limitations were checked.",
+    "care_question": "How could an individually assessed exercise plan address my child's goals, and which functional changes should we measure?"
   },
   {
     "id": "bambino-gesu-posterior-fossa-swallowing-recovery-children-2026",
@@ -7608,8 +7610,11 @@
     "why_it_matters": "Supports repeated swallowing assessment as recovery unfolds, rather than assuming early improvement means full recovery.",
     "relevance_score": 7,
     "evidence_level": "Peer-reviewed prospective single-center observational cohort, 45 children; no adult or treatment-efficacy evidence.",
-    "verified_on": "2026-12-10",
-    "plain_meaning": "Supports repeated swallowing assessment as recovery unfolds, rather than assuming early improvement means full recovery."
+    "verified_on": "2026-12-23",
+    "plain_meaning": "Supports repeated swallowing assessment as recovery unfolds, rather than assuming early improvement means full recovery.",
+    "limitation": "Four-week observation in one pediatric center cannot establish long-term recovery or treatment efficacy. Primary brainstem tumors and incomplete follow-up were excluded. Assessors were unblinded, detailed anatomy and clinical confounders were not controlled, and instrumental swallowing tests were not systematic. Screening risk is not a diagnosis or proof that swallowing is safe. Findings do not establish adult, stroke or spinal-cord outcomes.",
+    "care_question": "What repeat swallowing assessment and follow-up would clarify safety and recovery beyond the first postoperative month?",
+    "date_note": "Published September 1, 2026, confirmed on the original publisher page. Full methods, results and limitations checked December 23. This is completed observational research, not a recruitment listing."
   },
   {
     "id": "ucsf-rubral-tremor-levodopa-long-term-complications-2026",
