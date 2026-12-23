@@ -9076,5 +9076,35 @@
     "relevance_reason": "2026 meta-analysis of 7 RCTs on non-surgical VR rehabilitation for ataxia, balance, and manual dexterity.",
     "relevance_score": 8,
     "evidence_level": "Systematic review and meta-analysis of 7 randomized controlled trials (171 patients)"
+  },
+  {
+    "id": "zhejiang-fortitude-early-rehabilitation-delirium-rct-2023",
+    "title": "Early rehabilitation after brain-tumor surgery reduced delirium in a randomized adult study",
+    "source": "Asia-Pacific Journal of Oncology Nursing, Zhejiang University",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10365981/",
+    "doi": "10.1016/j.apjon.2023.100263",
+    "date_published": "2023-06-17",
+    "date_added": "2026-12-23",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Background research compared structured early rehabilitation with standard care after brain-tumor surgery. The program included hand fine-motor practice, strengthening, balance and walking. Delirium, an acute change in attention and awareness, occurred less often. Separate hand-recovery benefit was not measured.",
+    "plain_meaning": "A supervised rehabilitation package may help early recovery, but this study does not show which exercises produced the effect.",
+    "summary": "This single-center trial analyzed 141 rehabilitation and 150 control patients. Primary outcome delirium occurred in 22/141 (15.6%) versus 43/150 (28.7%), p=0.007. The program included 15 minutes of arm/hand fine-motor training within daily exercise. Hospitalization costs and monitored safety events did not differ significantly.",
+    "why_it_matters": "Includes hand practice without establishing restored dexterity or nerve regrowth.",
+    "evidence_level": "Randomized adult trial; open-label, blinded outcome assessment",
+    "limitation": "Ages 18–75, strength at least grade 4; excluded frontal tumors, cognitive impairment and patients requiring bed rest. No pediatric or severe-weakness evidence. Package effects cannot establish hand-specific benefit.",
+    "date_note": "Background research, published June 17, 2023; participants treated July 2019–June 2020.",
+    "verified_on": "2026-12-23",
+    "relevance_score": 81
   }
 ]

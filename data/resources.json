@@ -3251,5 +3251,46 @@
       "https://www.bannerhealth.com/locations/casper/wyoming-medical-center/neurology",
       "https://www.bannerhealth.com/locations/casper/wyoming-medical-center"
     ]
+  },
+  {
+    "id": "wvu-outpatient-hand-cancer-neurological-occupational-therapy",
+    "name": "West Virginia University: Outpatient Hand, Cancer and Neurological Occupational Therapy",
+    "kind": "Care program",
+    "location": "Morgantown, West Virginia, USA",
+    "age_groups": [
+      "confirm"
+    ],
+    "body_areas": [
+      "Brain",
+      "Spine",
+      "Arm",
+      "Hand",
+      "Eye"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease"
+    ],
+    "focus": "Hand and upper-extremity therapy, neurological rehabilitation, cancer-related function and assistive technology.",
+    "why_relevant": "Official pages list hand therapy with certified hand therapists, cancer assessment and neurological rehabilitation for traumatic brain injury, stroke and spinal cord injury. The provider roster identifies an occupational therapist serving the WVU brain tumor clinic and a therapist specializing in low-vision rehabilitation. Clinical services include computer access and writing adaptations. This outpatient route is distinct from the pediatric specialty clinics already listed.",
+    "url": "https://health.wvu.edu/health-services/physical-therapy-and-occupational-therapy-clinic/occupational-therapy/",
+    "phone": "304-293-3600",
+    "contacts": [
+      {
+        "name": "WVU Physical and Occupational Therapy Clinic",
+        "phone": "304-293-3600",
+        "role": "Published appointments and program-information number; Health Sciences South, 64 Medical Center Drive",
+        "source_url": "https://health.wvu.edu/health-services/physical-therapy-and-occupational-therapy-clinic/occupational-therapy/"
+      }
+    ],
+    "search_terms": "WVU West Virginia Morgantown hand arm weakness fine motor dexterity grasp release cancer brain tumor neurological rehabilitation sensory numbness low vision computer access writing spinal cord traumatic brain injury accident assessment",
+    "caution": "General assessment route; brain-tumor-clinic participation does not confirm acceptance of every tumor-related hand problem. Confirm age eligibility for the needed service, diagnosis, referral, insurance and availability. Spasticity/dystonia medical management and neuro-ophthalmology are not verified here. After an accident, establish whether dysfunction arises from brain, spinal cord or peripheral nerve injury; this entry does not verify limb-loss or nerve-reconstruction care. Phone not tested; nobody contacted.",
+    "verified_on": "2026-12-23",
+    "source_urls": [
+      "https://health.wvu.edu/health-services/physical-therapy-and-occupational-therapy-clinic/occupational-therapy/",
+      "https://medicine.hsc.wvu.edu/ot/clinical-services/"
+    ]
   }
 ]
