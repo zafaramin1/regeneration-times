@@ -9236,5 +9236,33 @@
     "relevance_reason": "Randomized placebo-controlled trial of non-surgical rehabilitation support showing improved hand pinch strength and walking distance in 60 brain tumor patients.",
     "relevance_score": 8,
     "evidence_level": "Randomized, placebo-controlled human clinical trial (60 brain tumor patients)"
+  },
+  {
+    "id": "bayreuth-meningioma-finger-tapping-walking-cohort-2026",
+    "title": "After meningioma surgery, finger tapping showed no significant change while walking followed a different course",
+    "source": "Acta Neurochirurgica, Bayreuth Hospital",
+    "url": "https://link.springer.com/article/10.1007/s00701-026-07094-w",
+    "doi": "10.1007/s00701-026-07094-w",
+    "date_published": "2026-11-21",
+    "date_added": "2026-12-24",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Leg"
+    ],
+    "quick_read": "A small prospective study tracked adults before and after grade I meningioma surgery. Finger-tapping performance did not change significantly. Walking step performance worsened early and improved at follow-up. These findings do not establish restored hand use or a rehabilitation treatment effect.",
+    "plain_meaning": "Different functions can follow different recovery paths, so one overall score may miss useful details.",
+    "summary": "Twenty-five patients contributed preoperative and early postoperative data; 23 completed three-month follow-up. Two died before follow-up from comorbidities reported as unrelated to surgery. Testing included dominant-hand index-finger tapping and a 10-meter walk. After multiple-comparison correction, walking step performance declined then improved; baseline and follow-up did not differ significantly. Finger tapping, global clinical scales and individual cognitive tests showed no significant longitudinal change.",
+    "why_it_matters": "Measures hand motor speed separately from walking and general function.",
+    "evidence_level": "Exploratory prospective adult cohort; no control group",
+    "limitation": "Small, single-center, short follow-up. Non-significance does not prove equivalence. Findings cannot establish surgery-specific benefit, nerve regrowth or recovery in severe impairment or higher-grade tumors.",
+    "verified_on": "2026-12-24",
+    "relevance_score": 84
   }
 ]

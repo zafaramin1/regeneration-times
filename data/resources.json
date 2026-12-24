@@ -3292,5 +3292,49 @@
       "https://health.wvu.edu/health-services/physical-therapy-and-occupational-therapy-clinic/occupational-therapy/",
       "https://medicine.hsc.wvu.edu/ot/clinical-services/"
     ]
+  },
+  {
+    "id": "uab-shp-neuroplasticity-constraint-induced-arm-hand-therapy",
+    "name": "UAB School of Health Professions: Neuroplasticity Arm and Hand Therapy",
+    "kind": "Care program",
+    "location": "Birmingham, Alabama, USA",
+    "age_groups": [
+      "adult",
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke",
+      "Disease"
+    ],
+    "focus": "Outpatient constraint-induced movement therapy and individual screening for affected arm and hand use.",
+    "why_relevant": "The program explicitly describes arm/hand therapy after brain tumor surgery, stroke and traumatic brain injury. Its stated population includes adolescents and adults. Screening begins with a patient information form, followed by a video assessment if potentially suitable. The form asks about wrist motion, hand opening, thumb movement and grasp/release, plus spasticity treatments. This faculty practice is distinct from UAB Spain Rehabilitation's general services.",
+    "url": "https://www.uab.edu/shp/home/neuroplasticity-rehabilitation-program",
+    "phone": "205-934-0069",
+    "email": "mbowman@uab.edu",
+    "contacts": [
+      {
+        "name": "Mary Bowman, OTR/L",
+        "phone": "205-934-0069",
+        "email": "mbowman@uab.edu",
+        "role": "Published Neuroplasticity Rehabilitation Program clinical contact",
+        "source_url": "https://www.uab.edu/shp/home/neuroplasticity-rehabilitation-program"
+      }
+    ],
+    "search_terms": "UAB Birmingham Alabama brain tumor surgery hand arm weakness grasp release fine motor nonuse constraint induced movement therapy CIMT neuroplasticity neurological rehabilitation traumatic brain injury accident",
+    "caution": "Listed diagnoses are not individual acceptance or guaranteed benefit. Adolescents and adults are explicit; confirm the lower age cutoff and younger-child eligibility. Confirm movement requirements, diagnosis/timing, referral, cost, insurance and availability. Spasticity medication questions do not verify injection or dystonia services. This is not verified brachial plexus, spinal cord or anatomical limb-loss care; establish injury location after an accident. Published contact not tested; nobody contacted.",
+    "verified_on": "2026-12-24",
+    "source_urls": [
+      "https://www.uab.edu/shp/home/neuroplasticity-rehabilitation-program",
+      "https://www.uab.edu/shp/home/neuroplasticity-rehabilitation-program/about-cimt",
+      "https://www.uab.edu/shp/home/images/Clinics/nrp/UAB-NRP-Patient-Information-Form.pdf"
+    ]
   }
 ]
