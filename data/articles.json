@@ -9111,5 +9111,130 @@
     "date_note": "Background research, published June 17, 2023; participants treated July 2019–June 2020.",
     "verified_on": "2026-12-23",
     "relevance_score": 81
+  },
+  {
+    "id": "siope-plgg-targeted-therapy-consensus-guideline-2026",
+    "title": "European consensus guideline maps out non-surgical targeted drug choices for pediatric low-grade glioma",
+    "source": "Neuro-Oncology (SIOPE BTG LGG working group)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137542/",
+    "doi": "10.1093/neuonc/noag293",
+    "date_published": "2026-12-04",
+    "date_added": "2026-12-24",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "quick_read": "When a low-grade glioma sits in a deep brain area and cannot be safely removed by surgery, drug therapy is used to control the tumor and protect surrounding nerves. This December 2026 European consensus guideline from the SIOPE Brain Tumour Group lays out when doctors should use newer molecularly targeted oral drugs versus standard chemotherapy. For newly diagnosed BRAF V600E-mutant low-grade gliomas, combined BRAF and MEK inhibitor therapy is now approved, while a type II RAF inhibitor has recently been approved in the United States and Europe for relapsed BRAF-altered tumors. MEK inhibitors have also shown activity in early trials, and randomized phase 2 and 3 trials comparing targeted drugs directly with chemotherapy are underway.",
+    "plain_meaning": "Families and doctors now have an up-to-date roadmap for using approved oral targeted drugs instead of traditional chemotherapy to control inoperable BRAF-altered low-grade gliomas, though long-term comparative trials are still ongoing.",
+    "summary": "Consensus clinical guideline from the SIOPE BTG LGG working group on systemic therapy for unresectable, progressive, or symptomatic pediatric low-grade glioma (pLGG). Summarizes current clinical roles of standard chemotherapy versus MAPK-pathway targeted drugs: combined BRAF plus MEK inhibition is approved for newly diagnosed BRAF V600E-mutant pLGG; a type II RAF inhibitor is recently approved in the United States and Europe for relapsed BRAF-altered pLGG; MEK inhibitors have shown activity in uncontrolled phase I/II studies for relapsed BRAF- or NF1-altered tumors, with randomized phase II/III trials comparing type II RAF or MEK inhibitors against chemotherapy currently ongoing.",
+    "why_it_matters": "Clarifies current approved non-surgical oral targeted therapy options for unresectable BRAF-altered low-grade gliomas.",
+    "relevance_reason": "December 2026 European consensus guideline on non-surgical oral BRAF/MEK and RAF targeted therapies for unresectable low-grade glioma.",
+    "relevance_score": 9,
+    "evidence_level": "International clinical consensus guideline"
+  },
+  {
+    "id": "csf-liquid-biopsy-braf-v600e-lgg-targeted-therapy-2026",
+    "title": "Spinal-fluid liquid biopsy guided oral dabrafenib and trametinib without surgical tissue biopsy in BRAF V600E low-grade glioma",
+    "source": "Pediatric Blood & Cancer",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41502340/",
+    "doi": "10.1002/1545-5017.70093",
+    "date_published": "2026-01-08",
+    "date_added": "2026-12-24",
+    "category": "Experimental Drug Research",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "quick_read": "Deep brain tumors can be too risky to biopsy surgically, yet targeted oral drugs require knowing the tumor's exact genetic mutation. This 2026 clinical report describes two young patients with BRAF V600E-mutant low-grade gliomas who were diagnosed and tracked using a spinal-fluid liquid biopsy test rather than brain tissue surgery. Both patients received oral dabrafenib and trametinib and experienced rapid, sustained clinical and MRI scan improvements with no significant drug toxicity. In one patient, a repeat spinal-fluid test three months after starting treatment turned negative for BRAF V600E, suggesting liquid biopsy may also help monitor treatment response.",
+    "plain_meaning": "A spinal-fluid test may allow some people with inoperable deep low-grade gliomas to identify a BRAF V600E mutation and start oral targeted therapy without brain surgery, though this is early evidence from only two patients.",
+    "summary": "Case series of two pediatric patients with BRAF V600E-mutant low-grade gliomas diagnosed and monitored using cerebrospinal fluid (CSF) liquid biopsy analyzed by digital droplet PCR (ddPCR), avoiding surgical tissue biopsy. Both patients were treated with oral dabrafenib plus trametinib and showed rapid, sustained clinical and MRI improvement without significant toxicity. One patient had a follow-up CSF ddPCR test at 3 months that became negative for BRAF V600E.",
+    "why_it_matters": "Shows a non-surgical path to confirming BRAF V600E status and monitoring response to oral dabrafenib and trametinib in hard-to-reach low-grade gliomas.",
+    "relevance_reason": "2026 human clinical report combining non-surgical CSF liquid biopsy with oral dabrafenib and trametinib in BRAF V600E low-grade glioma.",
+    "relevance_score": 9,
+    "evidence_level": "Two-patient human clinical case series"
+  },
+  {
+    "id": "thalamic-glioma-molecular-targeted-therapy-review-2026",
+    "title": "2026 review details molecularly targeted oral therapies for hard-to-operate thalamic gliomas",
+    "source": "International Journal of Molecular Sciences (PMC12840966)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840966/",
+    "doi": "10.3390/ijms27020695",
+    "date_published": "2026-01-09",
+    "date_added": "2026-12-24",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Review"
+    },
+    "quick_read": "Thalamic gliomas sit deep in the center of the brain where movement, sensation, and alertness pathways pass through, making surgery limited or impossible. This January 2026 review examines molecularly targeted drug options for both low-grade and high-grade pediatric thalamic gliomas based on their genetic drivers, including KIAA1549-BRAF fusions, BRAF V600E mutations, and EGFR, FGFR, and MAPK pathway changes. The author notes that BRAF and MEK inhibitors are the most widely used targeted drugs and that tyrosine kinase inhibitors have improved response and survival rates with lower toxicity than conventional chemotherapy in defined subgroups. At the same time, the review emphasizes that drug resistance, optimal treatment length, and long-term side effects still need further study.",
+    "plain_meaning": "Oral targeted drugs matched to a thalamic glioma's genetic profile can shrink or control deep tumors with less toxicity than traditional chemotherapy, though questions remain about how long to stay on them and how to monitor long-term effects.",
+    "summary": "Narrative review of molecular alterations and targeted therapies in pediatric thalamic gliomas (which represent about 1 to 5% of childhood CNS tumors), distinguishing diffuse midline gliomas from low-grade gliomas. Covers actionable drivers including KIAA1549-BRAF fusion, BRAF V600E, EGFR (notably in bithalamic high-grade glioma), FGFR, PDGFR, NTRK, CDK4/6, MAPK, and PI3K/AKT/mTOR pathways. Highlights growing clinical use of BRAF and MEK inhibitors and tyrosine kinase inhibitors for improved response and lower toxicity compared with conventional chemotherapy, while flagging drug resistance, treatment duration, and long-term growth/developmental monitoring as open questions.",
+    "why_it_matters": "Focuses specifically on non-surgical molecularly targeted treatment options for deep thalamic gliomas where surgery is limited.",
+    "relevance_reason": "2026 peer-reviewed review specifically addressing non-surgical targeted drug therapies for thalamic gliomas, including BRAF V600E and MEK inhibitors.",
+    "relevance_score": 9,
+    "evidence_level": "Peer-reviewed narrative literature review"
+  },
+  {
+    "id": "cerebello-spinal-tdcs-gait-training-ataxia-rct-2026",
+    "title": "Five sessions of noninvasive cerebello-spinal direct current stimulation during gait training improved ataxia, mobility, and balance",
+    "source": "Clinical Neurophysiology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41996751/",
+    "doi": "10.1016/j.clinph.2026.2111882",
+    "date_published": "2026-04-03",
+    "date_added": "2026-12-24",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Any cause",
+      "approach": "Stimulation",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Leg",
+      "Spine"
+    ],
+    "quick_read": "Cerebellar ataxia disrupts balance, walking steadiness, and coordination, and standard exercise alone often brings slow gains. In this 2026 triple-blind, sham-controlled clinical trial across two centers, 30 volunteers with cerebellar ataxia received five 25-minute sessions of gentle, noninvasive electrical stimulation placed over the cerebellum and lower spine (2 mA) paired with walking practice, or a sham placebo version. After just five sessions, the active stimulation group walked faster on the Timed Up-and-Go mobility test (6.3 seconds faster on average), improved their ataxia severity score by 1.3 points, and gained 3.5 points on balance testing compared with sham. Because outcomes were measured right after the fifth session in a 30-person study, larger trials with longer follow-up are needed to see how long the improvements last.",
+    "plain_meaning": "Pairing brief, painless scalp-and-spine electrical stimulation with walking therapy may speed up balance and walking gains in people with cerebellar ataxia, though it is not yet known how long the benefit lasts after sessions end.",
+    "summary": "Randomized, triple-blind, sham-controlled, bi-center clinical trial (NCT03703830) in 30 volunteers with cerebellar ataxia. Participants received five 25-minute sessions of active cerebello-spinal direct current stimulation (anodal over cerebellum, cathodal over lumbar spinal enlargement, 2 mA) or sham (30 s) during 25 minutes of gait training. Immediately after day 5, active csDCS significantly improved Timed Up-and-Go functional mobility (mean difference -6.3 s, 95% CI -11.5 to -1.2, p = 0.01; d = -0.87), SARA cerebellar ataxia severity (-1.3 points, 95% CI -2.13 to -0.47, p < 0.01; d = -1.17), and mini-BESTest balance (+3.5 points, 95% CI 1.1 to 5.9, p = 0.001; d = -1.10).",
+    "why_it_matters": "Provides triple-blind randomized human trial evidence that a short, noninvasive stimulation protocol paired with gait training can produce measurable balance and mobility gains in ataxia.",
+    "relevance_reason": "2026 triple-blind sham-controlled RCT of noninvasive cerebello-spinal tDCS plus gait training for cerebellar ataxia, balance, and mobility.",
+    "relevance_score": 9,
+    "evidence_level": "Randomized, triple-blind, sham-controlled, bi-center human clinical trial (30 patients)",
+    "trial_url": "https://clinicaltrials.gov/study/NCT03703830"
+  },
+  {
+    "id": "protein-enriched-nutrition-rehab-brain-tumor-rct-2024",
+    "title": "Randomized trial: adding protein-enriched nutrition to brain-tumor rehabilitation improved hand pinch strength and walking distance",
+    "source": "Scientific Reports (PMC11153212)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153212/",
+    "doi": "10.1038/s41598-024-63551-5",
+    "date_published": "2024-06-05",
+    "date_added": "2026-12-24",
+    "date_note": "Published June 5, 2024; added as a randomized human trial of non-surgical rehabilitation support in brain tumor patients.",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Leg"
+    ],
+    "quick_read": "People recovering from brain tumors often lose muscle mass and strength on top of tumor-related weakness, which can hold back physical and occupational therapy. In this randomized, placebo-controlled trial, 60 brain tumor patients undergoing conventional rehabilitation took either a protein-enriched nutritional supplement or a placebo for six weeks. While both groups gained strength during therapy, only the protein-supplemented group achieved statistically significant gains in hand pinch grasp power and 6-minute walking distance, along with improved blood protein and albumin levels. Patients who started with moderate malnutrition gained the most skeletal muscle mass, and the supplement was safe and practical alongside standard rehab.",
+    "plain_meaning": "Adding structured protein nutrition to standard brain-tumor physical and hand therapy may help patients build measurably stronger hand pinch grip and longer walking endurance, especially when they are undernourished, though it supports muscle recovery rather than regrowing damaged nerves.",
+    "summary": "Randomized, placebo-controlled trial of 60 brain tumor patients receiving 6 weeks of protein-enriched nutritional supplements or placebo alongside conventional rehabilitation therapy. Assessed blood markers, bioimpedance muscle mass, handgrip and pinch grasp power, quadriceps strength, Timed Up and Go, 6-minute walk test (6MWT), modified Barthel Index, MMSE, and fatigue. Only the protein group showed significant improvements in hemoglobin, protein, albumin, and C-reactive protein, a significant increase in hand pinch grasp power (p < 0.05), and significantly longer 6MWT distance (p < 0.01). Moderately malnourished patients gained more muscle mass than adequately nourished patients (p < 0.05).",
+    "why_it_matters": "Shows a simple, safe, non-surgical addition to brain-tumor rehabilitation that produced measurable randomized-trial gains in hand pinch strength and walking distance.",
+    "relevance_reason": "Randomized placebo-controlled trial of non-surgical rehabilitation support showing improved hand pinch strength and walking distance in 60 brain tumor patients.",
+    "relevance_score": 8,
+    "evidence_level": "Randomized, placebo-controlled human clinical trial (60 brain tumor patients)"
   }
 ]
