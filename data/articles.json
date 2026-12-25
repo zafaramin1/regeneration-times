@@ -9264,5 +9264,98 @@
     "limitation": "Small, single-center, short follow-up. Non-significance does not prove equivalence. Findings cannot establish surgery-specific benefit, nerve regrowth or recovery in severe impairment or higher-grade tumors.",
     "verified_on": "2026-12-24",
     "relevance_score": 84
+  },
+  {
+    "id": "toronto-biofeedback-hemianopia-vision-rehab-nct05397873",
+    "title": "Recruiting Toronto trial tests audio-visual biofeedback eye-movement training for visual field loss after brain tumor or injury",
+    "source": "University Health Network, Toronto (ClinicalTrials.gov)",
+    "url": "https://clinicaltrials.gov/study/NCT05397873",
+    "date_published": "2025-05-09",
+    "date_added": "2026-12-25",
+    "date_note": "Registry record last updated May 9, 2025; confirmed recruiting on December 25, 2026.",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Recruiting trial"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Damage to visual pathways in the brain from a tumor, stroke, or injury can leave a blind area on one side of vision called homonymous hemianopia. This recruiting non-surgical trial at Toronto Western Hospital is testing biofeedback vision rehabilitation in 32 adults using guided visual and auditory cues. The training teaches people to intentionally shift their eye movements so that information from the blind side is brought into the seeing part of their visual field. Adults ages 18 to 90 with diagnosed hemianopia from a brain tumor, stroke, or brain trauma can qualify if they have no separate eye disease and are not currently in low-vision rehab.",
+    "plain_meaning": "This recruiting Canadian study tests whether noninvasive audio-visual eye-movement training can help adults with brain tumor-related visual field loss adapt and scan their blind side more effectively, though it trains compensatory eye habits rather than regrowing damaged visual nerves.",
+    "summary": "Recruiting interventional study (NCT05397873, target enrollment 32) at Toronto Western Hospital (University Health Network, Toronto, Ontario) evaluating biofeedback-assisted saccadic compensatory vision training in adults with homonymous hemianopia caused by brain tumor, stroke, or brain trauma. Participants use visual and auditory biofeedback stimuli to practice shifting their eye movements and visual field border toward the blind hemifield to improve oculomotor adaptation.",
+    "why_it_matters": "Offers a completely noninvasive, non-surgical vision rehabilitation trial explicitly open to adults with visual field loss from a brain tumor.",
+    "relevance_reason": "Recruiting non-surgical biofeedback eye-movement rehabilitation trial explicitly listing Brain Tumor among eligible causes of visual field loss.",
+    "relevance_score": 9,
+    "evidence_level": "Recruiting human interventional clinical trial (target enrollment 32)",
+    "trial_url": "https://clinicaltrials.gov/study/NCT05397873",
+    "trial_status": {
+      "status": "Recruiting (verified Dec 25, 2026)",
+      "phase": "Not Applicable (behavioral/device biofeedback training)",
+      "location": "Toronto Western Hospital, University Health Network (Toronto, Ontario, Canada)",
+      "key_eligibility": "Ages 18 to 90; diagnosed homonymous hemianopia confirmed by microperimetry/testing; brain tumor-related visual field loss is explicitly allowed (alongside stroke and brain trauma); excludes active/prior low-vision rehab, ocular disease, or inability to follow audio-visual training."
+    }
+  },
+  {
+    "id": "therapeutic-approaches-for-ataxia-review-2026",
+    "title": "December 2026 review: physical therapy, aerobic exercise, speech therapy, and noninvasive stimulation remain the core treatments for ataxia",
+    "source": "Restorative Neurology and Neuroscience",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226071/",
+    "doi": "10.1177/09226028261518066",
+    "date_published": "2026-12-22",
+    "date_added": "2026-12-25",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Any cause",
+      "approach": "Rehab",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Leg",
+      "Spine"
+    ],
+    "quick_read": "Ataxia causes unsteady walking, poor coordination, and slurred speech when the cerebellum or its connecting brain pathways are damaged by acquired injuries or chronic disease. This December 2026 review surveys current drug and non-drug therapies across acquired and inherited ataxias. Even with progress in targeted medicines for genetic forms, the authors conclude that non-drug therapies, including physical therapy, aerobic exercise, speech therapy, and brain or spinal cord stimulation, remain the mainstay of care. Because these approaches train whole brain-and-spine movement networks rather than targeting one single gene, they can be applied broadly across different causes of cerebellar ataxia.",
+    "plain_meaning": "For people with balance, walking, or speech problems from cerebellar damage of any cause, structured physical therapy, exercise, speech therapy, and noninvasive stimulation remain the most broadly applicable non-surgical options because they work on movement networks rather than a single genetic defect.",
+    "summary": "Narrative review published December 22, 2026 in Restorative Neurology and Neuroscience summarizing pharmacological and non-pharmacological therapeutic strategies across acquired ataxias, genetic ataxias, and multiple system atrophy of cerebellar type (MSA-C). While gene-targeted and downstream pharmacological therapies are advancing for specific hereditary ataxias, non-pharmacological interventions including physiotherapy, aerobic exercise, speech therapy, and brain/spinal cord stimulation remain the mainstay of treatment because they target central nervous system networks largely independent of molecular etiology.",
+    "why_it_matters": "Explains clearly why non-surgical rehab and noninvasive stimulation remain the foundation of care for acquired cerebellar ataxia affecting walking, balance, and speech.",
+    "relevance_reason": "Brand-new Dec 22, 2026 review emphasizing non-surgical physiotherapy, aerobic exercise, speech therapy, and noninvasive brain/spinal stimulation for ataxia across causes.",
+    "relevance_score": 8,
+    "evidence_level": "Peer-reviewed narrative review (Restorative Neurology and Neuroscience, Dec 2026)"
+  },
+  {
+    "id": "johns-hopkins-vibrotactile-balance-belt-ataxia-gait-nct07253532",
+    "title": "Recruiting Johns Hopkins trial tests a wearable vibrating BalanceBelt to improve walking and balance in people with ataxia",
+    "source": "Johns Hopkins University (ClinicalTrials.gov)",
+    "url": "https://clinicaltrials.gov/study/NCT07253532",
+    "date_published": "2026-03-27",
+    "date_added": "2026-12-25",
+    "date_note": "Registry record first posted November 28, 2025 and updated March 27, 2026; confirmed recruiting on December 25, 2026.",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Leg",
+      "cause": "Any cause",
+      "approach": "Device",
+      "stage": "Recruiting trial"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "People with ataxia or balance disorders often struggle with unsteady walking and frequent falls even after standard physical therapy. This recruiting non-surgical study at Johns Hopkins University in Baltimore is testing a wearable waist belt called the BalanceBelt that delivers gentle vibration cues around the torso to help guide posture and gait. The trial is open to English-speaking adults ages 18 to 80 who have a balance disorder, ataxia, or vestibular dysfunction confirmed by imaging or clinical evaluation and can stand or walk slowly without support on a firm surface. Participants must have intact vibration sensation around the waist and must not have finished vestibular rehab within the past two months.",
+    "plain_meaning": "This recruiting study tests whether a noninvasive vibrating waist belt can give real-time balance cues to make walking steadier for adults with ataxia, though it is an assistive wearable device rather than a cure for underlying nerve injury.",
+    "summary": "Recruiting interventional device study (NCT07253532) at Johns Hopkins Medical Institutions and Johns Hopkins Outpatient Center (Baltimore, Maryland) evaluating the effect of a wearable vibrotactile feedback belt (BalanceBelt) on gait in adults with balance disorders, ataxia, or vestibular dysfunction.",
+    "why_it_matters": "Tests a completely noninvasive, non-surgical wearable balance-cueing device for adults with ataxia and gait instability at a major US center.",
+    "relevance_reason": "Recruiting Johns Hopkins trial of a non-surgical wearable vibrotactile BalanceBelt for ataxia and balance/gait impairment.",
+    "relevance_score": 8,
+    "evidence_level": "Recruiting human clinical trial (Johns Hopkins University)",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07253532",
+    "trial_status": {
+      "status": "Recruiting (verified Dec 25, 2026)",
+      "phase": "Not Applicable (wearable device study)",
+      "location": "Johns Hopkins Medical Institutions / Outpatient Center (Baltimore, Maryland)",
+      "key_eligibility": "Ages 18 to 80; balance disorder and/or diagnosis of ataxia or vestibular dysfunction (imaging, clinical, vestibular, or genetic); waist 60 to 120 cm; intact waist vibration sensation; English-speaking; brain tumor-related ataxia is not excluded if able to stand or walk slowly without support on a firm surface and without interfering ocular/orthopedic exam barriers; excludes vestibular rehab completed within the past 2 months."
+    }
   }
 ]
