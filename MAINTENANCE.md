@@ -21,6 +21,17 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 25, 2026: long-term tremor complications and uncontrolled medication evidence
+
+- Continued the recorded pair: `ucsf-rubral-tremor-levodopa-long-term-complications-2026` and `jmd-thalamic-stroke-holmes-tremor-levodopa-2023`. Added dedicated limitations, care questions and December 25 source checks. Preserved IDs, source links, tags, DOI and original publication/addition dates.
+- UCSF: checked the original MDS abstract. Retained single-adult, conference-only evidence and reported 50 to 75% symptom improvement, while making later wearing off, dystonia and dyskinesia explicit. Removed broad medication recommendations and claims about typical long-term benefit. Cavernoma hemorrhage is not a tumor. Exact abstract posting date remains unavailable; the existing congress-date note remains explicit.
+- Kolkata: checked NIH-hosted original full text via BioC and PubMed XML. Confirmed nine adults, five responders and four nonresponders, add-on drugs, uncontrolled follow-up and nonrandom dose comparisons. The electronic publication date is October 20, 2023; the issue is January 2024. Lower doses among responders do not establish an optimal dose or levodopa-only efficacy.
+- Research/directory lane separately published the 2022 Hannover pediatric thalamic-tumor case and St. Jude rehabilitation route in commit e0bcf2b3f2cc9b5bce6d0e0e10efdd2b32760e0d. Checked normalized links, identifiers, underlying case and institutional identity. The 2024 SMA dexterity study was already covered and was not duplicated. Withheld a 2017 CIMT report with inconsistent patient-population wording. St. Jude contact/age/referral pages were checked, not contacted.
+- Validation: parsed both JSON files, checked unique IDs and required fields for the additions, no em dashes in new/revised entries, exact preservation of all other article records and all resources. Research additions were confirmed in live HTTP 200 JSON (332 stories, 89 resources). No scripts or presentation changed; rendered mobile, keyboard and audio flows were not rerun. Publication uses refreshed file SHAs and branch-head lease; final deployment checks are recorded separately if needed.
+- Access limits: PMC/PubMed browser pages sometimes returned a challenge; NIH BioC and PubMed XML supplied primary text/metadata. Publisher PDF retrieval failed. Neither failure establishes a dead source.
+- Remaining rotation: 21 stories lack dedicated limitations and 13 lack source-check dates after this pair, including additions since the earlier baseline. Next: `frankfurt-adult-posterior-fossa-swallowing-fees-cohort-2020` and `foggia-glioma-rehabilitation-interventions-mini-review-2023`. Continue stale recruitment/contact checks and the existing mobile/accessibility and inquiry continuity backlog. No owner decision required.
+
+
 ### December 23, 2026: pediatric exercise timing and swallowing evidence
 
 - Continued the recorded pair: `pediatric-brain-tumour-exercise-timing-sickkids-2023` and `bambino-gesu-posterior-fossa-swallowing-recovery-children-2026`. Added dedicated limitations, care questions and December 23 checks. Preserved IDs, source URLs, DOI, publication/addition dates, tags and all other records.
