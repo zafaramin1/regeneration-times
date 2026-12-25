@@ -9357,5 +9357,36 @@
       "location": "Johns Hopkins Medical Institutions / Outpatient Center (Baltimore, Maryland)",
       "key_eligibility": "Ages 18 to 80; balance disorder and/or diagnosis of ataxia or vestibular dysfunction (imaging, clinical, vestibular, or genetic); waist 60 to 120 cm; intact waist vibration sensation; English-speaking; brain tumor-related ataxia is not excluded if able to stand or walk slowly without support on a firm surface and without interfering ocular/orthopedic exam barriers; excludes vestibular rehab completed within the past 2 months."
     }
+  },
+  {
+    "id": "hannover-pediatric-thalamic-glioblastoma-dystonia-case-2022",
+    "title": "Childhood thalamic tumor case: weakness improved while involuntary posturing emerged",
+    "source": "Child's Nervous System",
+    "url": "https://link.springer.com/article/10.1007/s00381-022-05698-y",
+    "doi": "10.1007/s00381-022-05698-y",
+    "date_published": "2022-10-12",
+    "date_added": "2026-12-25",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "An 11-year-old with a thalamic brain tumor first had reduced hand sensation and fine-movement problems. After radiochemotherapy, one-sided weakness developed and later eased as the tumor shrank, but involuntary posturing appeared. When the tumor recurred, weakness increased while the posturing subsided.",
+    "plain_meaning": "Less visible twisting did not necessarily mean better movement in this case.",
+    "summary": "The Hannover report followed one child treated with proton radiation and temozolomide. At 26 months after biopsy, dystonia motor and disability scores were 28 and 9. Over the next two months, recurrence accompanied worsening weakness and reduced dystonia.",
+    "why_it_matters": "Hand sensation, dexterity, strength and abnormal postures may follow different courses.",
+    "evidence_level": "Peer-reviewed pediatric single-patient case report; no comparator or rehabilitation intervention",
+    "limitation": "Cannot separate tumor effects from treatment effects or establish treatment benefit. Reduced dystonia alongside worsening weakness was not neurological recovery. No adult evidence or independent replication.",
+    "care_question": "How should hand function, weakness and abnormal posturing be assessed separately?",
+    "relevance_score": 82,
+    "verified_on": "2026-12-25",
+    "date_note": "Background research, first published online October 12, 2022; February 2023 issue. Added after checking that this case was not already covered."
   }
 ]

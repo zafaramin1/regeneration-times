@@ -3336,5 +3336,54 @@
       "https://www.uab.edu/shp/home/neuroplasticity-rehabilitation-program/about-cimt",
       "https://www.uab.edu/shp/home/images/Clinics/nrp/UAB-NRP-Patient-Information-Form.pdf"
     ]
+  },
+  {
+    "id": "st-jude-rehabilitation-hand-motor-pediatric-young-adult",
+    "name": "St. Jude Children's Research Hospital: Rehabilitation Services",
+    "kind": "Care program",
+    "location": "Memphis, Tennessee, USA",
+    "age_groups": [
+      "pediatric",
+      "adult"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Disease"
+    ],
+    "focus": "Occupational and physical therapy for illness- and treatment-related functional difficulties.",
+    "why_relevant": "Occupational therapy addresses fine hand movements, reaching and self-care. Physical therapy addresses movement. The team serves infants through young adults and evaluates most, but not all, St. Jude patients. This is a potential rehabilitation route for eligible brain-tumor patients, not confirmation of individual acceptance.",
+    "url": "https://www.stjude.org/care-treatment/treatment/clinics-services/rehabilitation-services.html",
+    "phone": "901-595-3621",
+    "email": "referralinfo@stjude.org",
+    "contacts": [
+      {
+        "name": "Rehabilitation Services",
+        "phone": "901-595-3621",
+        "role": "Published rehabilitation information line; alternate 901-595-6708",
+        "source_url": "https://www.stjude.org/care-treatment/treatment/clinics-services/rehabilitation-services.html",
+        "verified_on": "2026-12-25"
+      },
+      {
+        "name": "Physician/Patient Referral Office",
+        "phone": "888-226-4343",
+        "email": "referralinfo@stjude.org",
+        "role": "Published referral and consultation route",
+        "source_url": "https://www.stjude.org/care-treatment/patient-referrals/refer-a-patient.html",
+        "verified_on": "2026-12-25"
+      }
+    ],
+    "search_terms": "Memphis Tennessee pediatric young adult brain tumor hand arm fine motor coordination weakness occupational physical neurological rehabilitation",
+    "caution": "Medical-professional referral required. Acceptance usually depends on an open trial, with regional/affiliate exceptions. Most disease/treatment acceptance is age 21 or younger; certain brain tumors allow up to 25. Adult means eligible young adults only. Confirm diagnosis, timing, age, referral and availability. Specific spasticity/dystonia procedures and accident-related peripheral-nerve or spinal-cord care are unverified. Public contacts reviewed, not tested; nobody contacted.",
+    "verified_on": "2026-12-25",
+    "source_urls": [
+      "https://www.stjude.org/care-treatment/treatment/clinics-services/rehabilitation-services.html",
+      "https://www.stjude.org/care-treatment/patient-referrals/refer-a-patient.html"
+    ]
   }
 ]
