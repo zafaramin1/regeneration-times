@@ -83,3 +83,42 @@ First: synthetic end-to-end test. Second: authorized private family pilot and re
 ## Implementation state on December 26
 
 Readable guide and service standard prepared. A private pilot packet is held separately from the public repository. Source restoration of the existing private companion failed due to certificate-chain validation on its Git connection; no verification was disabled. Private application code, access, patient storage and billing remain unchanged. Resume with supported source access before implementing profile import and multi-turn conversation. Keep this work a priority in maintenance until the pilot acceptance criteria are met.
+
+## Record intake and verified protection: owner clarification December 26
+
+Preferred experience: the family keeps selected records in one private folder called Regeneration Records, then authorizes the service to import those records. Do not suggest public folder links, shared passwords or an operator's personal drive. The product must list actual connection permissions separately from its own selected-source processing rules.
+
+| Route | Initial implementation requirement | Boundary to prove |
+| --- | --- | --- |
+| Google Drive | Prefer Picker-based selected-file import; evaluate a dedicated folder route separately. Google recommends narrow per-file drive.file access. Broad drive.readonly permits viewing/downloading all Drive files. | Selecting a folder is not evidence that access is limited recursively to it, or that future child files become authorized. Test descendants, new files, shortcuts, moved files and revocation with the real chosen scope. Do not request broad access merely for convenience. |
+| OneDrive / SharePoint | Evaluate supported selected file/folder permissions and explicit resource grants. Separate personal and work/school account capabilities. | Verify supported account types, resource role, consent, administrator requirements and revocation. Do not promise all OneDrive accounts support the same folder-only flow. |
+| Dropbox | Evaluate selected-file Chooser or a dedicated App Folder with minimal content-read scopes. | An App Folder is distinct from arbitrary existing folders and from Full Dropbox access. Verify files moved in/out and revocation. |
+| Direct upload | Offer a private authenticated upload for people without a supported drive. Accept bounded PDFs and supported clear document images; show extraction coverage. | File authorization, malware controls, limits, tenant isolation, metadata leakage, private object access and deletion all need tests. |
+| Patient portal | Family downloads selected records and provides them through an approved route. | Do not collect hospital passwords or claim live EHR integration. |
+
+Do not connect all providers at once for the first release. Build direct upload plus one narrow, tested drive route, then add others after testing. Default to user-requested refresh; ongoing synchronization is a separate opt-in. Show the source folder/files, imported-copy status, last successful check and extraction errors. Preview an updated medication list or timeline before approving changes. Keep old facts labeled as historical, not current.
+
+Removing a source file, moving it outside the folder, revoking provider access, disconnecting the app, deleting imported copies and deleting an account have distinct semantics. Define them before implementation. A disconnect stops new retrieval and invalidates connector credentials; stored originals, extracted text, search indexes, conversations, exports and backups require an explicit documented deletion flow. Derived clinical facts need provenance and a visible state when their source is removed. A source folder in the customer's drive does not mean the service never makes a copy.
+
+### Required evidence for security claims
+
+Use an inventory of controls with an owner, verification date, test evidence, findings and remediation. Verify established encryption configuration and key management, transport protection, staff least privilege and MFA, account/patient authorization on every object, connector credential protection, short-lived private file access, upload safety, audit events, sensitive-log redaction, backup restoration and deletion. Do not conduct cryptanalysis or invent cryptography. Test access using synthetic accounts and records before real imports. Commission an independent security assessment before public enrollment; fix material findings and repeat checks when the system changes.
+
+Create a provider/subprocessor register before live intake: legal name, purpose, data fields received, region, retention, training-use terms, deletion behavior, contract and applicable assurances. Contractually restrict use of medical records for model training; do not assume a consumer chat subscription or store:false achieves that. Separate patient authorization, storage consent, selected AI processing and ongoing sync. Keep advertising pixels, session replay and cross-site tracking out of private medical workflows.
+
+Prepare incident response, notification decision and support processes with responsible people and escalation times. An audit or encryption claim does not certify that a service cannot be breached. Do not advertise 'never shared', 'fully secure', 'zero liability' or HIPAA compliance without substantiation. Disclose necessary provider processing and lawful disclosures, and adopt no-sale/no-advertising use as a service requirement.
+
+### Legal and commercial release review
+
+Engage qualified privacy/health-technology counsel to assess actual data flows, intended clinical functionality, jurisdictions, adult representative authority, HIPAA covered-entity/business-associate status, FTC Act and Health Breach Notification Rule duties, state consumer-health/privacy laws, contracts, provider agreements and BAAs where required. Assess applicable medical-device/clinical decision-support obligations if functionality expands. Do not treat an educational disclaimer or consent checkbox as elimination of liability. Review appropriate cyber and technology-errors insurance as financial risk management, not a substitute for compliance.
+
+Public wording must distinguish necessary processor handling from publication or third-party marketing. No sale of medical records or advertising use; named providers and purposes disclosed; no publication or sending to clinicians/researchers/families without instruction, except legally required disclosures. State retention and deletion honestly. Any affirmative promise must match actual implementation and contracts.
+
+### Primary references checked December 26, 2026
+
+- Google Drive scopes: https://developers.google.com/workspace/drive/api/guides/api-specific-auth
+- Microsoft selected permissions: https://learn.microsoft.com/en-us/graph/permissions-selected-overview
+- Dropbox OAuth and App Folder access: https://docs.dropboxapi.com/dropbox-api/docs/oauth
+- HHS consumer health information duties: https://www.hhs.gov/hipaa/for-professionals/special-topics/hipaa-ftc-act/index.html
+- FTC Health Breach Notification Rule: https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0
+- FTC app security guidance: https://www.ftc.gov/business-guidance/resources/app-developers-start-security

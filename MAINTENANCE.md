@@ -23,6 +23,14 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 26, 2026: record-intake options and privacy evidence
+
+- Owner requested concrete drive-folder intake and alternatives, with substantiated security and liability language. Expanded care-guide.html with dedicated private folder organization, Google Drive, Microsoft storage, Dropbox, direct upload and patient-portal export options. All remain explicitly planned, not live connectors.
+- PAID-SERVICE.md now distinguishes provider-granted scope from selected-folder processing, per-file import from ongoing sync, and disconnect from deletion of imported and derived copies. Added provider-specific boundaries, intake acceptance and an evidence register for security claims.
+- Checked original Google, Microsoft and Dropbox permission documentation and HHS/FTC guidance. Require counsel to assess actual legal obligations and qualified independent security review before public enrollment. No claims of zero liability, zero risk, absolute non-disclosure or automatic HIPAA compliance.
+- No customer accounts, provider grants, uploads, private backend behavior or charges were enabled. Public publication changes guidance only; the private source-access blocker and unbuilt profile conversation remain.
+
+
 ### December 26, 2026: private companion guide and service standard
 
 - Owner requested a readable explanation, family-first pilot, reusable record-connected article conversation and an affordable, profitable paid version. Added care-guide.html and PAID-SERVICE.md; linked the guide from the journal footer and Files & AI panel.
