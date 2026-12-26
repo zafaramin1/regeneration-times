@@ -4,7 +4,7 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Current priorities
 
-0. Owner direction, December 26: complete the private family pilot described in PAID-SERVICE.md, then prepare the paid service. Keep care-guide.html accurate. Reconcile selected records and build profile-connected article conversation before describing the full service as live. Public guide publication is not a launch. Existing private source access is blocked by certificate validation; do not disable it. No patient details belong in this repository.
+0. Owner direction, December 26: complete the private family pilot described in PAID-SERVICE.md, then prepare the paid service. Keep care-guide.html accurate. Reconcile selected records and build profile-connected article conversation before describing the full service as live. Public guide publication is not a launch. Private source access is restored using the environment's supplied CA bundle. Continue signed-in pilot verification without disabling TLS checks. No patient details belong in this repository.
 
 1. Recheck older research against original sources. The November 23, 2026 baseline has 196 summaries and 54 care resources; 41 summaries lack a dedicated `limitation` field and 27 lack `verified_on`. Missing fields do not imply that the narrative has no limitations. Add verification dates only after actually checking the sources. Log the reviewed stable IDs to rotate the work.
 2. Recheck older trial recruitment records and official care contacts. Inspect inclusion and exclusion criteria; distinguish public assessment routes from confirmed acceptance. Do not treat a blocked HTTP request as proof of a dead link.
@@ -22,6 +22,16 @@ Continue from this backlog and the current README. The existing research task ad
 - Buying services, charging users, contacting people, changing audience/access and launching public medical-document or AI processing require specific owner authorization. Routine implementation decisions do not.
 
 ## Completed work
+
+### December 26, 2026: owner-only profile conversation pilot
+
+- Owner explicitly requested launch for one family only, with later separate use by a friend. Preserved the private companion's existing owner-only audience; no invitations, public patient enrollment, subscriptions or charges.
+- Restored private source access using the environment's supplied CA bundle for Git. TLS validation remains enabled. Implemented saved-profile article conversations, follow-up turns, reviewed input and separate AI consent, encrypted owner-scoped persistence, profile-change detection, source-summary limits and copy recovery for concurrent-save conflicts. Public article link carries only a stable public article ID.
+- Updated terms/privacy to version 2026-12-26-pilot and the guide's current feature boundary. Cloud-folder import and automatic source-document/full-paper reading remain unconnected. The profile requires reconciliation; no patient data is stored in either repository or deployment archive.
+- A private source-linked medical history and profile import were saved separately in the owner's saved files. The larger organized archive identified by the owner remains pending its exact connected Drive link. No record is described as complete merely because it was compiled today. Existing Drive sharing was left unchanged at the owner's explicit instruction.
+- Validation: TypeScript, production build, public-script syntax, and 10 synthetic storage/API tests including follow-up context, identity, consent, server-saved profile, account separation and concurrent edits. Local preview account storage returned HTTP 503 and did not establish the signed-in UI flow. Live profile import, generation and restore require owner sign-in and current acknowledgment; do not claim those checks passed.
+- Next: obtain the exact archive link, review and merge its records, import the prepared profile in the signed-in private workspace, and complete the real article/letter/restore walkthrough before considering another family.
+
 
 ### December 26, 2026: record-intake options and privacy evidence
 

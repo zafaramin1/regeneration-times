@@ -393,7 +393,7 @@
         }).join('<span class="dot" aria-hidden="true"> · </span>') + "</p>"
       : "";
     var saved = savedIds.indexOf(article.id) !== -1;
-    var readingActions = '<div class="story-tools"><span class="evidence-marker">' + escapeHtml(article.tags.stage) + '</span><button type="button" data-save-story="' + escapeHtml(article.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Unsave: ' : 'Save: ') + escapeHtml(article.title) + '">' + (saved ? 'Saved' : 'Save') + '</button><button type="button" data-prepare-inquiry="' + escapeHtml(article.id) + '">Email about this</button></div>';
+    var readingActions = '<div class="story-tools"><span class="evidence-marker">' + escapeHtml(article.tags.stage) + '</span><button type="button" data-save-story="' + escapeHtml(article.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Unsave: ' : 'Save: ') + escapeHtml(article.title) + '">' + (saved ? 'Saved' : 'Save') + '</button><button type="button" data-prepare-inquiry="' + escapeHtml(article.id) + '">Email about this</button><a class="reader-action" href="https://regeneration-family-companion.zafaramin.chatgpt.site/?article=' + encodeURIComponent(article.id) + '" target="_blank" rel="noopener noreferrer" title="Owner-only private pilot; separate AI consent required">Discuss with AI (private pilot)</a></div>';
     var quick = article.quick_read
       ? '<div class="quick-read" data-advance><p class="qr-label">Quick Read</p><p class="qr-text">' + escapeHtml(article.quick_read) + "</p></div>"
       : "";

@@ -122,3 +122,8 @@ Public wording must distinguish necessary processor handling from publication or
 - HHS consumer health information duties: https://www.hhs.gov/hipaa/for-professionals/special-topics/hipaa-ftc-act/index.html
 - FTC Health Breach Notification Rule: https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0
 - FTC app security guidance: https://www.ftc.gov/business-guidance/resources/app-developers-start-security
+
+
+## Owner-only pilot implementation, December 26
+
+Source access restored without disabling TLS checks. The existing private companion now has a saved-profile article-conversation implementation, encrypted account persistence, separate AI consent, follow-ups and profile-reference checks. It uses journal summaries, not automatic full-paper or Drive-record retrieval. Ten synthetic tests, TypeScript and production build pass. Rendered signed-in generation/profile import/restore remain pending owner authentication. Wider enrollment and pricing remain unlaunched. Keep the source-linked history incomplete until the owner's identified organized archive is accessible and reconciled. The owner explicitly instructed that existing Drive sharing remain unchanged.
