@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "started_on": "2026-12-26",
+  "coverage": "Prospective ledger. Historical entries are not fully attributed or audited.",
+  "contributors": [
+    {"name": "GPT", "status": "active research and maintenance workflow verified", "basis": "Current combined automation and maintenance records reviewed December 26, 2026."},
+    {"name": "Grokbot", "status": "owner-reported contributor", "basis": "Owner confirmation December 26, 2026; individual article authorship not established by that confirmation."},
+    {"name": "Commander from Claude", "status": "unconfirmed", "basis": "Owner identified possible participation December 26, 2026. Do not infer authorship from shared commit names."}
+  ],
+  "reviews": [
+    {
+      "article_id": "lorazepam-pediatric-cerebellar-mutism-brain-tumor-case-2026",
+      "doi": "10.1177/18758894261461379",
+      "underlying_study_key": "nguyen-ppcms-single-child-2024-treatment-course",
+      "original_contributor": "unknown",
+      "reviewer": "GPT",
+      "reviewed_on": "2026-12-26",
+      "primary_source": "https://journals.sagepub.com/doi/full/10.1177/18758894261461379",
+      "access_level": "publisher full text",
+      "checked": ["single pediatric case and postoperative setting", "reported early withdrawal/restart response", "later taper without regression", "limits of mechanism and adult generalization"],
+      "result": "Source review documented. No independent clinical review or patient-specific treatment validation. Existing article data unchanged in this guide publication.",
+      "separate_reviewer": null
+    }
+  ]
+}

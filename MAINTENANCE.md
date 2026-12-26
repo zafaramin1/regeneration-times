@@ -4,6 +4,8 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Current priorities
 
+0. Owner direction, December 26: complete the private family pilot described in PAID-SERVICE.md, then prepare the paid service. Keep care-guide.html accurate. Reconcile selected records and build profile-connected article conversation before describing the full service as live. Public guide publication is not a launch. Existing private source access is blocked by certificate validation; do not disable it. No patient details belong in this repository.
+
 1. Recheck older research against original sources. The November 23, 2026 baseline has 196 summaries and 54 care resources; 41 summaries lack a dedicated `limitation` field and 27 lack `verified_on`. Missing fields do not imply that the narrative has no limitations. Add verification dates only after actually checking the sources. Log the reviewed stable IDs to rotate the work.
 2. Recheck older trial recruitment records and official care contacts. Inspect inclusion and exclusion criteria; distinguish public assessment routes from confirmed acceptance. Do not treat a blocked HTTP request as proof of a dead link.
 3. Verify the first-visit flow on desktop, phone and keyboard: questionnaire, search, open/read, save, care directory and standard inquiry. Improve clarity and accessibility without removing needed features or changing the newspaper design.
@@ -20,6 +22,16 @@ Continue from this backlog and the current README. The existing research task ad
 - Buying services, charging users, contacting people, changing audience/access and launching public medical-document or AI processing require specific owner authorization. Routine implementation decisions do not.
 
 ## Completed work
+
+### December 26, 2026: private companion guide and service standard
+
+- Owner requested a readable explanation, family-first pilot, reusable record-connected article conversation and an affordable, profitable paid version. Added care-guide.html and PAID-SERVICE.md; linked the guide from the journal footer and Files & AI panel.
+- Clearly distinguishes available source/question AI drafting and owner care-desk saving from unfinished medical-record import, profile reconciliation and ongoing conversation. Documents reviewable data import, dated provenance, separate storage/AI choices, family authority, export/deletion, tenant isolation, clinical boundaries and release acceptance.
+- Records contribution attribution without guessing: owner identifies Grokbot; Commander participation remains unconfirmed. New contribution ledger standard includes primary-source access, underlying study/cohort and separate review. Entry volume is not independent evidence.
+- $29 per month is an internal hypothesis with direct-cost scenarios, not approved pricing or checkout. No charging, access changes, record migration or public medical-data processing.
+- A patient-specific review and doctor-letter draft are saved privately outside this public repository. Private companion source restoration failed certificate-chain validation on its Git connection. Did not disable verification; backend/profile/chat changes remain blocked.
+- Validation and publication results are recorded with the delivery. Follow-up: restore supported private source access, reconcile the pilot records with appropriate authority, implement and test multi-turn conversation and continuity, then measure costs before any paid enrollment.
+
 
 ### December 26, 2026: swallowing assessment and glioma rehabilitation evidence
 
