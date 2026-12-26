@@ -21,6 +21,17 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 26, 2026: swallowing assessment and glioma rehabilitation evidence
+
+- Continued the recorded pair: `frankfurt-adult-posterior-fossa-swallowing-fees-cohort-2020` and `foggia-glioma-rehabilitation-interventions-mini-review-2023`. Read original publisher methods, results and limitations; retained source URLs, DOI, dates, IDs and tags. Added dedicated limitations, care questions and December 26 checks.
+- Frankfurt: clarified subgroup follow-up versus independent replication, diet versus instrumental findings, observational design and nonsignificant hospital-stay comparison. Source: https://www.mdpi.com/2072-6694/12/9/2561.
+- Foggia: replaced broad safety/benefit recommendations with evidence limits, noted the cited trial's negative overall quality-of-life result, adult scope and reuse of existing studies. Source: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2023.1137516/full.
+- Research/directory additions were committed separately as b9dd973b1638a84093faf0058f131b5f64a9a550: December 20, 2024 meningioma speech case (journal PDF and date checked) and Boston Children's traumatic brachial plexus route (official program scope, phone and age wording checked). No hand-recovery inference from speech evidence, no trial recruitment claim and nobody contacted.
+- Withheld an uncovered 2016 hand-apraxia case because PubMed and publisher-deposited metadata establish only an August issue date, not an exact publication day. Crossref creation on March 22 is not proof of publication that day. Publisher requests failed; do not classify links as dead. Boston's separate contact subpage returned no usable text; the official main program page explicitly supplied its phone and scope.
+- Checks: valid JSON, required fields and vocabulary for additions, unique IDs (337 articles, 90 resources), no em dashes in additions/revisions, preservation of all unselected records and resources. No scripts or presentation changed; rendered phone/keyboard flows were not rerun. Publishing uses freshly fetched data SHAs, branch head and a non-force lease; live deployment will be checked after commit.
+- Remaining: 23 dedicated limitation gaps and 17 source-check gaps. Next prioritize duplicate-study reconciliation: `brain-tumor-hand-dexterity-connectivity-2026` and `neural-plasticity-somatomotor-connectivity-hand-dexterity-brain-tumor-surgery-2026` appear to describe the same study and need a careful preservation/link review before merging. Continue the older-source rotation, recruitment/contact checks and existing reader/accessibility backlog. No owner decision required.
+
+
 ### December 25, 2026: long-term tremor complications and uncontrolled medication evidence
 
 - Continued the recorded pair: `ucsf-rubral-tremor-levodopa-long-term-complications-2026` and `jmd-thalamic-stroke-holmes-tremor-levodopa-2023`. Added dedicated limitations, care questions and December 25 source checks. Preserved IDs, source links, tags, DOI and original publication/addition dates.

@@ -7690,14 +7690,16 @@
       "approach": "Assessment",
       "stage": "Human study"
     },
-    "quick_read": "Endoscopic testing found swallowing problems in 15 of 26 adults before posterior-fossa tumor surgery. Ten of those 15 reported no swallowing difficulty. Surgery worsened swallowing for some and improved it for others. Returning to eating by mouth did not always mean swallowing tests were normal.",
-    "summary": "Background research: Frankfurt enrolled adults during 2015–2017; independent raters scored swallowing videos blinded to clinical condition. Dysphagia affected 15/26 before surgery and 15/26 afterward; individuals changed, with seven worsening and three developing new problems. Seven postoperative dysphagic patients required temporary nasogastric feeding. Three-month re-evaluation of the severe-at-discharge subgroup found full oral diets restored, but mild swallowing abnormalities persisted. This follow-up was part of the same cohort, not an independent replication. Small numbers, mixed tumor types and surgical approaches limit generalization. There was no randomized rehabilitation comparison or proof that assessment caused recovery.",
-    "why_it_matters": "Adds adult instrumental-assessment evidence alongside pediatric studies, without promising recovery.",
+    "quick_read": "Endoscopic testing found swallowing problems in 15 of 26 adults before posterior-fossa tumor surgery. Ten affected participants reported no difficulty. After surgery, some improved and others worsened; eating by mouth did not always mean normal swallowing tests.",
+    "summary": "The 2015-2017 cohort had 15/26 affected before and after surgery, including three new cases. Seven postoperative dysphagic participants needed temporary tube feeding. Follow-up of those severely affected at discharge found full oral diets at three months despite mild test abnormalities. Independent raters scored videos blinded to clinical condition.",
+    "why_it_matters": "Instrumental assessment and oral intake describe different aspects of swallowing.",
     "evidence_level": "Peer-reviewed prospective observational cohort, 26 adults; blinded video ratings, not a controlled treatment trial.",
     "date_note": "Background research, published September 9, 2020; added December 11, 2026.",
     "relevance_score": 7,
-    "verified_on": "2026-12-11",
-    "plain_meaning": "Adds adult instrumental-assessment evidence alongside pediatric studies, without promising recovery."
+    "verified_on": "2026-12-26",
+    "plain_meaning": "Symptoms alone missed some swallowing difficulties in this small study.",
+    "limitation": "Small, heterogeneous adult cohort; no randomized rehabilitation comparison. Three-month results concern a subgroup of the same cohort, not independent confirmation. No significant overall hospital-stay difference between dysphagic and nondysphagic participants. Findings do not establish pediatric prognosis or that testing caused recovery.",
+    "care_question": "Would swallowing assessment add information beyond reported symptoms?"
   },
   {
     "id": "spinal-metastases-exercise-during-radiotherapy-review-jcm-2026",
@@ -7725,7 +7727,7 @@
   },
   {
     "id": "foggia-glioma-rehabilitation-interventions-mini-review-2023",
-    "title": "Italian review maps rehab for people with glioma: physical and thinking therapies appeared safe and helped function, but best programs are still unclear",
+    "title": "Glioma rehabilitation review maps physical and cognitive approaches, with important evidence gaps",
     "source": "Frontiers in Surgery",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10313351/",
     "doi": "10.3389/fsurg.2023.1137516",
@@ -7738,15 +7740,17 @@
       "approach": "Rehab",
       "stage": "Review"
     },
-    "quick_read": "Rehabilitation doctors at the University of Foggia, whose unit specializes in spasticity and movement disorders, gathered studies of rehab for adults with glioma, a common type of brain tumor. They sorted the programs into physical therapy (including occupational therapy and exercise) and cognitive therapy for thinking and memory. They describe motor problems after brain tumors such as one-sided weakness with spasticity, trouble walking, poor balance and clumsiness. Their conclusion is that rehab appears safe, feasible and well tolerated and can improve function and quality of life, but the best type, amount and length of rehab is not yet known. For people living with nerve damage from a brain tumor, it supports asking for organized PT, OT and cognitive rehab rather than waiting.",
-    "summary": "This mini-review classifies and maps rehabilitation interventions used for the disabling effects of glioma in adults, organized into physical and cognitive therapy, with study details summarized in tables. The authors describe motor deficits after brain tumors, including hemiparesis or hemiplegia with spasticity, gait impairment, ataxia and incoordination, as well as weakness and reduced activity linked to chronic steroid use. Included physical rehabilitation work ranges from inpatient PT and OT programs to a randomized trial of individual home-based exercise in grade II to III glioma. They conclude that rehabilitation, including physical and cognitive therapies, can enhance quality of life and function and is safe, feasible and well tolerated, while noting limited evidence for glioma-specific protocols. They call for studies on the best rehabilitation models, motor and cognitive outcomes, physical activity strategies, long-term effects, and impact on daily life and caregivers, and mention neuromodulation as a proposed future strategy to support recovery.",
-    "why_it_matters": "A practical overview of non-surgical rehab options for brain tumor survivors, written by a spasticity and movement disorders rehab team.",
+    "quick_read": "A 2023 mini-review maps physical and cognitive rehabilitation for adults with glioma. It describes encouraging findings but limited evidence for tumor-specific programs. The studies differ in design, treatment and outcomes, so the review cannot identify a best regimen.",
+    "summary": "Searches ran through November 2022. Physical approaches included occupational therapy and exercise; cognitive approaches addressed thinking skills. The included Hansen 2020 trial had a nonsignificant overall quality-of-life result despite secondary benefits. Mixed-tumor studies discussed separately are not glioma-only evidence.",
+    "why_it_matters": "Helps frame questions about goals, treatment burden and remaining uncertainty.",
     "relevance_reason": "Non-surgical brain tumor rehab overview covering spasticity, ataxia and incoordination; older narrative mini-review.",
     "relevance_score": 7,
-    "evidence_level": "Narrative mini-review of published studies of mixed design; not a meta-analysis.",
+    "evidence_level": "Peer-reviewed adult narrative mini-review of mixed study designs; not a new trial or pooled meta-analysis",
     "date_note": "Background research, published June 16, 2023; added December 12, 2026.",
-    "verified_on": "2026-12-12",
-    "plain_meaning": "A practical overview of non-surgical rehab options for brain tumor survivors, written by a spasticity and movement disorders rehab team."
+    "verified_on": "2026-12-26",
+    "plain_meaning": "A review can organize options without proving that every option works or is safe for everyone.",
+    "limitation": "No new participants or independent confirmation of cited trials, including studies already covered here. Optimal dose, duration and long-term effects remain uncertain. Broad safety language cannot establish individual safety or pediatric benefit.",
+    "care_question": "Which rehabilitation goals and evidence apply to the person's tumor and treatment stage?"
   },
   {
     "id": "ucsf-postoperative-glioma-nrtms-ot-four-cases-2026",
