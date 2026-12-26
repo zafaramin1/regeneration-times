@@ -3385,5 +3385,42 @@
       "https://www.stjude.org/care-treatment/treatment/clinics-services/rehabilitation-services.html",
       "https://www.stjude.org/care-treatment/patient-referrals/refer-a-patient.html"
     ]
+  },
+  {
+    "id": "boston-childrens-traumatic-brachial-plexus-program",
+    "name": "Boston Children's Hospital: Brachial Plexus Program",
+    "kind": "Care program",
+    "location": "Boston, Massachusetts, USA",
+    "age_groups": [
+      "pediatric",
+      "adult"
+    ],
+    "body_areas": [
+      "Peripheral nerve",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Trauma"
+    ],
+    "focus": "Assessment, therapy and reconstructive care for traumatic and birth-related brachial plexus injuries.",
+    "why_relevant": "The program explicitly lists traumatic brachial plexus injury and serves babies, children, adolescents and young adults. Its care includes occupational and physical therapy, nerve surgery and later orthopedic reconstruction. It is a potential route for arm weakness, numbness or paralysis after a confirmed brachial plexus injury.",
+    "url": "https://www.childrenshospital.org/services/brachial-plexus-program",
+    "phone": "617-355-6021",
+    "contacts": [
+      {
+        "name": "Brachial Plexus Program",
+        "phone": "617-355-6021",
+        "role": "Published program appointment/contact number",
+        "source_url": "https://www.childrenshospital.org/services/brachial-plexus-program",
+        "verified_on": "2026-12-26"
+      }
+    ],
+    "search_terms": "Boston Massachusetts pediatric young adult accident traumatic brachial plexus peripheral nerve arm hand weakness numbness paralysis occupational physical therapy",
+    "caution": "Adult refers to young adults; confirm the upper age cutoff, new-patient acceptance, referral, injury timing and availability. An accident alone does not identify the injured nerves. This is not verified brain-tumor, spinal-cord or brain-injury rehabilitation, dystonia care or anatomical limb-loss prosthetic care. Published phone reviewed, not tested; nobody contacted.",
+    "verified_on": "2026-12-26",
+    "source_urls": [
+      "https://www.childrenshospital.org/services/brachial-plexus-program"
+    ]
   }
 ]

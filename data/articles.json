@@ -9503,5 +9503,31 @@
     "relevance_reason": "Brand-new Dec 22 2026 report directly covering VP shunt over-drainage, slit ventricles, Parinaud syndrome (vertical gaze palsy), and non-surgical shunt setting adjustment.",
     "relevance_score": 8,
     "evidence_level": "Peer-reviewed single-patient adult case report"
+  },
+  {
+    "id": "zagreb-meningioma-speech-language-recovery-case-2024",
+    "title": "Speech improved during early therapy after meningioma surgery, one adult case reports",
+    "source": "RAD Croatian Academy of Sciences and Arts, Medical Sciences",
+    "url": "https://hrcak.srce.hr/en/326029",
+    "doi": "10.21857/y6zolb4kxm",
+    "date_published": "2024-12-20",
+    "date_added": "2026-12-26",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "A Croatian case report describes speech difficulties after meningioma surgery that worsened following a postoperative brain bleed. Speech and language improved during daily therapy. Mild difficulty planning speech movements remained at discharge.",
+    "plain_meaning": "Improvement during therapy does not show how much therapy caused the recovery.",
+    "summary": "One adult received 30-minute daily speech-language sessions for ten days, covering comprehension, naming, sentences and speech planning. Assessment no longer identified aphasia as recovery progressed, but mild speech apraxia persisted. The authors acknowledge that the course without therapy is unknown.",
+    "why_it_matters": "Language comprehension and planning speech movements are distinct recovery outcomes.",
+    "evidence_level": "Peer-reviewed adult single-patient case report; uncontrolled, short inpatient follow-up",
+    "limitation": "Cannot separate therapy effects from spontaneous recovery or resolving hemorrhage. No randomized comparison, direct proof of neural rewiring, long-term outcome or pediatric evidence. This is not evidence for hand rehabilitation.",
+    "care_question": "Which speech and language functions need separate assessment and follow-up?",
+    "relevance_score": 68,
+    "verified_on": "2026-12-26",
+    "date_note": "Background research, published December 20, 2024. Original PDF and journal record checked; not new treatment evidence."
   }
 ]
