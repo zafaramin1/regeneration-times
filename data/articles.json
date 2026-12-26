@@ -9392,5 +9392,116 @@
     "relevance_score": 82,
     "verified_on": "2026-12-25",
     "date_note": "Background research, first published online October 12, 2022; February 2023 issue. Added after checking that this case was not already covered."
+  },
+  {
+    "id": "lorazepam-pediatric-cerebellar-mutism-brain-tumor-case-2026",
+    "title": "Daily lorazepam improved movement initiation, ataxia, and speech in a child after brain tumor surgery",
+    "source": "Journal of Pediatric Rehabilitation Medicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13438969/",
+    "doi": "10.1177/18758894261461379",
+    "date_published": "2026-06-16",
+    "date_added": "2026-12-26",
+    "date_note": "Published online June 16, 2026; November 2026 issue.",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Drug",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg"
+    ],
+    "quick_read": "Doctors reported the case of an 11-year-old boy who developed severe speech loss, trouble starting voluntary movements, and poor coordination (ataxia) after surgery to remove a posterior fossa medulloblastoma. Earlier drug trials with bromocriptine, risperidone, and gabapentin helped very little, but a single dose of midazolam given before radiation planning briefly restored speech and movement initiation. When his care team started daily oral lorazepam at 2 mg, his speech, motor function, and therapy participation improved sharply, with his functional independence score jumping 40 points in one week compared with 1 point the week before. Stopping the drug caused symptoms to return right away and restarting it brought the gains back, suggesting that some movement and speech problems after brain tumor injury may involve a treatable imbalance in brain signaling rather than only permanent structural damage.",
+    "plain_meaning": "In one young brain tumor survivor, a calming GABA-enhancing medicine temporarily unlocked movement and speech, pointing to a reversible signaling imbalance rather than only fixed tissue damage. Because this is a single case report and benzodiazepines can cause sedation or cognitive side effects, it is not a proven treatment and requires careful medical supervision.",
+    "summary": "Single-patient case report from a tertiary children's hospital describing an 11-year-old male with post-operative pediatric cerebellar mutism syndrome after gross total resection of a posterior fossa medulloblastoma. After minimal benefit from bromocriptine, risperidone, and gabapentin, intranasal midazolam (5 mg) produced transient resolution of mutism and better movement initiation. Daily lorazepam (2 mg, 0.06 mg/kg) then led to sustained improvements in speech, motor function, and rehabilitation participation, with a 40-unit WeeFIM gain in one week versus a 1-unit gain the prior week. Stopping lorazepam caused immediate regression and reintroduction restored the improvement.",
+    "why_it_matters": "Highlights that some movement-initiation, ataxia, and speech deficits after posterior fossa brain tumors may respond to non-surgical medication targeting cerebellothalamocortical signaling balance alongside rehabilitation.",
+    "relevance_reason": "Non-surgical medication case directly involving a brain tumor, ataxia, movement initiation, speech, and cerebellothalamocortical circuitry.",
+    "relevance_score": 9,
+    "evidence_level": "Peer-reviewed single-patient pediatric case report; no control group"
+  },
+  {
+    "id": "brain-tumor-aphasia-diagnosis-treatment-scoping-review-2026",
+    "title": "Neurology scoping review of 163 studies: standard stroke tests miss most brain-tumor speech problems, and randomized rehab trials are still lacking",
+    "source": "Neurology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42430677/",
+    "doi": "10.1212/wnl.0000000000218279",
+    "date_published": "2026-07-10",
+    "date_added": "2026-12-26",
+    "date_note": "Published online July 10, 2026; August 11, 2026 issue.",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "This scoping review in Neurology screened 4,345 articles across six medical databases and analyzed 163 studies on speech and language problems (aphasia) in people with brain tumors. The authors report that tumor-related aphasia affects roughly 24% of brain tumor patients, yet standard language tests designed for stroke detected it in only 27% of patients compared with 77% picked up by broader neuropsychological testing. Only 11% of published studies focused on treatment and rehabilitation, and the review found zero randomized controlled trials of speech therapy specifically for brain tumor patients. For families and clinicians, the takeaway is that brain-tumor language problems behave differently from stroke and need tumor-specific testing and better-studied non-surgical speech rehabilitation programs.",
+    "plain_meaning": "A brain tumor survivor can have real day-to-day speech and language difficulties that a quick stroke-style screening test misses. Deeper neuropsychological testing can catch these gaps earlier, though stronger clinical trials are still needed to prove which speech therapies work best.",
+    "summary": "Joanna Briggs Institute and PRISMA-ScR scoping review searching PubMed, Embase, Web of Science, PsycINFO, CINAHL, and CENTRAL through June 2025 (4,345 records screened; 163 included). Tumor-related aphasia affects about 24% of brain tumor patients. Stroke-based assessments identified aphasia in 27% of patients compared with 77% identified by neuropsychological batteries. Only 11% of studies addressed treatment and rehabilitation, most were observational or retrospective, and no randomized controlled trials of intensive speech therapy were identified.",
+    "why_it_matters": "Documents a major blind spot in non-surgical brain-tumor care: stroke tests under-detect tumor-related speech problems, and dedicated rehabilitation trials are urgently needed.",
+    "relevance_reason": "Major 2026 Neurology scoping review directly focused on brain tumor speech/language deficits, assessment, and non-surgical rehabilitation gaps.",
+    "relevance_score": 9,
+    "evidence_level": "Peer-reviewed scoping review of 163 studies in Neurology"
+  },
+  {
+    "id": "santa-lucia-cerebellar-tacs-itbs-ataxia-exergaming-nct06420271",
+    "title": "Recruiting Rome trial combines two noninvasive cerebellar brain-stimulation methods with balance exergaming for ataxia",
+    "source": "IRCCS Fondazione Santa Lucia (ClinicalTrials.gov)",
+    "url": "https://clinicaltrials.gov/study/NCT06420271",
+    "date_published": "2024-05-20",
+    "date_added": "2026-12-26",
+    "date_note": "Trial first posted May 20, 2024; started May 1, 2025; last updated February 17, 2026 (Recruiting).",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Any cause",
+      "approach": "Stimulation",
+      "stage": "Recruiting trial"
+    },
+    "related_body_areas": [
+      "Leg"
+    ],
+    "quick_read": "Researchers at IRCCS Fondazione Santa Lucia in Rome are recruiting 30 people ages 8 to 80 with ataxia for a triple-blind randomized crossover trial pairing noninvasive brain stimulation with balance training. Participants receive real or sham cerebellar stimulation that combines mild 5 Hz alternating current (tACS) with patterned magnetic pulses (intermittent theta burst stimulation, or iTBS) over both sides of the cerebellum, followed by 30 minutes of guided balance exercises on a computerized force platform. Everyone tries both the real and sham conditions with a 3-week break in between so researchers can measure whether adding noninvasive cerebellar stimulation improves balance more than exercise alone. Eligibility covers confirmed acquired or inherited cerebellar ataxia without excluding tumor-related damage by diagnosis, though people with a history of seizures or metal implants inside the skull cannot join.",
+    "plain_meaning": "This trial tests whether two gentle, outside-the-skull stimulation methods paired with balance games can help the cerebellum relearn steadier balance. It is still recruiting and has no results yet, so it is not yet known whether the combination improves daily walking or reduces falls.",
+    "summary": "Randomized, triple-blind crossover trial (NCT06420271, estimated enrollment 30) at IRCCS Fondazione Santa Lucia, Rome, Italy, testing bilateral cerebellar 5 Hz tACS (190 seconds) coupled with cerebellar iTBS (600 pulses at 80% active motor threshold) plus 30 minutes of force-platform exergaming balance training versus sham stimulation plus the same exergaming, separated by a 3-week washout.",
+    "why_it_matters": "Tests a completely non-surgical, combined noninvasive stimulation and interactive balance-rehab protocol open to both children and adults with acquired or inherited cerebellar ataxia.",
+    "relevance_reason": "Recruiting non-surgical noninvasive cerebellar stimulation (tACS + iTBS) + balance rehab trial open to acquired cerebellar ataxia.",
+    "relevance_score": 8,
+    "evidence_level": "Recruiting triple-blind randomized crossover trial (NCT06420271); no results yet",
+    "trial_url": "https://clinicaltrials.gov/study/NCT06420271",
+    "trial_status": {
+      "status": "Recruiting",
+      "phase": "Not Applicable (device/rehab intervention)",
+      "location": "IRCCS Fondazione Santa Lucia, Rome, Italy",
+      "key_eligibility": "Ages 8 to 80 with a confirmed clinical and/or neuroimaging diagnosis of ataxia (acquired or inherited; tumor-related cerebellar ataxia is not excluded by diagnosis), stable medications for at least 4 weeks, and sufficient cognitive ability to follow instructions. Excludes history of seizures, intracranial metal implants, cardiac pacemaker, severe general impairment, and pregnancy."
+    }
+  },
+  {
+    "id": "rostral-midbrain-syndrome-vp-shunt-overdrainage-parinaud-2026",
+    "title": "Adjusting shunt settings eased vertical gaze palsy and slit ventricles in a rare low-pressure midbrain syndrome",
+    "source": "Practical Neurology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43020633/",
+    "doi": "10.1136/pn-2026-005439",
+    "date_published": "2026-12-22",
+    "date_added": "2026-12-26",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Eye",
+      "cause": "Surgery",
+      "approach": "Device",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "A December 2026 report in Practical Neurology describes a 54-year-old woman who developed double vision, upward-gaze palsy (Parinaud syndrome), and thinking difficulties 10 years after getting a ventriculoperitoneal (VP) shunt for aqueduct stenosis. Her MRI showed slit-like lateral ventricles and signal changes around the shunt and corpus callosum caused by excess fluid drainage pulling downward on the upper midbrain. Simply reprogramming the shunt settings resolved the slit ventricles and brought partial improvement in her symptoms, though mild visual and cognitive changes remained. For anyone living long-term with a VP shunt who develops new eye-movement or midbrain symptoms, this case underscores checking shunt drainage pressure as a non-surgical first step.",
+    "plain_meaning": "When a brain shunt drains too much fluid, the low pressure can stretch the upper midbrain and trigger double vision, vertical gaze problems, and thinking changes. Reprogramming a programmable shunt can relieve the pressure without new surgery, though recovery may be partial if the nerve tracts were stressed for a while.",
+    "summary": "Single-patient case report of global rostral midbrain syndrome (GRMS) in a 54-year-old woman presenting with subacute diplopia, Parinaud syndrome, and cognitive impairment 10 years after VP shunting for aqueduct stenosis. Brain MRI showed slit-like lateral ventricles and T2 hyperintensities around the shunt catheter and corpus callosum. Adjusting the shunt settings resolved the slit ventricles and led to partial symptomatic improvement, with persistent callosal MRI changes and mild ongoing visual and cognitive impairment.",
+    "why_it_matters": "Shows that late-onset dorsal midbrain eye-movement problems and slit ventricles in VP-shunted patients can be driven by over-drainage and may partially improve with non-surgical shunt reprogramming.",
+    "relevance_reason": "Brand-new Dec 22 2026 report directly covering VP shunt over-drainage, slit ventricles, Parinaud syndrome (vertical gaze palsy), and non-surgical shunt setting adjustment.",
+    "relevance_score": 8,
+    "evidence_level": "Peer-reviewed single-patient adult case report"
   }
 ]
