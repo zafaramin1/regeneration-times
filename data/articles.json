@@ -9533,5 +9533,59 @@
     "relevance_score": 68,
     "verified_on": "2026-12-26",
     "date_note": "Background research, published December 20, 2024. Original PDF and journal record checked; not new treatment evidence."
+  },
+  {
+    "id": "pilocytic-astrocytoma-posterior-fossa-childhood-motor-performance-2021",
+    "title": "Years after childhood pilocytic astrocytoma treatment, hand dexterity and balance still lagged in a 20-person follow-up",
+    "source": "Cancer Reports (Wiley)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9351656/",
+    "doi": "10.1002/cnr2.1548",
+    "date_published": "2021-10-12",
+    "date_added": "2026-12-27",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Hand",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "quick_read": "This study tested movement skills in 8 children and 12 adults who had been treated in childhood for pilocytic astrocytoma, a slow-growing brain tumor, at the back of the brain. Most overall motor test results were within normal limits, but hand dexterity was clearly below average and balance while moving was worse than in comparison groups. Ten of the patients said they had motor difficulties, mostly in the arms and hands. For people living with nerve damage after this kind of tumor, it suggests that hand skill and balance deserve long-term checking and targeted training even when strength and walking look normal.",
+    "plain_meaning": "Normal strength and walking tests can hide lasting, specific problems with fine hand control and balance. These are the skills that ongoing therapy and training aim at, although this study did not test any treatment.",
+    "summary": "Descriptive single-centre study of 20 people treated as children for posterior fossa pilocytic astrocytoma, mainly with surgery. Tests included the Bruininks-Oseretsky Test of Motor Proficiency (BOT-2), mini-BESTest for dynamic balance, physiological cost index, six-minute walk, hand grip strength and the Assessment of Motor and Process Skills (AMPS). Manual dexterity was significantly below the mean (p = .008) and dynamic balance was significantly lower than controls (p = .036), while walking measures and grip strength were within normal limits. Patients over 16 scored significantly below norms for motor activities of daily living, and 30% of all patients scored below the cut-off for motor skill difficulties.",
+    "why_it_matters": "Points to manual dexterity, balance and everyday motor skills as the areas to screen and train after a childhood low-grade brain tumor.",
+    "evidence_level": "Peer-reviewed descriptive single-centre study, 20 participants; no treatment tested",
+    "limitation": "Small sample and posterior fossa tumors only, not thalamic or midbrain tumors. No intervention, no comparison of therapies and no tracking over time, so it cannot say which therapy helps.",
+    "care_question": "Have hand dexterity, balance and daily motor skills been formally tested, not just strength and walking?",
+    "relevance_reason": "Long-term motor survivorship after childhood pilocytic astrocytoma; hand dexterity and balance focus; back-catalog",
+    "relevance_score": 8,
+    "verified_on": "2026-12-27",
+    "date_note": "Back-catalog: published online October 12, 2021 (journal issue dated 2022). Full text checked on PubMed Central."
+  },
+  {
+    "id": "posterior-fossa-syndrome-review-childs-nerv-syst-2026",
+    "title": "2026 review of posterior fossa syndrome: damage to a cerebellum-to-thalamus pathway drives mutism and coordination problems after childhood tumor surgery",
+    "source": "Child's Nervous System",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740015/",
+    "doi": "10.1007/s00381-026-07512-5",
+    "date_published": "2026-11-05",
+    "date_added": "2026-12-27",
+    "category": "Reviews & Explainers",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "quick_read": "Posterior fossa syndrome is a complication that can follow surgery for tumors at the back of the brain in children, most often medulloblastoma. After a delay, children may lose speech for a time and have strong emotional swings along with coordination, movement and thinking problems. This review explains that brain scans consistently link it to damage of a wiring pathway that carries signals out of the cerebellum toward the thalamus and the brain surface. Medicines tried so far, including zolpidem and SSRI antidepressants, have shown limited benefit, and although nearly everyone improves over time, lasting thinking and movement problems can remain disabling.",
+    "plain_meaning": "The coordination and speech problems come from injury to one specific connection pathway rather than general brain damage. Most children get better with time, but many still need long-term support for movement and thinking.",
+    "summary": "Narrative review by neurosurgeons including the Great Ormond Street Hospital team. Diffusion MRI and tractography implicate damage to the proximal efferent cerebellar pathway, the dentato-rubro-thalamo-cortical tract in the superior cerebellar peduncle. Recent prospective multicenter data show similar risks with the telovelar and transvermian surgical approaches, shifting focus to careful technique around the fourth ventricle. Validated scoring tools such as the Posterior Fossa Syndrome Questionnaire and imaging-based risk models are entering practice. Zolpidem and selective serotonin reuptake inhibitors have shown limited efficacy for acute symptoms, and long-term neurocognitive and motor effects remain highly disabling.",
+    "why_it_matters": "Explains the pathway injury behind lasting coordination problems after childhood tumor surgery and notes that no drug yet reliably reverses it.",
+    "evidence_level": "Peer-reviewed narrative review",
+    "limitation": "Focuses mostly on understanding, predicting and preventing the syndrome during surgery. It does not test rehabilitation or noninvasive treatments, and it centers on children after posterior fossa surgery.",
+    "care_question": "Which long-term movement, speech and thinking supports are planned after the early recovery period?",
+    "relevance_reason": "Tumor-related cerebellar outflow pathway injury and motor sequelae; notes limited drug options",
+    "relevance_score": 7,
+    "verified_on": "2026-12-27",
+    "date_note": "Published November 5, 2026."
   }
 ]
