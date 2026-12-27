@@ -3422,5 +3422,43 @@
     "source_urls": [
       "https://www.childrenshospital.org/services/brachial-plexus-program"
     ]
+  },
+  {
+    "id": "texas-childrens-traumatic-brachial-plexus-clinic",
+    "name": "Texas Children's Hospital: Brachial Plexus Clinic",
+    "kind": "Care program",
+    "location": "Houston, Texas, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Peripheral nerve",
+      "Arm",
+      "Hand"
+    ],
+    "causes": [
+      "Trauma"
+    ],
+    "focus": "Pediatric assessment and multidisciplinary care for traumatic and birth-related brachial plexus injury.",
+    "why_relevant": "The clinic explicitly covers traumatic injury and arm/hand weakness, sensory loss and impaired function. Its team includes occupational therapy, rehabilitation medicine and surgical specialties. The published clinic coordinator's interests include traumatic brachial plexus and peripheral nerve injuries.",
+    "url": "https://www.texaschildrens.org/departments/brachial-plexus-clinic",
+    "phone": "832-822-6378",
+    "contacts": [
+      {
+        "name": "James H. Northcutt, OTR, MOT, CHT",
+        "phone": "832-822-6378",
+        "role": "Published Brachial Plexus Clinic coordinator and certified hand therapist",
+        "source_url": "https://www.texaschildrens.org/find-a-provider/james-h-northcutt-otr-mot-cht",
+        "verified_on": "2026-12-27"
+      }
+    ],
+    "search_terms": "Houston Texas pediatric child accident traumatic brachial plexus peripheral nerve arm hand paralysis weakness sensory loss occupational hand therapy",
+    "caution": "Infants and children are explicit; confirm upper age cutoff, injury timing, referral, individual acceptance and availability. The official provider route uses an online referral or Texas Children's Link. An accident does not establish injury location. This is not verified brain-tumor or spinal-cord rehabilitation, anatomical limb-loss prosthetic care or dystonia treatment. Phone reviewed, not tested; nobody contacted.",
+    "verified_on": "2026-12-27",
+    "source_urls": [
+      "https://www.texaschildrens.org/departments/brachial-plexus-clinic",
+      "https://www.texaschildrens.org/find-a-provider/james-h-northcutt-otr-mot-cht",
+      "https://www.texaschildrens.org/health-professionals/refer-patient/brachial-plexus-clinic"
+    ]
   }
 ]

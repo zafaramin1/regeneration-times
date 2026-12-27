@@ -9587,5 +9587,31 @@
     "relevance_score": 7,
     "verified_on": "2026-12-27",
     "date_note": "Published November 5, 2026."
+  },
+  {
+    "id": "utah-glioblastoma-conversation-tele-rehabilitation-case-2020",
+    "title": "Conversation therapy after glioblastoma: one adult improved during clinic and video sessions",
+    "source": "Frontiers in Neurology",
+    "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2020.583452/full",
+    "doi": "10.3389/fneur.2020.583452",
+    "date_published": "2020-11-19",
+    "date_added": "2026-12-27",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "One adult with persistent communication difficulties six years after glioblastoma treatment completed conversation therapy. Clinic and home-video sessions alternated over eight weeks. Several speech, memory and self-rated communication measures improved, but performance varied across conversation partners.",
+    "plain_meaning": "Practicing real conversations may address difficulties missed by isolated word tests.",
+    "summary": "Four 45-minute sessions per week combined word retrieval, sentence work and conversation. The study's main outcome was meaningful speech during conversation; one partner's probe effect was negative. Clinic and video phases involved the same participant, not independent confirmation.",
+    "why_it_matters": "Adds preliminary evidence about ongoing communication rehabilitation and remote delivery.",
+    "evidence_level": "Peer-reviewed single-adult case report with alternating treatment blocks; no randomized parallel control",
+    "limitation": "Single case, missing conversation probes and treatment-order effects limit attribution. Does not establish video/clinic equivalence, general safety, pediatric benefit or hand recovery. No long-term treatment comparison.",
+    "care_question": "Could assessment include everyday conversation as well as word tests?",
+    "relevance_score": 65,
+    "verified_on": "2026-12-27",
+    "date_note": "Background research, published November 19, 2020. Distinct from the meningioma case added December 26."
   }
 ]
