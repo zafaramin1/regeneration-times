@@ -655,15 +655,17 @@
     "quick_read": "A small study followed hand coordination and brain scans before and after surgery in 16 people with brain lesions. Better and worse dexterity recovery were associated with different patterns of communication between brain networks. This concerns skilled hand use, not just shaking or muscle strength. It suggests research targets, rather than a proven new treatment.",
     "summary": "Researchers used the nine-hole peg test and resting-state MRI. Changes in connections within and between movement and attention networks differed between recovery groups.",
     "why_it_matters": "Useful for understanding why fine hand control can remain difficult even when strength is relatively preserved.",
-    "evidence_level": "Observational cohort, 16 participants",
-    "limitation": "Association cannot establish cause or show that changing these connections improves recovery.",
+    "evidence_level": "Peer-reviewed observational cohort; 16 adults with paired assessments; duplicate site coverage of one study, no treatment tested",
+    "limitation": "Same 16-person cohort as the other hand-network summary on this site, not independent confirmation. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual's prognosis.",
     "care_question": "Could we measure my dexterity separately from strength and set specific occupational-therapy goals?",
     "relevance_score": 10,
-    "verified_on": "2026-10-23",
+    "verified_on": "2026-12-27",
     "related_body_areas": [
       "Brain"
     ],
-    "plain_meaning": "A hand may be fairly strong but still struggle with accurate finger movements. Studying the brain's connections could help explain that difference, without yet providing a treatment or predicting an individual's recovery."
+    "plain_meaning": "A hand may be fairly strong but still struggle with accurate finger movements. Studying the brain's connections could help explain that difference, without yet providing a treatment or predicting an individual's recovery.",
+    "doi": "10.1155/np/3255120",
+    "date_note": "Published online September 21, 2026. This and the other hand-network summary cover the same study, DOI 10.1155/np/3255120; they are not independent evidence."
   },
   {
     "id": "brain-tumor-early-ntms-sma-cohort-2026",
@@ -3665,7 +3667,7 @@
   },
   {
     "id": "neural-plasticity-somatomotor-connectivity-hand-dexterity-brain-tumor-surgery-2026",
-    "title": "Brain-network connections differed between better and worse hand recovery after brain tumor surgery, small study finds",
+    "title": "Same-study coverage: brain-network connections and hand recovery after tumor surgery",
     "source": "Neural Plasticity (Wiley, open access via PubMed Central)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13594770/",
     "date_published": "2026-09-21",
@@ -3683,14 +3685,15 @@
     "quick_read": "Researchers scanned the brains of 16 people before and after surgery to remove a brain tumor and timed them on a hand dexterity test, the nine-hole peg test. They compared those whose hand got better with those whose hand got worse. Patients who recovered worse had weaker links between their hand-movement brain area and the rest of the brain, including the opposite side. Patients who recovered better had stronger links to certain movement and attention networks. The authors say these links could become targets for brain stimulation therapy, but this study did not test any treatment.",
     "summary": "Resting-state functional MRI and nine-hole peg test times were collected before and after resection in 16 patients with contrast-enhancing brain lesions (12 glioblastomas, 2 metastases, 2 radionecrosis). Patients were grouped retrospectively as better or worse recovery. Worse recovery was linked to reduced connectivity from the ipsilesional dorsomedial somatomotor network (SMN A) to the rest of the brain and to the opposite-side SMN A. Better recovery was linked to higher connectivity before surgery to the ventrolateral SMN B and, after surgery, to the opposite-side dorsal attention network B. The authors conclude these networks suggest promising neuromodulation targets for postoperative therapies aiming to improve hand dexterity.",
     "why_it_matters": "Understanding which brain connections go along with hand recovery could eventually help doctors choose where to aim stimulation or rehabilitation after tumor surgery.",
-    "evidence_level": "Retrospective cohort, 16 adults; connectivity imaging; no treatment tested",
+    "evidence_level": "Peer-reviewed observational cohort; 16 adults with paired assessments; duplicate site coverage of one study, no treatment tested",
     "relevance_score": 8,
     "relevance_reason": "Brain tumor hand recovery and neuroplasticity, with a stimulation-target angle; small and mostly high-grade tumors.",
-    "limitation": "Very small sample, mostly glioblastoma and other lesions rather than slow-growing tumors, and patients were grouped after the fact. It shows association only and does not show that changing these connections restores hand function.",
-    "care_question": "After tumor surgery, could hand dexterity testing and brain stimulation research programs be relevant to my situation?",
-    "date_note": "Published September 21, 2026.",
-    "verified_on": "2026-11-09",
-    "plain_meaning": "Understanding which brain connections go along with hand recovery could eventually help doctors choose where to aim stimulation or rehabilitation after tumor surgery."
+    "limitation": "Same 16-person cohort as the other hand-network summary on this site, not independent confirmation. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual's prognosis.",
+    "care_question": "Could assessment separate hand dexterity from strength without implying a treatment benefit?",
+    "date_note": "Published online September 21, 2026. This and the other hand-network summary cover the same study, DOI 10.1155/np/3255120; they are not independent evidence.",
+    "verified_on": "2026-12-27",
+    "plain_meaning": "Understanding which brain connections go along with hand recovery could eventually help doctors choose where to aim stimulation or rehabilitation after tumor surgery.",
+    "doi": "10.1155/np/3255120"
   },
   {
     "id": "frontiers-neurol-dexamethasone-brain-tumor-audit-2025",

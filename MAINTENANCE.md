@@ -23,6 +23,15 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 27, 2026: identify duplicate hand-network cohort coverage
+
+- Continued the recorded duplicate review of `brain-tumor-hand-dexterity-connectivity-2026` and `neural-plasticity-somatomotor-connectivity-hand-dexterity-brain-tumor-surgery-2026`. DOI 10.1155/np/3255120, PubMed 42768832 and PMC13594770 identify one underlying cohort, not independent confirmation. Read NIH BioC primary text and publisher-deposited Crossref metadata; online date September 21, 2026 confirmed. Direct PMC browser access challenged; not a dead-source finding.
+- Added the verified DOI and explicit same-study statements to both records, labeled the later headline as same-study coverage and clarified evidence limits. Retained both stable IDs, source URLs, addition/publication dates and every other record so saved reading and existing links remain usable. This is an editorial reconciliation increment: two records remain in counts; automatic display/count consolidation is still pending and must preserve deep links and saved IDs.
+- Research/directory published separately in 757659a1674cc3397cc5b5df8bd05b0703af8f49: an uncovered November 19, 2020 glioblastoma communication-therapy case and Texas Children's Brachial Plexus Clinic. Original paper methods/outcomes/limitations and official clinic, coordinator phone, pediatric scope and referral route checked. No hand benefit inferred from speech therapy, individual acceptance promised or provider contacted.
+- Validation: JSON parses, 340 unique article IDs and 91 unique resource IDs, required fields for additions, allowed tags, no em dashes in new/revised fields, exact preservation of unselected article objects and all resources. No scripts/presentation changed; rendered mobile, keyboard and saved-link flows were not rerun. Publication uses refreshed data SHAs and branch-head lease; check deployment and live data after commit.
+- Next: implement tested single-study display/count handling while preserving both IDs, then continue older-source/recruitment/contact checks. The owner-only family-pilot walkthrough remains a separate signed-in task in this log; this public editorial change does not establish its completion or public readiness. No new owner decision needed for this increment.
+
+
 ### December 26, 2026: owner-only profile conversation pilot
 
 - Owner explicitly requested launch for one family only, with later separate use by a friend. Preserved the private companion's existing owner-only audience; no invitations, public patient enrollment, subscriptions or charges.
