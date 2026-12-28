@@ -223,3 +223,9 @@ Candle integration is assigned to Commander in the shared channel: a real, respo
 ## Private companion service standard, December 26, 2026
 
 `care-guide.html` is the readable guide to the planned private subscription and the tools available now. `PAID-SERVICE.md` is the implementation, privacy, contribution and commercial acceptance standard. Read both before work on profiles, document import or article conversation. The full record-connected service is not live. Keep patient data outside this public repository. `data/contributions.json` starts the prospective contributor/source-review ledger; do not invent historical attribution. The owner identifies Grokbot as a contributor; Commander participation is unconfirmed. Do not infer authorship from the shared Git identity. The internal $29 hypothesis is not approved pricing or permission to charge.
+
+## Verified duplicate coverage, December 28, 2026
+
+An optional `duplicate_of` names the retained story ID for a confirmed duplicate analysis. Use it only after checking the underlying paper. Both records must have the same verified DOI; the target must exist and must not itself be a duplicate. Invalid, missing, cyclic or mismatched links remain visible. Different analyses of overlapping cohorts remain separate stories.
+
+The reader counts and displays the retained story once. Old article and inquiry links, restored reading IDs and device-saved IDs resolve to it. Saved reading is consolidated in memory at load; storage is written only through the existing explicit save/restore actions. Source records and stable IDs remain in the JSON.

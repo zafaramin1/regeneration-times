@@ -3,6 +3,28 @@
 
   var TRIALS = "Clinical Trials & Experimental Opportunities";
   var articles = [];
+  var articleAliases = Object.create(null);
+  function resolveArticleId(id) { return articleAliases[id] || id; }
+  function findArticle(id) {
+    id = resolveArticleId(id);
+    return articles.find(function (article) { return article.id === id; });
+  }
+  function uniqueReadingIds(ids) {
+    return ids.map(resolveArticleId).filter(function (id, index, list) { return list.indexOf(id) === index; });
+  }
+  function consolidateArticles(data) {
+    articleAliases = Object.create(null);
+    data.forEach(function (article) {
+      var target = data.find(function (item) { return item.id === article.duplicate_of; });
+      // Only explicit, one-hop editorial links with matching study identifiers qualify.
+      if (target && target.id !== article.id && !target.duplicate_of && article.doi &&
+          String(article.doi).toLowerCase() === String(target.doi || "").toLowerCase()) {
+        articleAliases[article.id] = target.id;
+      }
+    });
+    savedIds = uniqueReadingIds(savedIds);
+    return data.filter(function (article) { return !articleAliases[article.id]; });
+  }
   var articlesReady = false;
   var careResources = [];
   var careResourcesLoaded = false;
@@ -521,7 +543,7 @@
 
   // Reopen the exact public source from a private email record.
   window.addEventListener("rt-open-inquiry-source", function (event) {
-    var selected = event.detail, story = articles.find(function (a) { return a.id === selected.storyId; });
+    var selected = event.detail, story = findArticle(selected.storyId);
     if (story) {
       filters = emptyFilters(); publicationWindow = "all"; humanOnly = false; savedOnly = false;
       query = story.title; searchInput.value = query; openEntries = {}; writeHash(); render();
@@ -879,7 +901,7 @@
   window.addEventListener("rt-care-reading-request",publishDeskReading);
   window.addEventListener("rt-care-restore-reading",function (event) {
     if (!articlesReady || !Array.isArray(event.detail)) { return; }
-    event.detail.forEach(function (id) { if (articles.some(function (a) { return a.id === id; }) && savedIds.indexOf(id) === -1) { savedIds.push(id); } });
+    event.detail.forEach(function (id) { id = resolveArticleId(id); if (findArticle(id) && savedIds.indexOf(id) === -1) { savedIds.push(id); } });
     try { localStorage.setItem("rt-saved-stories", JSON.stringify(savedIds)); } catch (e) { announce("Imported reading is available for this visit only; browser storage is unavailable."); }
     render();
   });
@@ -1047,7 +1069,7 @@
     var id = new URLSearchParams(window.location.search).get("inquiry");
     if (!id) return;
     requestedInquiryOpened = true;
-    var story = articles.find(function (item) { return item.id === id; });
+    var story = findArticle(id);
     if (!story) { announce("That inquiry link does not match a story. Choose Prepare an inquiry on a listed story."); return; }
     var resource = careResources.find(function (item) { return item.url.replace(/\/$/, "") === (story.trial_url || story.url).replace(/\/$/, ""); });
     window.dispatchEvent(new CustomEvent("rt-prepare-inquiry", {detail:{story:story,resource:resource || null}}));
@@ -1088,7 +1110,7 @@
       if (!Array.isArray(data)) {
         throw new Error("Story file is not a list.");
       }
-      articles = data; articlesReady = true;
+      articles = consolidateArticles(data); articlesReady = true;
       readHash();
       render();
       openRequestedInquiry(); openRequestedArticle();

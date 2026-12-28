@@ -656,7 +656,7 @@
     "summary": "Researchers used the nine-hole peg test and resting-state MRI. Changes in connections within and between movement and attention networks differed between recovery groups.",
     "why_it_matters": "Useful for understanding why fine hand control can remain difficult even when strength is relatively preserved.",
     "evidence_level": "Peer-reviewed observational cohort; 16 adults with paired assessments; duplicate site coverage of one study, no treatment tested",
-    "limitation": "Same 16-person cohort as the other hand-network summary on this site, not independent confirmation. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual's prognosis.",
+    "limitation": "One 16-person cohort, not independent confirmation across the two catalog records. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual prognosis.",
     "care_question": "Could we measure my dexterity separately from strength and set specific occupational-therapy goals?",
     "relevance_score": 10,
     "verified_on": "2026-12-27",
@@ -665,7 +665,7 @@
     ],
     "plain_meaning": "A hand may be fairly strong but still struggle with accurate finger movements. Studying the brain's connections could help explain that difference, without yet providing a treatment or predicting an individual's recovery.",
     "doi": "10.1155/np/3255120",
-    "date_note": "Published online September 21, 2026. This and the other hand-network summary cover the same study, DOI 10.1155/np/3255120; they are not independent evidence."
+    "date_note": "Published online September 21, 2026. Two catalog records cover this same study; the reader shows one story while retaining both original links."
   },
   {
     "id": "brain-tumor-early-ntms-sma-cohort-2026",
@@ -3688,12 +3688,13 @@
     "evidence_level": "Peer-reviewed observational cohort; 16 adults with paired assessments; duplicate site coverage of one study, no treatment tested",
     "relevance_score": 8,
     "relevance_reason": "Brain tumor hand recovery and neuroplasticity, with a stimulation-target angle; small and mostly high-grade tumors.",
-    "limitation": "Same 16-person cohort as the other hand-network summary on this site, not independent confirmation. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual's prognosis.",
+    "limitation": "One 16-person cohort, not independent confirmation across the two catalog records. Attrition, mixed lesions and retrospective recovery grouping limit generalization. Associations do not establish cause, stimulation benefit or an individual prognosis.",
     "care_question": "Could assessment separate hand dexterity from strength without implying a treatment benefit?",
-    "date_note": "Published online September 21, 2026. This and the other hand-network summary cover the same study, DOI 10.1155/np/3255120; they are not independent evidence.",
+    "date_note": "Published online September 21, 2026. Two catalog records cover this same study; the reader shows one story while retaining both original links.",
     "verified_on": "2026-12-27",
     "plain_meaning": "Understanding which brain connections go along with hand recovery could eventually help doctors choose where to aim stimulation or rehabilitation after tumor surgery.",
-    "doi": "10.1155/np/3255120"
+    "doi": "10.1155/np/3255120",
+    "duplicate_of": "brain-tumor-hand-dexterity-connectivity-2026"
   },
   {
     "id": "frontiers-neurol-dexamethasone-brain-tumor-audit-2025",

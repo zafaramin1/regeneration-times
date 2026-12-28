@@ -23,6 +23,17 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 28, 2026: one reader story for confirmed duplicate analysis
+
+- Completed the recorded display/count consolidation for the two DOI 10.1155/np/3255120 entries verified yesterday. Added explicit `duplicate_of` metadata; retained every record, stable ID and original source URL. README documents that different analyses and uncertain cohort overlap must not be consolidated.
+- The app resolves old article/inquiry links, email-source reopening, restored backup IDs and saved reading to the retained entry. Counts, filters and search use the consolidated list. Saved IDs normalize in memory at load; existing storage is not silently rewritten. Only explicit one-hop links with matching verified DOIs qualify; missing targets, mismatches and cycles remain visible.
+- Research/directory separately committed as 936e52f54529cb8c0433d9d51c12dab3889c5d5d: 2025 hand dexterity rest/task imaging study and Cincinnati Children's Outpatient Neurorehabilitation Team. Verified publisher-indexed primary methods/results/limitations and Crossref online date (November 17, 2025), official program scope, age wording, contacts and provider-referral requirement. The new imaging analysis is distinct, but exact participant overlap with the same team's 2026 longitudinal paper remains unresolved and is disclosed; do not count it as independent validation.
+- Access: PMC browser challenged, NIH BioC returned 429, Europe PMC timed out and direct 2025 publisher fetch failed. Indexed publisher full-text passages supplied bounded evidence. No source classified as dead. No providers contacted or private records processed.
+- Validation: app.js syntax passed; full-app DOM integration tested single-story search/counts, both article links and inquiry links, legacy saved IDs, removal, backup restore, reading/closing, email-source reopening and fail-open invalid metadata. Confirmed publication code/index/README bytes match tested files; 344 unique catalog records and 92 unique resources before display consolidation. Only selected duplicate records changed in this maintenance commit. Asset version bumped; layout/style preserved.
+- Connected browser tool unavailable; a cloud-browser live check will follow deployment. DOM integration does not establish a rendered mobile or screen-reader-audio check. Publication uses refreshed data and presentation SHAs plus branch-head lease.
+- Next: check other confirmed duplicate analyses in a small batch, preserve distinct analyses of overlapping cohorts, then continue rotating evidence/recruitment/contact checks. The signed-in family-pilot walkthrough remains separate and unverified here. No owner decision required.
+
+
 ### December 27, 2026: identify duplicate hand-network cohort coverage
 
 - Continued the recorded duplicate review of `brain-tumor-hand-dexterity-connectivity-2026` and `neural-plasticity-somatomotor-connectivity-hand-dexterity-brain-tumor-surgery-2026`. DOI 10.1155/np/3255120, PubMed 42768832 and PMC13594770 identify one underlying cohort, not independent confirmation. Read NIH BioC primary text and publisher-deposited Crossref metadata; online date September 21, 2026 confirmed. Direct PMC browser access challenged; not a dead-source finding.
