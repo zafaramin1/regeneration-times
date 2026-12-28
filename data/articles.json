@@ -9616,5 +9616,97 @@
     "relevance_score": 65,
     "verified_on": "2026-12-27",
     "date_note": "Background research, published November 19, 2020. Distinct from the meningioma case added December 26."
+  },
+  {
+    "id": "amsterdam-feelfit-hiit-primary-brain-tumor-trial",
+    "title": "Recruiting Amsterdam trial tests 12 weeks of interval exercise for adults with stable primary brain tumors",
+    "source": "ClinicalTrials.gov (Amsterdam UMC)",
+    "url": "https://clinicaltrials.gov/study/NCT06282562",
+    "trial_url": "https://onderzoekmetmensen.nl/en/trial/56527",
+    "date_published": "2024-01-01",
+    "date_added": "2026-12-28",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Recruiting trial"
+    },
+    "quick_read": "FeelFit is a randomized trial at Amsterdam UMC for adults with a primary brain tumor who feel their physical fitness has dropped. People in the exercise group do high-intensity interval training, short bursts of hard effort with rest in between, twice a week for 12 weeks, while a comparison group waits and receives activity advice. The main question is whether people rate their own fitness higher afterward, and the team also measures oxygen uptake, muscle strength and thinking skills. It does not use surgery or drugs, and it could show whether structured hard exercise is a realistic option during stable disease.",
+    "plain_meaning": "If it works, a supervised exercise plan could become a standard way to rebuild stamina and strength after brain tumor treatment.",
+    "summary": "Randomized controlled trial of HIIT versus a waiting-list control in adults with primary brain tumors during stable disease. Primary outcome: self-reported physical fitness (International Fitness Scale). Secondary: VO2max on a cardiopulmonary exercise test. Exploratory: muscle strength, optional MRI and MEG, neuropsychological tests, questionnaires and focus groups. Part of the Amsterdam GRIP survivorship program.",
+    "why_it_matters": "One of few randomized exercise trials built specifically for brain tumor survivors rather than general cancer groups.",
+    "relevance_reason": "Non-surgical, tumor-specific, recruiting rehab trial; fitness rather than hand or tremor focus.",
+    "relevance_score": 78,
+    "evidence_level": "Randomized controlled trial protocol (registry); no results yet",
+    "trial_status": {
+      "status": "Recruiting (ClinicalTrials.gov and Dutch registry listings; availability unconfirmed)",
+      "phase": "Not applicable (exercise study)",
+      "location": "Amsterdam UMC, location VUmc, Amsterdam, Netherlands",
+      "key_eligibility": "Adults 18 and older with a primary brain tumor, stable disease, no cancer treatment for at least two months, reduced self-reported fitness, Karnofsky score 70 or higher, and able to speak, read and write Dutch. Tumor-related damage is allowed. Exclusions include a HIIT program in the past month and medical reasons not to exercise. Ask the team how the full criteria apply."
+    },
+    "limitation": "No results yet. Dutch-language requirement limits who can join. Main outcome is self-rated fitness, not hand control or tremor.",
+    "care_question": "Is a supervised interval exercise plan safe and suitable at my current stage?",
+    "verified_on": "2026-12-28",
+    "date_note": "Registry listing; study start January 2024, still listed as recruiting."
+  },
+  {
+    "id": "move-medulloblastoma-online-video-exercise-trial",
+    "title": "New international trial will test remote video exercise sessions for children after medulloblastoma treatment",
+    "source": "ClinicalTrials.gov (Vastra Gotaland Region)",
+    "url": "https://clinicaltrials.gov/study/NCT08002813",
+    "trial_url": "https://clinicaltrials.gov/study/NCT08002813",
+    "date_published": "2026-12-18",
+    "date_added": "2026-12-28",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "MOVE is a newly registered randomized trial for children and teens aged 3 to 18 who recently finished treatment for medulloblastoma, a cancerous brain tumor. Participants do 12 weeks of remotely supervised video exercise, three sessions of about 30 minutes a week mixing aerobic and strength work, followed by 12 weeks of support to stay active. A comparison group gets standard rehabilitation first and the same program after a 24 week delay. The team will measure quality of life, physical activity, muscle fitness and motor function, which could show whether home-based exercise helps young survivors recover.",
+    "plain_meaning": "Exercise delivered by video at home could make rehab easier to reach for families far from specialist centers.",
+    "summary": "Pragmatic international multicenter RCT, planned 150 participants, comparing immediate MOVE intervention with a 24-week delayed start. Primary outcome: health-related quality of life (PedsQL 4.0) at 24 weeks. Secondary: physical activity, muscular fitness, motor function, fatigue, epigenetic age acceleration and health economics. Program is adapted to each child's abilities and treatment limits; long-term follow-up through SIOP-MB6 and SIOP-HRMB trials.",
+    "why_it_matters": "A large randomized exercise trial is something the registry notes is missing for this group.",
+    "relevance_reason": "Non-surgical tumor-specific rehab trial with motor outcomes, but pediatric and medulloblastoma only.",
+    "relevance_score": 66,
+    "evidence_level": "Randomized controlled trial registration; not yet recruiting",
+    "trial_status": {
+      "status": "Not yet recruiting (planned start January 2027)",
+      "phase": "Not applicable (exercise study)",
+      "location": "International multicenter; sites not yet listed. Sponsor: Vastra Gotaland Region, Sweden",
+      "key_eligibility": "Ages 3 to 18 with primary medulloblastoma treated with surgery, craniospinal radiotherapy and chemotherapy, 6 to 48 weeks after finishing therapy, with no progression on first post-treatment imaging. Tumor-related damage is allowed; adults and other tumor types are not eligible. Ask the team how the full criteria apply."
+    },
+    "limitation": "Not open yet, no results. Limited to recently treated children with medulloblastoma.",
+    "care_question": "Are there remote exercise programs we could join while waiting for trials like this?",
+    "verified_on": "2026-12-28"
+  },
+  {
+    "id": "cerebellar-ctbs-hod-tremor-pontine-hemorrhage-case",
+    "title": "Cerebellar magnetic stimulation did not ease a stubborn lesional tremor after a brainstem bleed, one case report",
+    "source": "Physiotherapy Theory and Practice",
+    "url": "https://europepmc.org/article/med/40654320",
+    "doi": "10.1080/09593985.2025.2532571",
+    "date_published": "2025-07-14",
+    "date_added": "2026-12-28",
+    "category": "Devices & Stimulation",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Stroke",
+      "approach": "Stimulation",
+      "stage": "Human study"
+    },
+    "quick_read": "A 50-year-old man developed a slow, one-sided intention tremor and poor coordination after a bleed in the pons, part of the brainstem, which damaged a tremor-control pathway and caused hypertrophic olivary degeneration. Four months of physical therapy and two months of medicines did not stop the tremor. Doctors added two weeks of continuous theta-burst stimulation, a noninvasive magnetic pulse treatment over the cerebellum. The tremor did not improve and his dizziness got worse, a useful reminder that this approach is not a sure fix for lesional tremor.",
+    "plain_meaning": "Noninvasive brain stimulation that helps some tremors may not help tremor caused by brainstem damage, and it can have side effects.",
+    "summary": "Case report: right-sided 2 to 3 Hz intention tremor after pontine hemorrhage with bilateral hypertrophic olivary degeneration on MRI at 8 months; Fahn-Tolosa-Marin tremor score 61 and SARA 25. Continuous TBS to the right cerebellum at 60% of resting motor threshold, added to physiotherapy and medicines for two weeks, worsened dizziness without tremor relief. Authors call for better understanding of HOD-related tremor.",
+    "why_it_matters": "Negative results are rarely published and help set realistic expectations for noninvasive stimulation in lesional tremor.",
+    "relevance_reason": "Non-surgical stimulation for lesional dentato-rubro-olivary tremor; negative single case; not tumor.",
+    "relevance_score": 60,
+    "evidence_level": "Single case report",
+    "limitation": "One patient, short two-week course, one stimulation setting. Not about tumors; other protocols or targets were not tested.",
+    "care_question": "Which noninvasive stimulation, if any, has evidence for tremor from brainstem or midbrain damage?",
+    "verified_on": "2026-12-28",
+    "date_note": "Published July 14, 2025; added as background on noninvasive stimulation for lesional tremor."
   }
 ]
