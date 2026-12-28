@@ -9708,5 +9708,34 @@
     "care_question": "Which noninvasive stimulation, if any, has evidence for tremor from brainstem or midbrain damage?",
     "verified_on": "2026-12-28",
     "date_note": "Published July 14, 2025; added as background on noninvasive stimulation for lesional tremor."
+  },
+  {
+    "id": "mcw-hand-dexterity-rest-task-connectivity-2025",
+    "title": "Hand-dexterity study finds different brain-network patterns during rest and movement",
+    "source": "Brain and Behavior",
+    "url": "https://doi.org/10.1002/brb3.71032",
+    "doi": "10.1002/brb3.71032",
+    "date_published": "2025-11-17",
+    "date_added": "2026-12-28",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Hand",
+      "cause": "Brain tumor",
+      "approach": "Assessment",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Brain"
+    ],
+    "quick_read": "Researchers compared hand dexterity with brain-network scans before surgery for contrast-enhancing lesions. The main analysis included 21 adults after exclusions. Connections associated with peg-test performance differed between resting scans and finger-movement scans.",
+    "plain_meaning": "A resting brain scan and a movement scan may capture different aspects of hand control.",
+    "summary": "Twenty-three people were recruited; one stroke diagnosis and one outlier were excluded. Twenty completed task scans. Lesions included high-grade gliomas, metastases and radiation necrosis. Brain-network measures were associated with dexterity, but pathology type was not a significant independent predictor.",
+    "why_it_matters": "Examines skilled hand use rather than tremor alone.",
+    "evidence_level": "Peer-reviewed observational imaging study; no rehabilitation intervention",
+    "limitation": "Small, heterogeneous sample and exploratory models limit prediction. No demonstrated recovery or stimulation benefit. The same team's 2026 longitudinal paper is already covered; exact participant overlap remains unresolved, so do not count these as independent validation.",
+    "care_question": "Could hand dexterity be assessed separately from strength?",
+    "relevance_score": 82,
+    "verified_on": "2026-12-28",
+    "date_note": "Background research, online November 17, 2025, verified in publisher-deposited metadata."
   }
 ]

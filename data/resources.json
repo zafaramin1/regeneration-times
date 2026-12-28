@@ -3460,5 +3460,48 @@
       "https://www.texaschildrens.org/find-a-provider/james-h-northcutt-otr-mot-cht",
       "https://www.texaschildrens.org/health-professionals/refer-patient/brachial-plexus-clinic"
     ]
+  },
+  {
+    "id": "cincinnati-childrens-outpatient-neurorehabilitation-tumor",
+    "name": "Cincinnati Children's: Outpatient Neurorehabilitation Team",
+    "kind": "Care program",
+    "location": "Cincinnati and Liberty Township, Ohio, USA",
+    "age_groups": [
+      "pediatric",
+      "adult"
+    ],
+    "body_areas": [
+      "Brain",
+      "Arm",
+      "Hand",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor",
+      "Trauma",
+      "Stroke"
+    ],
+    "focus": "Outpatient occupational, physical and speech rehabilitation after neurological injury or CNS tumor resection.",
+    "why_relevant": "CNS tumor resection is explicitly listed. The program serves children, adolescents and young adults at Burnet and Liberty campuses. Services include gait training, cognitive rehabilitation and visual-perception rehabilitation. The division also lists fine motor and upper-extremity neuromotor services; individual hand assessment needs confirmation.",
+    "url": "https://www.cincinnatichildrens.org/service/o/ot-pt/services/outpatient-neurorehabilitation",
+    "phone": "513-636-4651",
+    "email": "otpt@cchmc.org",
+    "contacts": [
+      {
+        "name": "Occupational Therapy and Physical Therapy",
+        "phone": "513-636-4651",
+        "email": "otpt@cchmc.org",
+        "role": "Published information and scheduling contact; option 1 for appointments",
+        "source_url": "https://www.cincinnatichildrens.org/service/o/ot-pt/services/outpatient-neurorehabilitation",
+        "verified_on": "2026-12-28"
+      }
+    ],
+    "search_terms": "Cincinnati Liberty Ohio pediatric young adult brain tumor surgery hand arm fine motor coordination neurological rehabilitation gait visual perception",
+    "caution": "Healthcare-provider referral required before scheduling. Adult means young adults only; confirm upper age limit, diagnosis, timing, hand-therapy plan and availability. Listed diagnoses do not establish individual acceptance. Specific dystonia/spasticity procedures are unverified. Do not infer peripheral nerve injury from an accident. The contact page warns email is not secure or confidential. Nobody contacted.",
+    "verified_on": "2026-12-28",
+    "source_urls": [
+      "https://www.cincinnatichildrens.org/service/o/ot-pt/services/outpatient-neurorehabilitation",
+      "https://www.cincinnatichildrens.org/service/o/ot-pt/contact"
+    ]
   }
 ]
