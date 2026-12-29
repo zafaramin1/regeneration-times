@@ -9738,5 +9738,74 @@
     "relevance_score": 82,
     "verified_on": "2026-12-28",
     "date_note": "Background research, online November 17, 2025, verified in publisher-deposited metadata."
+  },
+  {
+    "id": "convalescent-rehab-walking-spinal-meningioma-ependymoma-2026",
+    "title": "Inpatient recovery rehab helped most people with spinal meningiomas and ependymomas walk on their own again",
+    "source": "Neuro-Oncology Advances (conference abstract NQSC-7)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865673/",
+    "date_published": "2026-12-14",
+    "date_added": "2026-12-29",
+    "category": "Spinal Cord & Nerve Roots",
+    "tags": {
+      "body_area": "Spine",
+      "cause": "Spine tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "This Japanese report looked at 32 adults with two kinds of spinal cord tumor, meningioma and ependymoma, who went through a recovery-phase inpatient rehabilitation program. Every one of them had trouble walking when they arrived. By the end, most who had needed a wheelchair could walk independently, and everyone in the ependymoma group who had needed walking help became able to walk on their own. Some also gained better bladder and bowel control. It is a small look-back study without a comparison group, but it supports intensive rehab as a real, non-drug route back to walking after a tumor has pressed on the spinal cord.",
+    "plain_meaning": "After a spinal cord tumor, a dedicated stretch of inpatient rehab may help many people regain walking and daily independence.",
+    "summary": "Conference abstract (Neuro-Oncology Advances, Dec 14 2026) on 32 patients in a convalescent rehabilitation ward: 14 spinal meningiomas (mostly thoracic) and 18 spinal ependymomas (mostly cervical or thoracic). All had walking difficulty at admission. Meningioma group: of 9 needing wheelchair assistance, 2 reached independent wheelchair use and 7 independent walking; 5 others also reached independent walking. Ependymoma group: of 12 needing wheelchair assistance, 3 reached independent wheelchair use and 9 independent walking; all 6 needing walking assistance became independent walkers. Bladder and bowel function improved in 3 of 6 meningioma and 2 of 3 ependymoma cases with that problem.",
+    "why_it_matters": "Few reports describe recovery-phase rehab outcomes specifically for spinal cord tumors; this one suggests meaningful walking gains are common.",
+    "relevance_reason": "Non-surgical rehab outcomes for tumor-related spinal cord damage; recent; small uncontrolled abstract.",
+    "relevance_score": 72,
+    "evidence_level": "Retrospective case series (conference abstract); 32 patients; no control group",
+    "date_note": "Published December 14, 2026, in a Neuro-Oncology Advances meeting supplement."
+  },
+  {
+    "id": "convalescent-rehab-fim-gains-brain-tumor-grade-2026",
+    "title": "Brain tumor patients in a recovery rehab ward gained similar movement independence whether tumors were low- or high-grade",
+    "source": "Neuro-Oncology Advances (conference abstract NQSC-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865745/",
+    "date_published": "2026-12-14",
+    "date_added": "2026-12-29",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "Researchers in Japan reviewed 127 people with brain tumors who stayed in a recovery-phase rehabilitation ward, 51 with lower-grade tumors and 76 with higher-grade ones. They measured how much more independently people could move and care for themselves by discharge. Both groups made sizable gains in movement-related daily skills, and tumor grade did not predict how much someone improved. What mattered more was how well a person was thinking and functioning on arrival. This suggests rehab is worth offering based on a person's current abilities, not ruled out because of tumor type.",
+    "plain_meaning": "People with brain tumors can regain everyday movement skills in rehab, and the type of tumor alone does not seem to decide how much they gain.",
+    "summary": "Conference abstract (Neuro-Oncology Advances, Dec 14 2026). 127 brain tumor patients in a convalescent rehabilitation ward, grouped by WHO grade (Grade 1-2, n=51; Grade 3-4, n=76). Mean motor FIM gains were 22.24 (low grade) and 19.55 (high grade); total FIM gains 24.51 and 20.91. In multiple regression, admission MMSE score (higher predicted more gain) and admission motor FIM score (lower predicted more gain) were significantly associated with motor FIM gain; tumor malignancy was not (P = 0.143).",
+    "why_it_matters": "Supports offering structured inpatient rehab to brain tumor survivors and tailoring it to function and thinking at admission.",
+    "relevance_reason": "Non-surgical rehab, tumor-specific, recent; general ADL rather than tremor or hand focus.",
+    "relevance_score": 70,
+    "evidence_level": "Retrospective cohort (conference abstract); 127 patients; no control group",
+    "date_note": "Published December 14, 2026, in a Neuro-Oncology Advances meeting supplement."
+  },
+  {
+    "id": "neurorehab-intradural-spinal-tumors-pakistan-2025",
+    "title": "Structured physiotherapy after spinal cord tumor removal eased pain and stiffness and doubled independence scores in 10 patients",
+    "source": "Pakistan Journal of Medical Sciences",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790024/",
+    "date_published": "2025-12-01",
+    "date_added": "2026-12-29",
+    "category": "Spinal Cord & Nerve Roots",
+    "tags": {
+      "body_area": "Spine",
+      "cause": "Spine tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "quick_read": "This small study from the Punjab Institute of Neurosciences reviewed records of 10 people who had tumors removed from inside the covering of the spinal cord and then received tailored physiotherapy. Therapists used hands-on techniques, movement retraining and practice of real daily tasks, aiming to reduce muscle stiffness (spasticity), build strength and restore independence. After rehab, average pain fell sharply, stiffness eased, strength rose, and scores on a spinal cord independence scale roughly doubled. With only 10 people and no comparison group it cannot prove the therapy caused the gains, but it adds to evidence that early, structured rehab helps after tumor-related spinal cord damage.",
+    "plain_meaning": "Regular, structured physical therapy after a spinal cord tumor may help reduce stiffness and pain and rebuild strength and independence.",
+    "summary": "Retrospective case series, July to December 2024, of 10 patients (mean age about 38; 8 female; 7 intradural extramedullary and 3 intramedullary tumors) who had surgical resection followed by individualized neurorehabilitation (manual therapy, neurodevelopmental approaches, task-specific training). Mean pain (NPRS) fell from 6.70 to 2.50, spasticity (Modified Ashworth) from 2.80 to 1.60, manual muscle testing rose from 2.00 to 3.30, and Spinal Cord Independence Measure rose from 31.40 to 63.50.",
+    "why_it_matters": "Shows the kinds of rehab gains, including reduced spasticity, that are possible after tumor-related spinal cord injury, even in a resource-limited setting.",
+    "relevance_reason": "Non-surgical rehab for tumor-related spinal cord damage with spasticity outcomes; very small uncontrolled series.",
+    "relevance_score": 64,
+    "evidence_level": "Retrospective case series; 10 patients; no control group",
+    "date_note": "Published in the December 2025 supplement issue, according to the PMC citation; not new this month but not previously on the site."
   }
 ]
