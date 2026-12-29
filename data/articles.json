@@ -918,13 +918,17 @@
     "summary": "In the 53-person subgroup, average Barthel Index scores rose from 66.8 to 75.2. Improvements in dressing, mobility and stair climbing remained significant after adjustment for multiple comparisons.",
     "why_it_matters": "Adds tumor-specific evidence about daily independence after treatment.",
     "evidence_level": "Adult single-center retrospective cohort; 151 reviewed, 53 in functional-outcome analysis",
-    "limitation": "No untreated comparison group. This does not establish a specific treatment for hand clenching or demonstrate nerve regeneration.",
+    "limitation": "No control group; natural recovery and selection bias limit interpretation. Exploratory analyses do not establish benefit across tumor subgroups. Methods and Results give different cohort end years. No hand-specific treatment or nerve-regeneration outcome.",
     "care_question": "Could multidisciplinary neurorehabilitation address my daily-function goals, and how would improvement be measured?",
     "date_note": "Background research published February 26, 2026, added October 23, 2026. This is not a new study announcement today.",
-    "verified_on": "2026-10-23",
+    "verified_on": "2026-12-29",
     "relevance_score": 8,
     "relevance_reason": "Tumor-specific rehabilitation and daily-function outcomes; observational evidence, not a hand-specific intervention.",
-    "plain_meaning": "Adds tumor-specific evidence about daily independence after treatment."
+    "plain_meaning": "Adds tumor-specific evidence about daily independence after treatment.",
+    "doi": "10.3390/brainsci16030263",
+    "related_body_areas": [
+      "Leg"
+    ]
   },
   {
     "id": "uk-mapk-inhibitors-pediatric-low-grade-glioma-2026",
@@ -6187,7 +6191,7 @@
   },
   {
     "id": "meningioma-inpatient-neurorehab-151-patients-brainsci-2026",
-    "title": "German rehab study of 151 people after meningioma surgery: long inpatient team rehab improved walking, stairs and dressing",
+    "title": "Same-study coverage: daily independence during rehabilitation after meningioma treatment",
     "source": "Brain Sciences (Gdynia, Haase, Gratzer, Auer and Gdynia)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13024094/",
     "doi": "10.3390/brainsci16030263",
@@ -6201,18 +6205,19 @@
       "stage": "Human study"
     },
     "related_body_areas": [
-      "Leg",
-      "Arm"
+      "Leg"
     ],
-    "quick_read": "Meningiomas are the most common tumors inside the skull in adults, and people can be left with movement, thinking or speech problems after treatment. This German study looked back at 151 people who went through a long, team-based inpatient rehabilitation program after meningioma surgery between 2019 and 2024. On a standard daily-living score, the average rose from 66.8 to 75.2 during the stay. In people who started with clear limits, the gains in moving around, climbing stairs and dressing were the clearest. There was no comparison group without rehab, so some recovery may have happened on its own, but the study supports structured rehab for people left with deficits after a brain tumor.",
-    "summary": "Retrospective single-clinic analysis of patients with cerebral meningioma treated in specialized long-term multidisciplinary inpatient neurological rehabilitation (2019 to 2024). Outcome was the Barthel Index in patients with a Barthel Index of 90 or less on admission. Of 151 patients, 93 had neuropsychological deficits and 9% had speech disorders. Mean Barthel Index rose from 66.8 to 75.2. Item-level gains in mobility, stair climbing and dressing remained significant after correction for multiple testing. Fewer secondary diagnoses at admission were linked to faster weekly improvement; age, sex, tumor location, stage, extent of resection, complications and length of stay showed no link with the change.",
-    "why_it_matters": "Real-world evidence that structured team rehab helps daily function after a brain tumor, whatever the tumor's location or how much was removed.",
+    "quick_read": "This entry describes the same study as the retained meningioma rehabilitation story. It adds no independent participants or confirmation. Read the retained story for the reviewed results and limitations.",
+    "summary": "The daily-function analysis included 53 of 151 adults, not the entire cohort. Both catalog entries refer to DOI 10.3390/brainsci16030263.",
+    "why_it_matters": "One underlying analysis, retained once in reader results.",
     "relevance_reason": "Non-surgical rehab outcomes after brain tumor treatment; adult cohort.",
     "relevance_score": 7,
-    "evidence_level": "Retrospective cohort; no control group",
-    "limitation": "No group without rehab, so natural recovery cannot be separated from the effect of therapy. Meningioma only; one clinic.",
-    "verified_on": "2026-11-28",
-    "plain_meaning": "Real-world evidence that structured team rehab helps daily function after a brain tumor, whatever the tumor's location or how much was removed."
+    "evidence_level": "Same adult retrospective cohort; no control group.",
+    "limitation": "No control group; natural recovery and selection bias limit interpretation. Exploratory analyses do not establish benefit across tumor subgroups. Methods and Results give different cohort end years. No hand-specific treatment or nerve-regeneration outcome.",
+    "verified_on": "2026-12-29",
+    "plain_meaning": "Two summaries of one study are not two independent studies.",
+    "duplicate_of": "meningioma-multidisciplinary-inpatient-rehab-2026",
+    "date_note": "Background research published February 26, 2026; alternate coverage of the retained story, not a separate study."
   },
   {
     "id": "glioma-interventional-neurorehab-systematic-review-nop-2024",

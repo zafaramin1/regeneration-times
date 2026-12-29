@@ -23,6 +23,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 29, 2026: reconcile duplicate meningioma rehabilitation coverage
+
+- Research/directory published separately in ddb0853ffbb9413a28483f721c72ee12fe2ae0dd: added the uncovered five-child action-observation case series, DOI 10.1298/ptr.E10134, as background research with its January 12, 2022 first-online date and April 20 issue date. Read the publisher PDF, methods, results and limitations; the group dexterity result was not significant. No recruitment claim or research-contact listing was added.
+- Added St. Louis Children's Hematology-Oncology Rehabilitation after checking official program, general therapy and appointment-location pages. Pediatric brain tumors and physician referral are explicit. Hand/arm, sensory and gait assessment scope comes from the linked therapy service. Public appointment phone is sourced; individual acceptance, specialist spasticity/dystonia services and availability are not confirmed. No provider contacted.
+- Continued the duplicate backlog: reviewed the original publisher paper for DOI 10.3390/brainsci16030263. Retained `meningioma-multidisciplinary-inpatient-rehab-2026` and linked `meningioma-inpatient-neurorehab-151-patients-brainsci-2026` through verified matching DOI and `duplicate_of`. All records, stable IDs, original URLs and publication/addition dates remain. Corrected the later summary's cohort denominator and causal/universal-benefit wording. Removed its unsupported Arm tag; Leg is supported by mobility/stair outcomes. Flagged inconsistent cohort end years in the paper.
+- Validation: JSON parsing, unique IDs, required new-record fields, controlled tag values, explicit Brain tumor + Hand metadata, normalized URL/DOI/study and institutional-program deduplication, no new em dashes and exact preservation of unrelated entries passed. Ran the existing app consolidation functions against the revised catalog: old ID lookup, retained story lookup, saved-ID consolidation and story counts passed. Unchanged app.js parses. Catalog: 348 records, 346 displayed after two confirmed duplicate links; 93 resources. No presentation code changed. Browser/mobile/keyboard behavior was not rerun for this data-only increment.
+- Access limits: direct St. Louis program/therapy retrieval returned tool errors; indexed text from the official pages supplied the verified scope and public phone. PMC challenged; publisher PDF supplied full text. No source declared dead. Other research candidates were not published after this hand-priority addition. The signed-in family pilot remains unverified here.
+- Next: primary-source review of another DOI-matched pair (10.1093/braincomms/fcag451 or 10.3390/brainsci16090986), preserving distinct analyses of overlapping cohorts. Continue rotating older source/contact/recruitment checks. No owner decision required.
+
+
 ### December 28, 2026: one reader story for confirmed duplicate analysis
 
 - Completed the recorded display/count consolidation for the two DOI 10.1155/np/3255120 entries verified yesterday. Added explicit `duplicate_of` metadata; retained every record, stable ID and original source URL. README documents that different analyses and uncertain cohort overlap must not be consolidated.
