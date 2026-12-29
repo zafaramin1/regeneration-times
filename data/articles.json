@@ -9807,5 +9807,35 @@
     "relevance_score": 64,
     "evidence_level": "Retrospective case series; 10 patients; no control group",
     "date_note": "Published in the December 2025 supplement issue, according to the PMC citation; not new this month but not previously on the site."
+  },
+  {
+    "id": "madrid-action-observation-medulloblastoma-hand-case-series-2022",
+    "title": "Watching and practicing hand tasks after childhood brain tumors: five-child study found no group dexterity gain",
+    "source": "Physical Therapy Research",
+    "url": "https://doi.org/10.1298/ptr.E10134",
+    "doi": "10.1298/ptr.E10134",
+    "date_published": "2022-01-12",
+    "date_added": "2026-12-29",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human study"
+    },
+    "related_body_areas": [
+      "Hand",
+      "Arm"
+    ],
+    "quick_read": "Five children with weakness after medulloblastoma surgery watched task videos and practiced the movements for ten weeks. Parent-rated manual ability improved. The group's timed hand-dexterity test did not improve significantly. This uncontrolled case series cannot establish treatment benefit.",
+    "plain_meaning": "Getting better at practiced daily tasks does not necessarily mean broader hand dexterity has recovered.",
+    "summary": "The children were aged 7 to 11. Forty sessions combined clinic and home practice. ABILHAND-Kids scores increased by five points on average (p=0.024); Jebsen-Taylor results were not significant (p=0.396), with faster performance in only one child.",
+    "why_it_matters": "Direct tumor-related hand evidence, with a negative dexterity outcome.",
+    "evidence_level": "Prospective pediatric case series, five children; no control group.",
+    "limitation": "Small selected sample, concurrent therapies and no longer-term follow-up. Questionnaire scoring descriptions are inconsistent. No adult evidence or demonstrated nerve regeneration.",
+    "care_question": "How will we measure practiced tasks and broader hand function separately?",
+    "date_note": "Background research, first online January 12, 2022; issue published April 20, 2022.",
+    "verified_on": "2026-12-29",
+    "relevance_score": 9
   }
 ]

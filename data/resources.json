@@ -3503,5 +3503,45 @@
       "https://www.cincinnatichildrens.org/service/o/ot-pt/services/outpatient-neurorehabilitation",
       "https://www.cincinnatichildrens.org/service/o/ot-pt/contact"
     ]
+  },
+  {
+    "id": "st-louis-childrens-hematology-oncology-rehabilitation",
+    "name": "St. Louis Children's Hospital: Hematology-Oncology Rehabilitation",
+    "kind": "Care program",
+    "location": "St. Louis, Missouri, USA",
+    "age_groups": [
+      "pediatric"
+    ],
+    "body_areas": [
+      "Brain",
+      "Hand",
+      "Arm",
+      "Leg"
+    ],
+    "causes": [
+      "Brain tumor"
+    ],
+    "focus": "Pediatric cancer rehabilitation with occupational, physical and speech-language therapy; brain tumors explicitly included.",
+    "why_relevant": "A physician-referred assessment route during treatment and survivorship. The hospital's therapy service describes grasping, fine motor skills, hand and arm support including splinting, sensory processing, balance and walking.",
+    "url": "https://www.stlouischildrens.org/conditions-treatments/therapy-services/specialty-programs/hematology-oncology-clinic",
+    "search_terms": "pediatric brain tumor hand arm weakness grasp dexterity fine motor handwriting sensory balance gait rehabilitation occupational physical therapy Missouri Midwest",
+    "caution": "The cancer program explicitly includes brain tumors; specific treatment, appointment availability and individual acceptance still require assessment. Confirm the child's age, referral and location. Specialized spasticity, dystonia or neuro-ophthalmology care is not established by these pages. The number is a general therapy appointment route, not a dedicated tumor rehabilitation line.",
+    "phone": "314-454-5437",
+    "email": "",
+    "verified_on": "2026-12-29",
+    "source_urls": [
+      "https://www.stlouischildrens.org/conditions-treatments/therapy-services/specialty-programs/hematology-oncology-clinic",
+      "https://www.stlouischildrens.org/conditions-treatments/therapy-services",
+      "https://www.stlouischildrens.org/conditions-treatments/therapy-services/locations"
+    ],
+    "contacts": [
+      {
+        "name": "Therapy Services appointments",
+        "role": "Public appointment route",
+        "phone": "314-454-5437",
+        "source_url": "https://www.stlouischildrens.org/conditions-treatments/therapy-services/locations",
+        "verified_on": "2026-12-29"
+      }
+    ]
   }
 ]
