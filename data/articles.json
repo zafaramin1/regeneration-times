@@ -9875,5 +9875,30 @@
     "care_question": "Would a supervised strength and nutrition program be safe and useful given current muscle weakness and balance problems?",
     "date_note": "Trial first posted on ClinicalTrials.gov December 29, 2026.",
     "verified_on": "2026-12-30"
+  },
+  {
+    "id": "c-smart-brain-tumor-cognitive-rehabilitation-pilot-2026",
+    "title": "C-SMART brain-tumor pilot supports feasibility of cognitive rehabilitation, not proven benefit",
+    "source": "Neuro-Oncology Practice",
+    "url": "https://doi.org/10.1093/nop/npag108",
+    "doi": "10.1093/nop/npag108",
+    "date_published": "2026-10-22",
+    "date_added": "2026-12-30",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "C-SMART combines tailored cognitive strategies with mindfulness for adults with primary brain tumors and mild cognitive decline. A single-arm pilot included 18 patients and 14 caregivers. It met its feasibility and acceptability aims. Without a comparison group, it does not establish improved cognition or daily function.",
+    "plain_meaning": "A program can be practical to deliver without yet being shown to help people recover.",
+    "summary": "Enrollment, retention and satisfaction exceeded the study's benchmarks. Exploratory outcomes suggested stability or improvement, but were not a controlled efficacy test. Earlier advisory boards informed development; they were not independent treatment trials.",
+    "why_it_matters": "Tumor-specific cognitive rehabilitation needs controlled evaluation.",
+    "evidence_level": "Adult phase Ib behavioral pilot; single arm, 18 patients and 14 caregivers.",
+    "limitation": "Publisher abstract and lay summary verified; full text requires access. Numerical outcome tables, harms and detailed eligibility were not independently inspected. No hand-recovery evidence or recruitment claim.",
+    "date_note": "Background research first published October 22, 2026; December 8 is the corrected/typeset date.",
+    "verified_on": "2026-12-30",
+    "relevance_score": 6
   }
 ]

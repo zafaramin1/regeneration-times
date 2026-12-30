@@ -340,18 +340,34 @@
       "Trauma",
       "Stroke"
     ],
-    "focus": "Rehabilitation assessment for cancer-related neurological disability, brain injury, spinal cord injury and movement problems.",
-    "why_relevant": "The clinic explicitly includes neuro-oncology and evaluation for occupational and physical therapy. UW also lists spasticity management; clinic physiatrist Ny-Ying Lam's official profile confirms neurorehabilitation and spasticity interests.",
+    "focus": "Rehabilitation assessment for cancer-related neurological disability, brain injury, spinal cord injury and movement problems. UW's January 2019 brain-tumor handout describes upper-body occupational therapy; it is marked DRAFT and does not establish current availability.",
+    "why_relevant": "The medicine clinic lists cancer-related disability including neuro-oncology and evaluation for therapy. UW's separate outpatient therapy clinic explicitly treats tumor-related functional impairments from age 17, including daily tasks, strength, balance and walking.",
     "url": "https://www.uwmedicine.org/locations/rehabilitation-medicine-uwmc",
     "search_terms": "brain tumor hand arm weakness clenching clenched spasticity tone sensation numbness coordination grasp release gait balance walking rehabilitation occupational therapy trauma brain injury spinal cord injury",
-    "caution": "A general assessment route, not a confirmed tumor-specific hand clinic or acceptance of any individual diagnosis. Confirm age eligibility, referral requirements, appropriate clinician and availability. Clenching does not establish spasticity or dystonia. After an accident, confirm whether the injury involves brain, spinal cord or peripheral nerves; this listing does not establish the injury site. Published phone was not tested; no provider was contacted.",
+    "caution": "A general assessment route, not confirmed individual acceptance or a dedicated tumor-hand clinic. The age 17 minimum applies to the linked outpatient therapy clinic; confirm ages for the medicine clinic and all referrals. Ask which service assesses hand clenching or possible spasticity/dystonia. After an accident, confirm brain, spinal cord or peripheral nerve involvement rather than assuming location. Public phones were not tested; nobody was contacted.",
     "phone": "206-598-4295",
     "email": "",
-    "verified_on": "2026-10-25",
+    "verified_on": "2026-12-30",
     "source_urls": [
       "https://www.uwmedicine.org/locations/rehabilitation-medicine-uwmc",
-      "https://www.uwmedicine.org/specialties/rehabilitation-medicine",
-      "https://www.uwmedicine.org/bios/ny-ying-lam"
+      "https://www.uwmedicine.org/locations/outpatient-rehabilitation-therapy-uwmc",
+      "https://healthonline.washington.edu/sites/default/files/record_pdfs/Brain-Tumor-Rehabilitation.pdf"
+    ],
+    "contacts": [
+      {
+        "name": "Rehabilitation Medicine Clinic",
+        "role": "Public appointment route",
+        "phone": "206-598-4295",
+        "source_url": "https://www.uwmedicine.org/locations/rehabilitation-medicine-uwmc",
+        "verified_on": "2026-12-30"
+      },
+      {
+        "name": "Outpatient Rehabilitation Therapy Clinic",
+        "role": "Separate therapy appointments, ages 17 and older",
+        "phone": "206-598-4830",
+        "source_url": "https://www.uwmedicine.org/locations/outpatient-rehabilitation-therapy-uwmc",
+        "verified_on": "2026-12-30"
+      }
     ]
   },
   {
