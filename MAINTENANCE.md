@@ -23,6 +23,16 @@ Continue from this backlog and the current README. The existing research task ad
 
 ## Completed work
 
+### December 30, 2026: reconcile duplicate hand-mapping study
+
+- Research/directory commit 113db5b8cbaa5a7e5c31079d149da15c7c98907c: added C-SMART (10.1093/nop/npag108), an adult cognitive-rehabilitation feasibility pilot, using the publisher abstract/lay summary and October 22 publication date. Full text is access restricted; detailed outcomes, harms and eligibility remain unverified. No hand benefit, efficacy, recruitment or approval claim. Reused yesterday's candidate research; preserved the independently added STRIVE entry.
+- Refreshed the existing UW Montlake resource instead of duplicating the institution. Verified medicine-clinic and separate outpatient-therapy appointment pages, tumor-related scope, therapy minimum age 17 and both public phone routes. Main medicine-clinic age remains confirm. The linked January 2019 brain-tumor handout is marked DRAFT; it does not confirm current availability. No contact made.
+- Continued the recorded duplicate backlog: reviewed publisher date, methods, results and limitations for 10.3390/brainsci16090986. Added matching DOI and source-check date to `thessaloniki-grip-motor-mapping-brain-tumors-2026`; linked `ntms-motor-mapping-corticospinal-tract-brain-tumors-2026` as duplicate coverage. Corrected the latter's treatment-like Stimulation tag to Assessment, removed unsupported Arm indexing and replaced overconfident bilateral-damage language. All IDs, source URLs, publication/addition dates and unrelated entries preserved.
+- Checks passed: JSON, unique IDs, required new-story fields and controlled tags, DOI/URL/underlying-study deduplication and institutional-program identity review. Existing app functions resolve the old ID and saved reading to the retained entry; counts give 347 displayed stories from 350 records and three verified duplicate links. app.js syntax passed; no presentation code changed. Resources remain 93. No new browser/mobile/keyboard behavior test for this data-only change.
+- Access: C-SMART full text unavailable; a candidate Brain Communications DOI request failed, so that pair was deferred. MDPI original text and UW official pages were accessible. No source declared dead. Private family-pilot verification remains outside this completed increment.
+- Next: verify the fcag451 pair when original text is accessible; continue rotating source/contact/recruitment checks. No owner decision required.
+
+
 ### December 29, 2026: reconcile duplicate meningioma rehabilitation coverage
 
 - Research/directory published separately in ddb0853ffbb9413a28483f721c72ee12fe2ae0dd: added the uncovered five-child action-observation case series, DOI 10.1298/ptr.E10134, as background research with its January 12, 2022 first-online date and April 20 issue date. Read the publisher PDF, methods, results and limitations; the group dexterity result was not significant. No recruitment claim or research-contact listing was added.

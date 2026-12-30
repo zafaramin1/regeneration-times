@@ -4578,9 +4578,10 @@
     "why_it_matters": "A similar stimulation threshold does not rule out impaired hand strength.",
     "evidence_level": "Adult single-center cross-sectional observational comparison",
     "relevance_score": 8,
-    "limitation": "Small, heterogeneous sample; antiseizure medicines and unequal mapping procedures may confound comparisons. Multiple comparisons were not formally corrected. No validation against postoperative outcomes. Participant overlap with other reports was not stated. Publisher and PMC browser access failed; original full text verified through Europe PMC XML.",
-    "verified_on": "2026-11-14",
-    "plain_meaning": "A similar stimulation threshold does not rule out impaired hand strength."
+    "limitation": "Small, heterogeneous adult sample; medications and unequal mapping procedures may confound comparisons. Multiple comparisons were not formally corrected. No postoperative outcome validation or proof of bilateral nerve damage. Overlap with other reports was not stated. Original publisher methods, results and limitations checked December 30, 2026.",
+    "verified_on": "2026-12-30",
+    "plain_meaning": "A similar stimulation threshold does not rule out impaired hand strength.",
+    "doi": "10.3390/brainsci16090986"
   },
   {
     "id": "gothenburg-move-video-exercise-medulloblastoma-trial-2025",
@@ -8340,7 +8341,7 @@
   },
   {
     "id": "ntms-motor-mapping-corticospinal-tract-brain-tumors-2026",
-    "title": "Painless magnetic brain mapping found weakened hand-nerve signals on both sides of the brain in people with motor-area brain tumors",
+    "title": "Same-study coverage: grip strength and hand-muscle mapping in brain-tumor patients",
     "source": "Brain Sciences",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604528/",
     "doi": "10.3390/brainsci16090986",
@@ -8350,23 +8351,23 @@
     "tags": {
       "body_area": "Hand",
       "cause": "Brain tumor",
-      "approach": "Stimulation",
+      "approach": "Assessment",
       "stage": "Human study"
     },
     "related_body_areas": [
-      "Brain",
-      "Arm"
+      "Brain"
     ],
-    "quick_read": "Researchers used painless, noninvasive magnetic pulses on the scalp (navigated TMS) along with specialized MRI fiber tracking to measure the nerve pathway from the brain to a hand muscle in 18 adults with brain tumors near motor areas and 20 healthy volunteers. Compared with healthy adults, the tumor patients had weaker grip strength, smaller hand-muscle electrical responses, and smaller motor maps. Surprisingly, reduced grip strength, weaker hand-nerve output, and altered nerve-tract measurements also showed up on the side of the brain without the tumor. This suggests brain tumors can affect motor networks across both sides of the brain, which matters when doctors use noninvasive mapping to plan care and track hand recovery.",
-    "summary": "Eighteen patients with motor-eloquent brain tumors and 20 healthy volunteers underwent navigated transcranial magnetic stimulation (nTMS) mapping of the first dorsal interosseous hand muscle at 110% of resting motor threshold, with nTMS-seeded diffusion tensor imaging (DTI) tractography of the corticospinal tract available in 13 patients and 13 controls. Patients showed lower grip strength, lower maximum hand motor-evoked potential (MEP) amplitude, smaller motor map volume, and greater dispersion of the amplitude-weighted motor map center than healthy controls, even though resting motor threshold did not differ significantly. Notably, the hemisphere contralateral to the tumor also differed from healthy controls in grip strength, maximum MEP amplitude, reconstructed corticospinal tract fiber length, and mean axial diffusivity, with no significant difference between the two patient hemispheres. The authors conclude that comparing against healthy controls reveals bilateral motor-network effects missed by side-to-side comparisons alone.",
-    "why_it_matters": "Shows how noninvasive magnetic stimulation and MRI tractography can reveal hidden bilateral hand-pathway weakness in brain tumor patients without surgery.",
-    "evidence_level": "Cross-sectional human observational study (18 brain tumor patients and 20 healthy controls; DTI in 13 per group).",
-    "limitation": "Small sample size and cross-sectional design; it assessed mapping and pathway function rather than testing a rehabilitation treatment, and bilateral changes may partly reflect general patient factors rather than direct tract injury.",
-    "date_note": "Published September 17, 2026; older than a few weeks but not yet on the site.",
-    "verified_on": "2026-12-18",
+    "quick_read": "This record covers the same hand-mapping study as the retained Thessaloniki story. It adds no independent participants. Magnetic stimulation was used for assessment, not as a recovery treatment.",
+    "summary": "Both records identify DOI 10.3390/brainsci16090986. Read the retained entry for the comparison, negative threshold result and study limitations.",
+    "why_it_matters": "Duplicate coverage is not independent confirmation.",
+    "evidence_level": "Same adult cross-sectional observational comparison; no treatment tested.",
+    "limitation": "Small, heterogeneous adult sample; medications and unequal mapping procedures may confound comparisons. Multiple comparisons were not formally corrected. No postoperative outcome validation or proof of bilateral nerve damage. Overlap with other reports was not stated. Original publisher methods, results and limitations checked December 30, 2026.",
+    "date_note": "Background research published September 17, 2026; same underlying analysis as the retained entry.",
+    "verified_on": "2026-12-30",
     "relevance_score": 8,
     "relevance_reason": "Noninvasive nTMS and corticospinal tract study of hand motor function in brain tumor patients.",
-    "plain_meaning": "Shows how noninvasive magnetic stimulation and MRI tractography can reveal hidden bilateral hand-pathway weakness in brain tumor patients without surgery."
+    "plain_meaning": "Two summaries of one study do not strengthen its evidence.",
+    "duplicate_of": "thessaloniki-grip-motor-mapping-brain-tumors-2026"
   },
   {
     "id": "vr-guided-balance-rehab-pontine-cerebellar-ataxia-case-2026",
