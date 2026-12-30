@@ -9842,5 +9842,38 @@
     "date_note": "Background research, first online January 12, 2022; issue published April 20, 2022.",
     "verified_on": "2026-12-29",
     "relevance_score": 9
+  },
+  {
+    "id": "strive-resistance-exercise-protein-young-adult-pediatric-brain-tumor-survivors",
+    "title": "New Dana-Farber trial will test supervised strength training plus protein for young adults who had a brain tumor as children",
+    "source": "ClinicalTrials.gov (Dana-Farber Cancer Institute)",
+    "url": "https://clinicaltrials.gov/study/NCT08016827",
+    "trial_url": "https://clinicaltrials.gov/study/NCT08016827",
+    "date_published": "2026-12-29",
+    "date_added": "2026-12-30",
+    "category": "Clinical Trials & Experimental Opportunities",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "STRIVE is a newly registered study for adults aged 18 to 45 who were diagnosed with a brain tumor in childhood and finished tumor treatment at least 2 years ago. Participants do 16 weeks of supervised resistance (strength) exercise three times a week and take a daily whey protein supplement with 40 grams of protein. The study is aimed at low muscle mass and strength, a problem called sarcopenia, in long-term survivors. This first step mainly checks whether survivors can join, stick with and accept the program, which could pave the way for larger trials of non-surgical strength rehab after childhood brain tumors.",
+    "plain_meaning": "Regular supervised strength training with extra protein might help adult survivors of childhood brain tumors rebuild muscle. This study is mainly testing whether the program is practical, not yet whether it works.",
+    "summary": "Single-arm, not-yet-recruiting feasibility study (planned 30 participants; estimated start June 2027) at Dana-Farber Cancer Institute and Brigham and Women's Hospital in Boston. Intervention: 16 weeks of supervised resistance exercise three times weekly (48 sessions) plus daily whey protein supplementation providing 40 g of protein. Primary outcomes are feasibility measures: refusal rate, retention, exercise and supplement adherence, safety, assessment completion (including post-intervention brain MRI), and acceptability, appropriateness and feasibility scores.",
+    "why_it_matters": "A non-surgical strength program designed specifically for long-term survivors of childhood brain tumors.",
+    "relevance_reason": "Non-surgical, tumor-specific rehab trial for adult survivors of pediatric brain tumors; feasibility only and Boston-based.",
+    "relevance_score": 8,
+    "evidence_level": "Clinical trial registration, single-arm feasibility study; not yet recruiting, no results.",
+    "trial_status": {
+      "status": "Not yet recruiting (estimated start June 2027)",
+      "phase": "Not applicable (exercise and nutrition study)",
+      "location": "Dana-Farber Cancer Institute and Brigham and Women's Hospital, Boston, United States",
+      "key_eligibility": "Ages 18 to 45, with a brain tumor diagnosed at age 18 or younger and confirmed by tissue diagnosis, at least 2 years after tumor-directed therapy, a brain MRI within 8 weeks of enrolling, medical clearance to exercise, currently doing 60 minutes or less of structured moderate or vigorous exercise a week, English or Spanish speaking, and able to travel to the Dana-Farber main campus. Primary spinal cord tumors are excluded. Tumor-related damage is allowed; ask the team how the full criteria apply."
+    },
+    "limitation": "Not open yet and no results. Small single-arm feasibility design with no comparison group; outcomes focus on practicality, not movement recovery or nerve repair. Requires travel to Boston.",
+    "care_question": "Would a supervised strength and nutrition program be safe and useful given current muscle weakness and balance problems?",
+    "date_note": "Trial first posted on ClinicalTrials.gov December 29, 2026.",
+    "verified_on": "2026-12-30"
   }
 ]
