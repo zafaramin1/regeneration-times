@@ -9901,5 +9901,30 @@
     "date_note": "Background research first published October 22, 2026; December 8 is the corrected/typeset date.",
     "verified_on": "2026-12-30",
     "relevance_score": 6
+  },
+  {
+    "id": "latch-brains-telehealth-memory-randomized-trial-2025",
+    "title": "Telehealth memory training after brain tumors improved self-ratings, but broader cognition did not show an intervention benefit",
+    "source": "Neuro-Oncology Advances",
+    "url": "https://doi.org/10.1093/noajnl/vdaf182",
+    "doi": "10.1093/noajnl/vdaf182",
+    "date_published": "2025-08-13",
+    "date_added": "2026-12-31",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "quick_read": "LaTCH-BRAINS tested six weeks of group memory training over video calls against a waitlist. Sixty adults with primary brain tumors completed baseline assessment after 62 were randomized. Participants reported better memory ability, satisfaction and strategy use. General perceived cognition did not show an intervention benefit.",
+    "plain_meaning": "Feeling more able to manage memory problems is different from improving overall thinking or hand function.",
+    "summary": "Memory ability, satisfaction and strategy knowledge benefits persisted at short follow-up. Quality of life, fatigue and mood did not improve relative to controls. Most objective tests showed no benefit; an exploratory working-memory measure improved at follow-up.",
+    "why_it_matters": "Controlled tumor-specific rehabilitation evidence with important negative outcomes.",
+    "evidence_level": "Adult randomized waitlist-controlled trial; 60 baseline participants, 29 intervention and 31 controls.",
+    "limitation": "Short follow-up, self-report expectations, heterogeneous tumors, limited cultural diversity and baseline memory imbalance. Harms were not clearly reported. Registry access failed; no recruitment or availability claim.",
+    "date_note": "Background research published August 13, 2025; September 16 is the typesetting date.",
+    "verified_on": "2026-12-31",
+    "relevance_score": 7
   }
 ]
