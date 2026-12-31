@@ -6618,7 +6618,7 @@
   {
     "id": "ntms-tractography-motor-map-tracking-rolandic-tumours-2026",
     "title": "Pilot study tracked how the brain's movement map shifts over a year after tumor surgery near the motor strip",
-    "source": "Brain Communications (accepted manuscript)",
+    "source": "Brain Communications",
     "url": "https://doi.org/10.1093/braincomms/fcag451",
     "doi": "10.1093/braincomms/fcag451",
     "date_published": "2026-11-19",
@@ -6630,15 +6630,19 @@
       "approach": "Assessment",
       "stage": "Human study"
     },
-    "quick_read": "Researchers repeatedly mapped the movement area of the brain in 17 adults with tumors near the motor strip, using noninvasive magnetic stimulation and brain-wiring scans before surgery and up to a year after. The map of hand and arm control moved about 15 millimeters and partly reorganized after surgery. People who had early weakness tended to need stronger magnetic pulses to trigger a muscle response before surgery, and those values returned to normal by six months. Better-preserved movement wiring was loosely linked to better recovery, but the study was small and the authors call the results hypothesis-generating.",
-    "summary": "Seventeen adults with Rolandic tumours (12 WHO grade 2 diffuse gliomas, five non-infiltrative lesions) had navigated TMS and diffusion MRI before surgery and at about 1, 6 and 12 months after. Retention was 71% at 1 month and 65% at 12 months. Early weakness was associated with higher preoperative resting motor threshold, which normalized by 6 months. Motor-map centers shifted posteriorly by about 15 mm. Corticospinal tract boundary measures showed the most consistent exploratory links with functional recovery, but analyses were underpowered.",
-    "why_it_matters": "Shows a noninvasive way to follow how the movement system adapts after brain tumor treatment, which could one day help aim stimulation or rehab.",
+    "quick_read": "Researchers followed 17 adults with tumors near the brain's movement area using magnetic mapping and MRI. Assessments ran from before surgery to about a year afterward. Mapping changes were measurable, but many associations with recovery did not survive statistical correction. This pilot tested assessment, not a treatment.",
+    "summary": "Follow-up availability was 71% at one month and 65% at twelve months. Transport-based map measures had no statistically corrected association with recovery. Nerve-pathway boundary measures showed exploratory relationships with changes in overall functional status.",
+    "why_it_matters": "An approach for studying postoperative motor-system change, requiring validation.",
     "relevance_reason": "Brain tumor motor recovery and noninvasive mapping; small adult pilot, assessment only.",
     "relevance_score": 5,
-    "evidence_level": "Small prospective pilot of 17 adults; exploratory; accepted manuscript before final typesetting",
-    "limitation": "Measurement study, not a treatment. Small sample with dropouts, adults only, and results are exploratory and underpowered.",
-    "verified_on": "2026-12-02",
-    "plain_meaning": "Shows a noninvasive way to follow how the movement system adapts after brain tumor treatment, which could one day help aim stimulation or rehab."
+    "evidence_level": "Prospective adult pilot, 17 participants; exploratory observational assessment.",
+    "limitation": "Small mixed-tumor sample and attrition; only three early motor deficits. Overall functional status is not a hand-specific outcome. Imaging reconstruction can mimic biological change. No rehabilitation efficacy established.",
+    "verified_on": "2026-12-31",
+    "plain_meaning": "Measuring a changing movement map does not show that stimulation restores hand use.",
+    "related_body_areas": [
+      "Hand"
+    ],
+    "date_note": "Published November 19, 2026; corrected/typeset December 3. The other catalog entry describes this same analysis."
   },
   {
     "id": "sydney-connectome-guided-tms-post-glioma-feasibility-2022",
@@ -8136,7 +8140,7 @@
   },
   {
     "id": "md-anderson-ntms-motor-map-after-rolandic-tumor-surgery-2026",
-    "title": "MD Anderson pilot: painless magnetic brain mapping tracked how the movement map shifted and recovered over a year after brain-tumor surgery",
+    "title": "Same-study coverage: movement-map tracking after motor-area brain-tumor surgery",
     "source": "Brain Communications (MD Anderson Cancer Center)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832321/",
     "doi": "10.1093/braincomms/fcag451",
@@ -8149,14 +8153,17 @@
       "approach": "Assessment",
       "stage": "Human study"
     },
-    "quick_read": "Researchers at MD Anderson used navigated transcranial magnetic stimulation, a painless, noninvasive magnetic pulse over the scalp, to map the brain's hand and arm movement area in 17 adults with tumors near the main movement strip. They repeated the mapping with special MRI scans of the movement wiring before surgery and about 1, 6 and 12 months afterward. People who became weak right after surgery had needed stronger pulses to trigger a muscle twitch before surgery, and that measure returned toward normal by 6 months. The movement map itself shifted backward by about 15 mm, and a cleaner border of the main movement wiring tended to go with better recovery, though the study was too small to prove it. This is a measuring tool, not a treatment, but it could one day help doctors follow and predict movement recovery after a brain tumor.",
-    "summary": "Seventeen adults (mean age 48) with Rolandic tumors, 12 of them WHO grade 2 diffuse gliomas and five non-infiltrative lesions, underwent navigated TMS and diffusion MRI before surgery and at about 1, 6 and 12 months after. Serial mapping was feasible, with 71% retention at 1 month and 65% at 12 months. Early postoperative weakness was linked to a higher preoperative resting motor threshold (difference of about 16% of maximum stimulator output), which normalized by 6 months. Motor-map centers shifted posteriorly by about 15 mm. Corticospinal tract boundary measures showed the most consistent exploratory links with functional improvement (Karnofsky Performance Status), but analyses were underpowered and the authors call the findings hypothesis-generating.",
-    "why_it_matters": "Shows a noninvasive way to watch the movement system reorganize after brain-tumor treatment, which could later guide rehab timing and expectations.",
+    "quick_read": "This record covers the same pilot as the retained movement-mapping story. It does not add participants or independent confirmation. Read the retained entry for the reviewed findings and limitations.",
+    "summary": "Alternate coverage of DOI 10.1093/braincomms/fcag451; no separate study.",
+    "why_it_matters": "Duplicate coverage is not replication.",
     "relevance_reason": "Brain tumor motor recovery with noninvasive TMS mapping; assessment only, small pilot.",
     "relevance_score": 7,
-    "evidence_level": "Adult single-center longitudinal pilot cohort, 17 participants; exploratory, underpowered analyses. No treatment tested.",
-    "limitation": "Small sample, dropout over time, mixed tumor types and adults only; it measures change rather than improving recovery.",
-    "plain_meaning": "Shows a noninvasive way to watch the movement system reorganize after brain-tumor treatment, which could later guide rehab timing and expectations."
+    "evidence_level": "Same adult observational pilot; no treatment tested.",
+    "limitation": "Small mixed-tumor sample and attrition; only three early motor deficits. Overall functional status is not a hand-specific outcome. Imaging reconstruction can mimic biological change. No rehabilitation efficacy established.",
+    "plain_meaning": "Two reports of one analysis do not strengthen the evidence.",
+    "duplicate_of": "ntms-tractography-motor-map-tracking-rolandic-tumours-2026",
+    "verified_on": "2026-12-31",
+    "date_note": "Published November 19, 2026; same underlying analysis as the retained entry."
   },
   {
     "id": "case-western-oculopalatal-tremor-pooled-501-patients-2026",
