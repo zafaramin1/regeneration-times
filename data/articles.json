@@ -8903,7 +8903,7 @@
   },
   {
     "id": "brain-tumor-balance-sensorimotor-foot-mobilization-rct-2025",
-    "title": "Sensorimotor foot mobilization and balance training improved postural stability after brain tumor surgery in a 20-patient randomized study",
+    "title": "Small meningioma rehabilitation trial reports better balance scores with foot-focused training",
     "source": "Life (Basel), University Medical Centre Ljubljana",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028605/",
     "doi": "10.3390/life15040579",
@@ -8919,15 +8919,16 @@
     "related_body_areas": [
       "Leg"
     ],
-    "quick_read": "This small randomized clinical study tested two non-surgical physical therapy programs for balance problems in 20 adults recovering from brain tumor surgery. Ten patients did standard multicomponent balance exercises, while ten received sensorimotor foot mobilization paired with foot muscle strengthening during a 10-day hospital stay. Both groups improved significantly on the Balance Error Scoring System, and all 10 patients in the foot mobilization group achieved a clinically meaningful 10-point stability gain compared with 8 of 10 in the standard balance group. For people dealing with unsteadiness after a brain tumor, adding targeted sensory and foot-strengthening rehab may offer a practical, non-invasive way to improve balance and reduce fall risk.",
-    "summary": "Twenty adults (ages 20 to 46) who had surgical removal of a WHO grade 1 parasagittal meningioma and postoperative balance deficits were randomized to either multicomponent balance exercises (MBE, n=10) or sensorimotor foot mobilization with foot muscle strengthening (SMFE, n=10) over a 10-day inpatient stay. Postural stability was measured with the Balance Error Scoring System (BESS) on postoperative day 3 and before discharge. Both groups showed statistically significant improvement (p < 0.05), with 100% of the SMFE group and 80% of the MBE group reaching the 10-point minimal clinically important change. The SMFE group also achieved statistically greater improvement on specific hard-surface and soft-surface standing balance tasks.",
-    "why_it_matters": "Targeted non-surgical sensory input and foot muscle strengthening may boost early balance recovery after brain tumor treatment beyond standard balance exercises alone, though larger and longer follow-up studies are still needed.",
+    "quick_read": "Twenty adults after meningioma surgery were randomized to balance exercises or foot mobilization with muscle strengthening. Both groups improved on balance tests. The foot-focused group made fewer balance errors before discharge. The study did not establish fewer falls or lasting recovery.",
+    "summary": "Ten participants received each intervention. At discharge, average BESS error scores were 45.1 with balance exercises and 36.1 with foot-focused training; lower is better. One soft-surface single-leg comparison was not significant.",
+    "why_it_matters": "Supports further study of early balance rehabilitation, with limited generalizability.",
     "relevance_reason": "Randomized human non-surgical balance rehabilitation trial directly in brain tumor patients.",
     "relevance_score": 9,
-    "evidence_level": "Small randomized clinical study (n=20); short 10-day inpatient follow-up",
-    "date_note": "Published April 1, 2025.",
-    "verified_on": "2026-12-22",
-    "plain_meaning": "Targeted non-surgical sensory input and foot muscle strengthening may boost early balance recovery after brain tumor treatment beyond standard balance exercises alone, though larger and longer follow-up studies are still needed."
+    "evidence_level": "Small single-blinded randomized comparison; 20 adults after grade 1 parasagittal meningioma surgery.",
+    "date_note": "Background research published April 1, 2025, rechecked January 1, 2027.",
+    "verified_on": "2027-01-01",
+    "plain_meaning": "Better balance-test scores do not prove that someone will fall less often at home.",
+    "limitation": "Small selected sample and short follow-up; people with substantial weakness or postoperative visual impairment were excluded. The baseline test was very difficult. Timing is inconsistently described as ten days versus two weeks. No demonstrated long-term fall reduction."
   },
   {
     "id": "trametinib-mek-inhibition-adult-pilocytic-astrocytoma-2026",
