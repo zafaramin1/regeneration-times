@@ -9933,5 +9933,67 @@
     "date_note": "Background research published August 13, 2025; September 16 is the typesetting date.",
     "verified_on": "2026-12-31",
     "relevance_score": 7
+  },
+  {
+    "id": "long-term-quality-of-survival-pediatric-low-grade-glioma-2024",
+    "title": "Review maps the lifelong effects of childhood low-grade glioma, from movement and nerve problems to vision and thinking",
+    "source": "Child's Nervous System",
+    "url": "https://link.springer.com/article/10.1007/s00381-024-06631-1",
+    "doi": "10.1007/s00381-024-06631-1",
+    "date_published": "2024-10-14",
+    "date_added": "2026-12-31",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Brain",
+      "cause": "Brain tumor",
+      "approach": "Review",
+      "stage": "Review"
+    },
+    "related_body_areas": [
+      "Arm",
+      "Leg",
+      "Peripheral nerve"
+    ],
+    "quick_read": "Low-grade glioma is the most common brain tumor in children, and most children survive it, but many live with leftover tumor for years. This review treats the tumor and its treatment as a lasting brain injury and walks through every area of life it can affect. These include movement, speech, eating and swallowing, the senses, seizures, nerve damage (neuropathy), hormones, sleep and energy, thinking and school, mood, and quality of life. The authors use this map to suggest what follow-up checks, tests, support and aids survivors may need over the long term.",
+    "plain_meaning": "Problems with movement, nerves and daily life after a childhood low-grade glioma are common enough that they deserve planned, lifelong follow-up, not just tumor scans.",
+    "summary": "Dutch authors give an overview of the domains that can be affected after childhood low-grade glioma, drawing on cohort studies from the literature and partly on clinical experience. They describe motor function, speech, eating and swallowing, sensory functions, seizures, neuropathy, organ function after systemic treatment, late effects of cranial radiation (vascular changes and secondary tumors), endocrine and hypothalamic function, sleep and energy, neuro-cognition and education, psychosocial effects and quality of life. Effects vary with tumor location, the treatments used, neurofibromatosis type 1 and age at diagnosis. The review offers practical advice per domain for medical follow-up, diagnostics, supportive instructions and assistive measures.",
+    "why_it_matters": "Helps survivors and families see which long-term problems to watch for and ask about, including movement and nerve issues.",
+    "relevance_reason": "Tumor-specific survivorship overview covering motor function and neuropathy; non-surgical; 2024 back-catalog.",
+    "relevance_score": 6,
+    "evidence_level": "Narrative review of cohort studies plus clinical experience; no new patient data.",
+    "limitation": "Only the publisher abstract was verified; full text was not inspected. It is a practical overview, not a treatment trial, and does not test any therapy.",
+    "date_note": "Published October 14, 2024; added as an older but still useful review.",
+    "verified_on": "2026-12-31"
+  },
+  {
+    "id": "myofeedback-nmes-children-after-brain-tumor-surgery-2026",
+    "title": "Muscle biofeedback added to physical therapy gave the biggest arm-muscle gains in children weak on one side after brain tumor surgery",
+    "source": "International Journal of Drug Delivery Technology (Cairo University team)",
+    "url": "https://doi.org/10.25258/ijddt.16.82s.187",
+    "doi": "10.25258/ijddt.16.82s.187",
+    "date_published": "2026-09-07",
+    "date_added": "2027-01-01",
+    "category": "Brain Tumor Recovery",
+    "tags": {
+      "body_area": "Arm",
+      "cause": "Brain tumor",
+      "approach": "Rehab",
+      "stage": "Human trial"
+    },
+    "related_body_areas": [
+      "Hand"
+    ],
+    "quick_read": "This Egyptian trial followed 42 children aged 6 to 14 who had weakness on one side of the body after surgery to remove a benign brain tumor. All children had 12 weeks of physical therapy; one group also practiced with muscle biofeedback (a screen showing their own muscle signals), and another also had electrical muscle stimulation. Both add-on groups showed stronger arm-muscle activity and higher levels of a blood marker linked to nerve health than therapy alone, with biofeedback doing best. The study measured muscle signals and a blood marker rather than everyday hand use, so it suggests these simple, non-surgical tools may help but does not prove better daily function.",
+    "plain_meaning": "Seeing their own muscle signals while practicing may help children switch weak arm muscles on more strongly after brain tumor surgery. Stronger muscle signals are not the same as better everyday hand use, which this report did not clearly show.",
+    "summary": "Randomized comparison of three groups of 14 children with hemiplegia at least six weeks after benign brain tumor resection: a designed physical therapy program alone, the program plus myofeedback training, or the program plus neuromuscular electrical stimulation, for 12 weeks. Outcomes were upper-limb surface EMG and blood BDNF before and after treatment. Both add-on groups improved significantly more than controls (P<0.05); the authors report the largest gains with myofeedback (SEMG 95.92%, BDNF 60.02%) followed by stimulation (SEMG 67.45%, BDNF 34.71%). Inclusion required ages 6 to 14, a hand-use questionnaire score of 25 to 50, and grade 2 power in wrist, elbow and finger extensors.",
+    "why_it_matters": "One of the few controlled trials of non-surgical arm rehabilitation specifically in children weakened by brain tumor surgery.",
+    "relevance_reason": "Non-surgical arm rehab trial limited to brain tumor survivors; results for a registry entry already on the site.",
+    "relevance_score": 8,
+    "evidence_level": "Pediatric randomized comparative trial; 42 children in three groups of 14; surrogate outcomes (muscle signals and blood BDNF).",
+    "trial_url": "https://clinicaltrials.gov/study/NCT07606222",
+    "limitation": "Small single-country study with simple randomization and no reported blinding. Main outcomes were muscle activity and a blood marker, not daily hand function. The registry was filed after the study finished and lists 45 enrolled versus 42 in the paper. Published in a lower-profile journal. Only benign tumors and children were included.",
+    "care_question": "Could muscle biofeedback or electrical stimulation be added to arm therapy, and how would we measure whether daily hand use improves?",
+    "date_note": "Available online September 7, 2026 (volume 16, supplement 82s). Results of the Cairo University study registered as NCT07606222.",
+    "verified_on": "2027-01-01"
   }
 ]
