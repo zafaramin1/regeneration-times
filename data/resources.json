@@ -430,9 +430,25 @@
     "caution": "The page does not state age limits or describe dedicated hand therapy or spasticity treatment. Confirm age acceptance, referral and insurance requirements. Contact details were not tested and no provider was contacted. A listing is not confirmation of acceptance or treatment benefit.",
     "phone": "(602) 406-3747 (inpatient neuro-rehabilitation); (602) 406-1600 (outpatient neuro-rehabilitation)",
     "email": "",
-    "verified_on": "2026-10-25",
+    "verified_on": "2027-01-01",
     "source_urls": [
       "https://www.barrowneuro.org/resource/brain-tumor-rehabilitation/"
+    ],
+    "contacts": [
+      {
+        "name": "Barrow Inpatient Neuro-Rehabilitation Center",
+        "role": "Published brain-tumor rehabilitation information route",
+        "phone": "602-406-3747",
+        "source_url": "https://www.barrowneuro.org/resource/brain-tumor-rehabilitation/",
+        "verified_on": "2027-01-01"
+      },
+      {
+        "name": "Barrow Outpatient Neuro-Rehabilitation Center",
+        "role": "Published brain-tumor rehabilitation information route",
+        "phone": "602-406-1600",
+        "source_url": "https://www.barrowneuro.org/resource/brain-tumor-rehabilitation/",
+        "verified_on": "2027-01-01"
+      }
     ]
   },
   {

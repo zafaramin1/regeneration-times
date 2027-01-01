@@ -9995,5 +9995,30 @@
     "care_question": "Could muscle biofeedback or electrical stimulation be added to arm therapy, and how would we measure whether daily hand use improves?",
     "date_note": "Available online September 7, 2026 (volume 16, supplement 82s). Results of the Cairo University study registered as NCT07606222.",
     "verified_on": "2027-01-01"
+  },
+  {
+    "id": "rest-sirna-hydrogel-rat-spinal-cord-repair-2026",
+    "title": "RNA-delivering hydrogel improved movement recovery in rats with spinal cord injuries",
+    "source": "Pharmacological Research",
+    "url": "https://doi.org/10.1016/j.phrs.2026.109862",
+    "doi": "10.1016/j.phrs.2026.109862",
+    "date_published": "2026-12-29",
+    "date_added": "2027-01-01",
+    "category": "Spinal Cord & Nerve Roots",
+    "tags": {
+      "body_area": "Spine",
+      "cause": "Trauma",
+      "approach": "Drug",
+      "stage": "Animal study"
+    },
+    "quick_read": "Researchers tested a locally delivered RNA treatment in laboratory cells and rats with a partly cut spinal cord. A printed hydrogel carried particles designed to reduce REST, a protein that restrains neuronal growth. Treated rats showed better movement recovery at six weeks. This is experimental animal evidence, not a treatment proven in people.",
+    "plain_meaning": "A promising result in an injured rat spinal cord does not establish recovery of human hand use or benefit after a brain tumor.",
+    "summary": "The study reported growth-associated nerve responses, preserved myelin and reduced glial reactivity. REST suppression was pronounced on days three and seven but diminished by day fourteen. Laboratory experiments linked REST suppression to BDNF/TrkB signaling.",
+    "why_it_matters": "Investigates local RNA delivery alongside control of the injury environment.",
+    "evidence_level": "Laboratory experiments and rat spinal-cord hemisection model; no human participants.",
+    "limitation": "Verified from the original NCBI abstract. Animal numbers, detailed controls, effect sizes and long-term safety were unavailable; full text was not retrieved. No established human efficacy or availability.",
+    "date_note": "Online December 29, 2026, confirmed by NCBI and Europe PMC; Crossref lists the print issue as January 2027.",
+    "verified_on": "2027-01-01",
+    "relevance_score": 5
   }
 ]
